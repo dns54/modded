@@ -3,28 +3,48 @@
 // (kubejs/assets/kubejs/models/item/<id>_model.json + textures/item/accessory_<id>.png).
 // Slots/tags/recipes: server_scripts/christmas_accessories.js. Rendering: client_scripts/christmas_accessories.js.
 const XmasSoundEvents = Java.loadClass('net.minecraft.sounds.SoundEvents')
-const XmasCuriosApi = Java.loadClass('top.theillusivec4.curios.api.CuriosApi')
 const XmasCurioSoundInfo = Java.loadClass('top.theillusivec4.curios.api.type.capability.ICurio$SoundInfo')
 const XmasAttrOp = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
 const XmasMobEffects = Java.loadClass('net.minecraft.world.effect.MobEffects')
 const XmasResourceKey = Java.loadClass('net.minecraft.resources.ResourceKey')
 const XmasRegistries = Java.loadClass('net.minecraft.core.registries.Registries')
 const XmasRL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const XmasItemStack = Java.loadClass('net.minecraft.world.item.ItemStack')
 
 const xmasAttr = id => XmasResourceKey.create(XmasRegistries.ATTRIBUTE, XmasRL.parse(id))
 
 // Prevent equipping two copies of the same accessory in separate functional slots
 // (avoids static-ID attribute removal glitch if extra head/necklace slots are ever added).
 const xmasCanEquip = (slotContext, stack) => {
+  // Any script error here crashes the client mid-click, so fail open instead.
+  try {
+    return xmasCanEquipCheck(slotContext, stack)
+  } catch (e) {
+    console.error(`christmas_accessories canEquip check failed: ${e}`)
+    return true
+  }
+}
+
+const xmasCanEquipCheck = (slotContext, stack) => {
   if (slotContext.cosmetic()) return true
   const entity = slotContext.entity()
   if (!entity) return true
-  const opt = XmasCuriosApi.getCuriosInventory(entity)
-  if (!opt.isPresent()) return true
-  const existing = opt.get().findCurios(stack.getItem())
-  for (let i = 0; i < existing.size(); i++) {
-    const sc = existing.get(i).slotContext()
-    if (String(sc.identifier()) !== String(slotContext.identifier()) || sc.index() !== slotContext.index()) return false
+  // KubeJS Curios adds helpers straight onto LivingEntity (getAllCurios, findCurios, ...).
+  // We use getAllCurios() because it has a single signature; findCurios/isCuriosEquipped are
+  // overloaded (Item / Predicate / String...) and Rhino can't reliably pick one from JS.
+  const targetId = String(slotContext.identifier())
+  const targetIdx = slotContext.index()
+  const it = entity.getAllCurios().entrySet().iterator()
+  while (it.hasNext()) {
+    const entry = it.next()
+    const id = String(entry.getKey())
+    const stacks = entry.getValue().getStacks()
+    for (let i = 0; i < stacks.getSlots(); i++) {
+      if (id === targetId && i === targetIdx) continue
+      const other = stacks.getStackInSlot(i)
+      // KubeJS wraps Item objects (no .equals), so compare stacks via the vanilla static helper.
+      if (!other.isEmpty() && XmasItemStack.isSameItem(other, stack)) return false
+    }
   }
   return true
 }

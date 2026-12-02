@@ -1674,7 +1674,7 @@ hash = "d2000c375333b3f571362672cc6431293737bfa57d637db0dfbad633355b1e3e"
 
 [[files]]
 file = "kubejs/startup_scripts/christmas_accessories.js"
-hash = "a1ef8663f898ba4fc174bf938b9e531bf953d4ef397d185fef39258a471e656a"
+hash = "50718aaa96bab7a5208706ac4539c173a373ca42261b3e569d40dc2c471560c7"
 
 [[files]]
 file = "kubejs/startup_scripts/computercraft_items.js"
