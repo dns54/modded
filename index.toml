@@ -1241,8 +1241,24 @@ file = "kubejs/assets/kubejs/models/item/christmas_pudding_bowl.json"
 hash = "c455dca5ca292bfd24ca66c124ce56a4b4885e08a0fedb0c9373491196bc8fa2"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/item/earmuffs.json"
+hash = "1506f498f26787762c9fb6f3c66400fc52e88d19c58d8ea750554e32d9a5ca2c"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/earmuffs_icon.json"
+hash = "1506f498f26787762c9fb6f3c66400fc52e88d19c58d8ea750554e32d9a5ca2c"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/item/earmuffs_model.json"
 hash = "61bbdfa2231ea2d447de3e5ea0dce3358032dff9b165c653faf271b540396a11"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/elf_hat.json"
+hash = "c01e663ec0a8130b325978f2d1602bf61b08913d480186664ab9b1d66adbdb57"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/elf_hat_icon.json"
+hash = "c01e663ec0a8130b325978f2d1602bf61b08913d480186664ab9b1d66adbdb57"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/elf_hat_model.json"
@@ -1309,6 +1325,14 @@ file = "kubejs/assets/kubejs/models/item/poppy_milk.json"
 hash = "46a74a08e584ee1a76b1177e80ae98bafa75da4bbf5d640ab55db0103804bb6d"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/item/reindeer_antlers.json"
+hash = "540a9c4c1dd5d7538fa8476d79b54d743bf88a6e442ebe30df075738974da1eb"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/reindeer_antlers_icon.json"
+hash = "540a9c4c1dd5d7538fa8476d79b54d743bf88a6e442ebe30df075738974da1eb"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/item/reindeer_antlers_model.json"
 hash = "af6bf8cc7ae6fc5ae345dcfea9172389fb2511f27a489cce1ba75cfbc09fef74"
 
@@ -1319,6 +1343,14 @@ hash = "dcee84fa4ffc929a71d634322f5442a0f72ae61a626a9aebfca2fcd020a41170"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/roast_duck_plate.json"
 hash = "b385f63dba50907fddfa0a60e8446bfc266d222ffe30f28d01be7176deadf7d6"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/santa_hat.json"
+hash = "0f04ccc5d2e722de03c3bdfc83fa14a633b95a4deba965d87a7d429c44702342"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/santa_hat_icon.json"
+hash = "0f04ccc5d2e722de03c3bdfc83fa14a633b95a4deba965d87a7d429c44702342"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/santa_hat_model.json"
@@ -1335,6 +1367,14 @@ hash = "881d35fcf060df7a66a59418859ba2dcf7c33f7bb97d54d2d772d92ed1b23b01"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/venison_winter_stew.json"
 hash = "f22e4e893eee59446722373ee1099f4021baf7e2badaf9ba0d5b277442378f19"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/winter_scarf.json"
+hash = "feb57995f345d6189666f66501fad9ee77d8f7b2339b3f667bcbe58c0a6a87f7"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/winter_scarf_icon.json"
+hash = "feb57995f345d6189666f66501fad9ee77d8f7b2339b3f667bcbe58c0a6a87f7"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/winter_scarf_model.json"
@@ -1509,6 +1549,14 @@ file = "kubejs/assets/kubejs/textures/item/christmas_pudding_bowl.png"
 hash = "26c92fc525ac07ec5990086ab37ac78ad13764000f25813879da0184611f0023"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/earmuffs.png"
+hash = "560d57797a5a5367473dacfe673b107afe12da37df7d646e5394164fb2a91c14"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/elf_hat.png"
+hash = "29904b20a67b741674ba424af7eea4fb0d93d3b6fbd6fdf167e2e9e5dea702d9"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/glazed_venison_roast.png"
 hash = "3d27812893dedbef7153413bd65efd70a3ecc0bdef848de6f76eb373708e6041"
 
@@ -1585,12 +1633,20 @@ file = "kubejs/assets/kubejs/textures/item/poppy_milk.png"
 hash = "ba5de2ced43bd06a9319b293f6707924b21216d5bc994eefbaf2990597af4504"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/reindeer_antlers.png"
+hash = "1a05cf68186f5de895c3627791d99247218cd8318883a56a39808d9557e9a0f9"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/roast_duck.png"
 hash = "cb69976cb19c06b121bcf6afce64a30c3843d2b02ff0cb60a6c1f6adf7900bc3"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/roast_duck_plate.png"
 hash = "b5375de0f4b8245d886f3c5ca63e8b26273e1181471557bfd622584ee15ace83"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/santa_hat.png"
+hash = "8bfb011c7c98e275dcbca46b2f0ecdcf2d43c9c6748259735b4a5fdc870f6672"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/tree_cake.png"
@@ -1603,6 +1659,10 @@ hash = "484ab823f64f9f651f5800735a2a11ee84391fa4fde2d10f4099985efac87f2a"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/venison_winter_stew.png"
 hash = "a5b6fdec7337b96f9733cb8a284a3fb9c8015c1b060581ffe40f6b0111a9c569"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/winter_scarf.png"
+hash = "89305e72f9e60589d3a5e22a0ac3e919aab30f9de7b82878762775763522f3a1"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/winter_spiced_tea.png"
@@ -1674,7 +1734,7 @@ hash = "d2000c375333b3f571362672cc6431293737bfa57d637db0dfbad633355b1e3e"
 
 [[files]]
 file = "kubejs/startup_scripts/christmas_accessories.js"
-hash = "50718aaa96bab7a5208706ac4539c173a373ca42261b3e569d40dc2c471560c7"
+hash = "92fb6639b460052efb738951bfbc9382fbe38d484d131d947521c63463e5e4e8"
 
 [[files]]
 file = "kubejs/startup_scripts/computercraft_items.js"
@@ -1696,7 +1756,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "e76db58859101d54087221bef9606ec65c88ed637c6d04f66963672a72bf4132"
+hash = "77a64771394392c291b5eca89943972f3e9d42c0f66c01fc755d07c7a1bbc5cd"
 metafile = true
 
 [[files]]
@@ -2011,7 +2071,7 @@ metafile = true
 
 [[files]]
 file = "mods/kiwi.pw.toml"
-hash = "84f4b09b7ef3ef75478cfa6d126951958444d612375c99b1c4e7e6bdbef28c1c"
+hash = "2dd4bc415aeb9298b8ac5561f5de0704780947d0aa4fb5fc18ef0fa31ba5c678"
 metafile = true
 
 [[files]]
@@ -2096,7 +2156,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "a8f6a3c7c64622a647812fcb6948f3e81202a8f6f2fe9bbd252f678df8c87cbc"
+hash = "4023d2b03e2aa543ea666bfdb12fbaa81d921ce1098f12313fcb7a0b15362acd"
 metafile = true
 
 [[files]]
@@ -2151,7 +2211,7 @@ metafile = true
 
 [[files]]
 file = "mods/redomesticate.pw.toml"
-hash = "8b0b326e70d804f63b82d5874546c7b3153e1a10ec4997e46281286be59ac6dc"
+hash = "66d251d672f39321ed485afc80b34233a464c9a43845c442ab607bcfce5664eb"
 metafile = true
 
 [[files]]
