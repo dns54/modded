@@ -1338,7 +1338,7 @@ hash = "f22e4e893eee59446722373ee1099f4021baf7e2badaf9ba0d5b277442378f19"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/winter_scarf_model.json"
-hash = "7765cf5522c79b6df28d1a9ac5fdf20f9e232c7a54811c8cb1f31a9eeb31a922"
+hash = "bb38c02ac5206fca5ea7ec1656736911b70d016ca7f6ee78106f862e2b61f735"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/winter_spiced_tea.json"
