@@ -1,0 +1,1257 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "tray": "farmersdelight:block/tray",
+    "tray_bottom": "farmersdelight:block/tray_bottom",
+    "leftovers": "kubejs:block/glazed_venison_roast_bed",
+    "particle": "kubejs:block/glazed_venison_roast",
+    "meat": "kubejs:block/glazed_venison_roast",
+    "details": "kubejs:block/glazed_venison_roast_details"
+  },
+  "elements": [
+    {
+      "name": "base",
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        1,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            15,
+            15,
+            16
+          ],
+          "texture": "#tray"
+        },
+        "east": {
+          "uv": [
+            1,
+            15,
+            15,
+            16
+          ],
+          "texture": "#tray"
+        },
+        "south": {
+          "uv": [
+            1,
+            15,
+            15,
+            16
+          ],
+          "texture": "#tray"
+        },
+        "west": {
+          "uv": [
+            1,
+            15,
+            15,
+            16
+          ],
+          "texture": "#tray"
+        },
+        "up": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#leftovers"
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#tray_bottom",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "name": "north_edge",
+      "from": [
+        2,
+        1,
+        1
+      ],
+      "to": [
+        14,
+        2,
+        2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            14,
+            14,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "south": {
+          "uv": [
+            2,
+            14,
+            14,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "up": {
+          "uv": [
+            2,
+            0,
+            14,
+            1
+          ],
+          "texture": "#tray"
+        }
+      }
+    },
+    {
+      "name": "south_edge",
+      "from": [
+        2,
+        1,
+        14
+      ],
+      "to": [
+        14,
+        2,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            14,
+            14,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "south": {
+          "uv": [
+            2,
+            14,
+            14,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "up": {
+          "uv": [
+            2,
+            13,
+            14,
+            14
+          ],
+          "texture": "#tray"
+        }
+      }
+    },
+    {
+      "name": "west_edge",
+      "from": [
+        1,
+        1,
+        1
+      ],
+      "to": [
+        2,
+        2,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14,
+            14,
+            15,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "east": {
+          "uv": [
+            1,
+            14,
+            15,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "south": {
+          "uv": [
+            1,
+            14,
+            2,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "west": {
+          "uv": [
+            1,
+            14,
+            15,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "up": {
+          "uv": [
+            1,
+            0,
+            2,
+            14
+          ],
+          "texture": "#tray"
+        }
+      }
+    },
+    {
+      "name": "east_edge",
+      "from": [
+        14,
+        1,
+        1
+      ],
+      "to": [
+        15,
+        2,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            14,
+            2,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "east": {
+          "uv": [
+            1,
+            14,
+            15,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "south": {
+          "uv": [
+            14,
+            14,
+            15,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "west": {
+          "uv": [
+            1,
+            14,
+            15,
+            15
+          ],
+          "texture": "#tray"
+        },
+        "up": {
+          "uv": [
+            14,
+            0,
+            15,
+            14
+          ],
+          "texture": "#tray"
+        }
+      }
+    },
+    {
+      "name": "roast_base",
+      "from": [
+        4,
+        1,
+        4
+      ],
+      "to": [
+        12,
+        6,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            10,
+            8,
+            15
+          ],
+          "texture": "#meat"
+        },
+        "south": {
+          "uv": [
+            8,
+            10,
+            16,
+            15
+          ],
+          "texture": "#meat"
+        },
+        "west": {
+          "uv": [
+            4,
+            2,
+            12,
+            7
+          ],
+          "texture": "#meat"
+        },
+        "east": {
+          "uv": [
+            4,
+            2,
+            12,
+            7
+          ],
+          "texture": "#meat"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#meat"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#meat"
+        }
+      }
+    },
+    {
+      "name": "roast_crown",
+      "from": [
+        5,
+        6,
+        5
+      ],
+      "to": [
+        11,
+        8,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            8,
+            7,
+            10
+          ],
+          "texture": "#meat"
+        },
+        "south": {
+          "uv": [
+            9,
+            8,
+            15,
+            10
+          ],
+          "texture": "#meat"
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            11,
+            2
+          ],
+          "texture": "#meat"
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            11,
+            2
+          ],
+          "texture": "#meat"
+        },
+        "up": {
+          "uv": [
+            1,
+            0,
+            7,
+            6
+          ],
+          "texture": "#meat"
+        }
+      }
+    },
+    {
+      "name": "glaze_top1",
+      "from": [
+        6,
+        8,
+        6
+      ],
+      "to": [
+        8,
+        9,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        }
+      }
+    },
+    {
+      "name": "glaze_top2",
+      "from": [
+        8,
+        8,
+        9
+      ],
+      "to": [
+        10,
+        9,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        }
+      }
+    },
+    {
+      "name": "medallion_1",
+      "from": [
+        4,
+        1,
+        2
+      ],
+      "to": [
+        12,
+        5,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            10,
+            8,
+            14
+          ],
+          "texture": "#meat"
+        },
+        "south": {
+          "uv": [
+            0,
+            10,
+            8,
+            14
+          ],
+          "texture": "#meat"
+        },
+        "east": {
+          "uv": [
+            8,
+            10,
+            9,
+            14
+          ],
+          "texture": "#meat"
+        },
+        "west": {
+          "uv": [
+            8,
+            10,
+            9,
+            14
+          ],
+          "texture": "#meat"
+        },
+        "up": {
+          "uv": [
+            0,
+            1,
+            8,
+            2
+          ],
+          "texture": "#meat"
+        }
+      }
+    },
+    {
+      "name": "potato_e1",
+      "from": [
+        12,
+        1,
+        3
+      ],
+      "to": [
+        14,
+        3,
+        5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            12,
+            2,
+            14
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            0,
+            12,
+            2,
+            14
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            0,
+            12,
+            2,
+            14
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            0,
+            12,
+            2,
+            14
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            12,
+            2,
+            14
+          ],
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            12,
+            2,
+            14
+          ],
+          "texture": "#details"
+        }
+      }
+    },
+    {
+      "name": "carrot_w1",
+      "from": [
+        2,
+        1,
+        3
+      ],
+      "to": [
+        4,
+        3,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            8,
+            7,
+            10
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            5,
+            8,
+            7,
+            10
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            5,
+            10
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            5,
+            10
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            5,
+            10
+          ],
+          "rotation": 90,
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            5,
+            10
+          ],
+          "rotation": 90,
+          "texture": "#details"
+        }
+      }
+    },
+    {
+      "name": "berries_nw",
+      "from": [
+        2,
+        1,
+        10
+      ],
+      "to": [
+        4,
+        3,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        }
+      }
+    },
+    {
+      "name": "potato_e2",
+      "from": [
+        12,
+        1,
+        6
+      ],
+      "to": [
+        14,
+        3,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            12,
+            5,
+            14
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            3,
+            12,
+            5,
+            14
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            0,
+            12,
+            3,
+            14
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            0,
+            12,
+            3,
+            14
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            12,
+            3,
+            14
+          ],
+          "rotation": 90,
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            12,
+            3,
+            14
+          ],
+          "rotation": 90,
+          "texture": "#details"
+        }
+      }
+    },
+    {
+      "name": "berries_w",
+      "from": [
+        2,
+        1,
+        8
+      ],
+      "to": [
+        4,
+        3,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        }
+      }
+    },
+    {
+      "name": "rosemary_w",
+      "from": [
+        2,
+        1,
+        13
+      ],
+      "to": [
+        5,
+        4,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            0,
+            11,
+            3
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            11,
+            0,
+            8,
+            3
+          ],
+          "texture": "#details"
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "y",
+        "origin": [
+          3.5,
+          1,
+          13
+        ]
+      },
+      "shade": false
+    },
+    {
+      "name": "carrot_s",
+      "from": [
+        5,
+        1,
+        12
+      ],
+      "to": [
+        10,
+        3,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            5,
+            10
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            5,
+            10
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            5,
+            8,
+            7,
+            10
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            5,
+            8,
+            7,
+            10
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            5,
+            10
+          ],
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            5,
+            10
+          ],
+          "texture": "#details"
+        }
+      }
+    },
+    {
+      "name": "berries_e",
+      "from": [
+        12,
+        1,
+        9
+      ],
+      "to": [
+        14,
+        3,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        }
+      }
+    },
+    {
+      "name": "rosemary_e",
+      "from": [
+        13,
+        1,
+        11
+      ],
+      "to": [
+        13,
+        4,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            8,
+            0,
+            11,
+            3
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            11,
+            0,
+            8,
+            3
+          ],
+          "texture": "#details"
+        }
+      },
+      "rotation": {
+        "angle": 22.5,
+        "axis": "y",
+        "origin": [
+          13,
+          1,
+          12.5
+        ]
+      },
+      "shade": false
+    },
+    {
+      "name": "berries_se",
+      "from": [
+        10,
+        1,
+        12
+      ],
+      "to": [
+        12,
+        3,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#details"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "kubejs:block/yule_log_bark",
+    "bark": "kubejs:block/yule_log_bark",
+    "end": "kubejs:block/yule_log_end",
+    "details": "kubejs:block/yule_log_details"
+  },
+  "elements": [
+    {
+      "name": "log",
+      "from": [
+        2,
+        0,
+        4
+      ],
+      "to": [
+        5,
+        6,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            10,
+            5,
+            16
+          ],
+          "texture": "#bark"
+        },
+        "south": {
+          "uv": [
+            2,
+            10,
+            5,
+            16
+          ],
+          "texture": "#bark"
+        },
+        "up": {
+          "uv": [
+            2,
+            0,
+            5,
+            8
+          ],
+          "texture": "#bark"
+        },
+        "down": {
+          "uv": [
+            2,
+            8,
+            5,
+            16
+          ],
+          "texture": "#bark",
+          "cullface": "down"
+        },
+        "west": {
+          "uv": [
+            4,
+            10,
+            12,
+            16
+          ],
+          "texture": "#end"
+        },
+        "east": {
+          "uv": [
+            4,
+            10,
+            12,
+            16
+          ],
+          "texture": "#end"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "facing=north,servings=4": {
+      "model": "kubejs:block/roast_duck_stage0"
+    },
+    "facing=east,servings=4": {
+      "model": "kubejs:block/roast_duck_stage0",
+      "y": 90
+    },
+    "facing=south,servings=4": {
+      "model": "kubejs:block/roast_duck_stage0",
+      "y": 180
+    },
+    "facing=west,servings=4": {
+      "model": "kubejs:block/roast_duck_stage0",
+      "y": 270
+    },
+    "facing=north,servings=3": {
+      "model": "kubejs:block/roast_duck_stage1"
+    },
+    "facing=east,servings=3": {
+      "model": "kubejs:block/roast_duck_stage1",
+      "y": 90
+    },
+    "facing=south,servings=3": {
+      "model": "kubejs:block/roast_duck_stage1",
+      "y": 180
+    },
+    "facing=west,servings=3": {
+      "model": "kubejs:block/roast_duck_stage1",
+      "y": 270
+    },
+    "facing=north,servings=2": {
+      "model": "kubejs:block/roast_duck_stage2"
+    },
+    "facing=east,servings=2": {
+      "model": "kubejs:block/roast_duck_stage2",
+      "y": 90
+    },
+    "facing=south,servings=2": {
+      "model": "kubejs:block/roast_duck_stage2",
+      "y": 180
+    },
+    "facing=west,servings=2": {
+      "model": "kubejs:block/roast_duck_stage2",
+      "y": 270
+    },
+    "facing=north,servings=1": {
+      "model": "kubejs:block/roast_duck_stage3"
+    },
+    "facing=east,servings=1": {
+      "model": "kubejs:block/roast_duck_stage3",
+      "y": 90
+    },
+    "facing=south,servings=1": {
+      "model": "kubejs:block/roast_duck_stage3",
+      "y": 180
+    },
+    "facing=west,servings=1": {
+      "model": "kubejs:block/roast_duck_stage3",
+      "y": 270
+    },
+    "facing=north,servings=0": {
+      "model": "kubejs:block/roast_duck_leftovers"
+    },
+    "facing=east,servings=0": {
+      "model": "kubejs:block/roast_duck_leftovers",
+      "y": 90
+    },
+    "facing=south,servings=0": {
+      "model": "kubejs:block/roast_duck_leftovers",
+      "y": 180
+    },
+    "facing=west,servings=0": {
+      "model": "kubejs:block/roast_duck_leftovers",
+      "y": 270
+    }
+  }
+}

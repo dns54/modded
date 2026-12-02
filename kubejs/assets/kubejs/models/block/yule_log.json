@@ -1,0 +1,228 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "kubejs:block/yule_log_bark",
+    "bark": "kubejs:block/yule_log_bark",
+    "end": "kubejs:block/yule_log_end",
+    "details": "kubejs:block/yule_log_details"
+  },
+  "elements": [
+    {
+      "name": "log",
+      "from": [
+        2,
+        0,
+        4
+      ],
+      "to": [
+        14,
+        6,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            10,
+            14,
+            16
+          ],
+          "texture": "#bark"
+        },
+        "south": {
+          "uv": [
+            2,
+            10,
+            14,
+            16
+          ],
+          "texture": "#bark"
+        },
+        "up": {
+          "uv": [
+            2,
+            0,
+            14,
+            8
+          ],
+          "texture": "#bark"
+        },
+        "down": {
+          "uv": [
+            2,
+            8,
+            14,
+            16
+          ],
+          "texture": "#bark",
+          "cullface": "down"
+        },
+        "west": {
+          "uv": [
+            4,
+            10,
+            12,
+            16
+          ],
+          "texture": "#end"
+        },
+        "east": {
+          "uv": [
+            4,
+            10,
+            12,
+            16
+          ],
+          "texture": "#end"
+        }
+      }
+    },
+    {
+      "name": "branch",
+      "from": [
+        6,
+        2,
+        12
+      ],
+      "to": [
+        9,
+        5,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            2,
+            9,
+            4,
+            12
+          ],
+          "texture": "#bark"
+        },
+        "west": {
+          "uv": [
+            2,
+            9,
+            4,
+            12
+          ],
+          "texture": "#bark"
+        },
+        "up": {
+          "uv": [
+            3,
+            8,
+            6,
+            10
+          ],
+          "texture": "#bark"
+        },
+        "down": {
+          "uv": [
+            3,
+            12,
+            6,
+            14
+          ],
+          "texture": "#bark"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            3,
+            3
+          ],
+          "texture": "#end"
+        }
+      }
+    },
+    {
+      "name": "holly_a",
+      "from": [
+        3,
+        6,
+        8
+      ],
+      "to": [
+        7,
+        9,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4,
+            3
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            0,
+            3
+          ],
+          "texture": "#details"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          5,
+          6,
+          8
+        ]
+      },
+      "shade": false
+    },
+    {
+      "name": "holly_b",
+      "from": [
+        3,
+        6,
+        8
+      ],
+      "to": [
+        7,
+        9,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4,
+            3
+          ],
+          "texture": "#details"
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            0,
+            3
+          ],
+          "texture": "#details"
+        }
+      },
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          5,
+          6,
+          8
+        ]
+      },
+      "shade": false
+    }
+  ]
+}

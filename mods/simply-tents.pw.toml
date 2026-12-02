@@ -1,0 +1,13 @@
+name = "Simply Tents"
+filename = "simplytents-6.0-1.21.1.neo.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yWY7WWmg/versions/aimJW5eC/simplytents-6.0-1.21.1.neo.jar"
+hash-format = "sha512"
+hash = "60bb7061237d670d2d91094b12bece5d93fa83b453cbb809792240f7b3108dbffa48308447350136be778de40a29b2d18c65b3900f1732c54fe772e7f7727cce"
+
+[update]
+[update.modrinth]
+mod-id = "yWY7WWmg"
+version = "aimJW5eC"

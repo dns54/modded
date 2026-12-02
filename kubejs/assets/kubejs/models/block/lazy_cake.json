@@ -1,0 +1,140 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "kubejs:block/lazy_cake_outer",
+    "outer": "kubejs:block/lazy_cake_outer",
+    "inner": "kubejs:block/lazy_cake_inner"
+  },
+  "elements": [
+    {
+      "name": "loaf",
+      "from": [
+        2,
+        0,
+        4
+      ],
+      "to": [
+        14,
+        5,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            4,
+            14,
+            9
+          ],
+          "texture": "#outer"
+        },
+        "south": {
+          "uv": [
+            2,
+            4,
+            14,
+            9
+          ],
+          "texture": "#outer"
+        },
+        "up": {
+          "uv": [
+            2,
+            0,
+            14,
+            8
+          ],
+          "texture": "#outer"
+        },
+        "down": {
+          "uv": [
+            2,
+            8,
+            14,
+            16
+          ],
+          "texture": "#outer",
+          "cullface": "down"
+        },
+        "west": {
+          "uv": [
+            4,
+            11,
+            12,
+            16
+          ],
+          "texture": "#inner"
+        },
+        "east": {
+          "uv": [
+            4,
+            11,
+            12,
+            16
+          ],
+          "texture": "#inner"
+        }
+      }
+    },
+    {
+      "name": "loaf_top",
+      "from": [
+        2,
+        5,
+        5
+      ],
+      "to": [
+        14,
+        6,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            3
+          ],
+          "texture": "#outer"
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            3
+          ],
+          "texture": "#outer"
+        },
+        "up": {
+          "uv": [
+            2,
+            1,
+            14,
+            7
+          ],
+          "texture": "#outer"
+        },
+        "west": {
+          "uv": [
+            5,
+            10,
+            11,
+            11
+          ],
+          "texture": "#inner"
+        },
+        "east": {
+          "uv": [
+            5,
+            10,
+            11,
+            11
+          ],
+          "texture": "#inner"
+        }
+      }
+    }
+  ]
+}
