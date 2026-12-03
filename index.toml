@@ -1,6 +1,26 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/coldsweat/main.toml"
+hash = "8505efe301b4baf0119802edff9b84ab1ffeffac7deaf4b9c110e63a88dfd95e"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
+
+[[files]]
+file = "config/naturalist-server.toml"
+hash = "88cacd906daa069c329e8441cda6239b84377a611620055c63e1bb39fd10ac72"
+
+[[files]]
+file = "config/rusticdelight-common.toml"
+hash = "d5aa493c7f650e8c6734bdb00cbd897dfeb4c73665cc94f2838b783cbbebae11"
+
+[[files]]
+file = "config/sereneseasons/seasons.toml"
+hash = "ab88a77016ebc9d53898e76177e11821c27d21be892d249a1756b7c7dc57d5e6"
+
+[[files]]
 file = "kubejs/assets/computercraft/blockstates/cable.json"
 hash = "b16f3564a0a630dc11e43298dbcf64b25e2dd9b6167880485e14ae57010e67ac"
 
