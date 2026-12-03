@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/coldsweat/main.toml"
-hash = "8505efe301b4baf0119802edff9b84ab1ffeffac7deaf4b9c110e63a88dfd95e"
+hash = "bdb3f35f0c44b06320e4ecc012d16faaa0f22512f3181ebd2c907ecc3b04de6f"
 
 [[files]]
 file = "config/modernfix-mixins.properties"

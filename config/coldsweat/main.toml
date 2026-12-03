@@ -14,30 +14,30 @@
 	# Defines the minimum habitable temperature
 	# Default: 0.4
 	# Range: -Infinity ~ Infinity
-	"Minimum Habitable Temperature" = 0.4
+	"Minimum Habitable Temperature" = 0.2
 	#─────────────────────────────────────────────────────────────────────────
 	# Defines the maximum habitable temperature
 	# Default: 1.511111111111111
 	# Range: -Infinity ~ Infinity
-	"Maximum Habitable Temperature" = 1.511111111111111
+	"Maximum Habitable Temperature" = 1.8
 	#─────────────────────────────────────────────────────────────────────────
 	# Rate at which the player's body temperature changes (default: 1.0 (100%))
 	# Default: 1.0
 	# Range: 0.0 ~ Infinity
-	"Rate Multiplier" = 0.5
+	"Rate Multiplier" = 0.06
 	#─────────────────────────────────────────────────────────────────────────
 	# Damage dealt to the player when they are too hot or too cold
 	# Default: 2.0
 	# Range: 0.0 ~ Infinity
-	"Temperature Damage" = 0.5
+	"Temperature Damage" = 1.0
 	#─────────────────────────────────────────────────────────────────────────
 	# The time between damage (in ticks) when the player is too hot or too cold
 	# Default: 40
 	# Range: > 1
-	"Temperature Hurt Interval" = 80
+	"Temperature Hurt Interval" = 700
 	#─────────────────────────────────────────────────────────────────────────
 	# Nullifies temperature damage and effects when the difficulty is set to peaceful
-	"Disable in Peaceful" = true
+	"Disable in Peaceful" = false
 
 	["Temperature Effects".Hot]
 		#─────────────────────────────────────────────────────────────────────────
@@ -82,17 +82,17 @@
 		"Acclimation Speed" = 0.01
 		#─────────────────────────────────────────────────────────────────────────
 		# The offset to the player's minimum habitable temperature when they acclimate to cold (first value) or hot (second value) environments
-		"Min Acclimation Range" = [-0.46, 0.23]
+		"Min Acclimation Range" = [-0.8, 0.4]
 		#─────────────────────────────────────────────────────────────────────────
 		# The offset to the player's maximum habitable temperature when they acclimate to cold (first value) or hot (second value) environments
-		"Max Acclimation Range" = [-0.23, 0.46]
+		"Max Acclimation Range" = [-0.4, 0.8]
 
 ["Grace Period"]
 	#─────────────────────────────────────────────────────────────────────────
 	# The amount of time (in ticks) after the player spawns during which they are immune to temperature effects
 	# Default: 6000
 	# Range: > 0
-	"Grace Period Length" = 12000
+	"Grace Period Length" = 6000
 	#─────────────────────────────────────────────────────────────────────────
 	# Enables the grace period
 	"Grace Period Enabled" = true
