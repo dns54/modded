@@ -2065,11 +2065,6 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
-file = "mods/immersive-snow-reloaded.pw.toml"
-hash = "68ca307471f8d9f31cb4ba07b7e1c7d444af3376644b25fe01d0e23f2ee003b9"
-metafile = true
-
-[[files]]
 file = "mods/integrated-api.pw.toml"
 hash = "b7cfca17d3eacf7f687a92cd6a9982595575b96bf59c32abdf02f48b4736c05f"
 metafile = true
@@ -2317,11 +2312,6 @@ metafile = true
 [[files]]
 file = "mods/spice-of-life-carrot-edition.pw.toml"
 hash = "e520ad446364dff7dd50896108a96140f3f5598b72003dade5b17308fa9ef2a9"
-metafile = true
-
-[[files]]
-file = "mods/streams-reflowing.pw.toml"
-hash = "2d411b12c4877129c1b17963fb7b106c0311d87719b4dff8e5639e947f0454f5"
 metafile = true
 
 [[files]]
