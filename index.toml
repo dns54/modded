@@ -1976,7 +1976,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "0058933d8c4f7f49bffee81799feb68d557e3b805dcbd48a0263c81acd707a11"
+hash = "31883083979e7bb9439af3bf036ceefafd6c22ed3d98881dada573f7cdde9c98"
 metafile = true
 
 [[files]]
@@ -2062,6 +2062,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+metafile = true
+
+[[files]]
+file = "mods/immersive-snow-reloaded.pw.toml"
+hash = "68ca307471f8d9f31cb4ba07b7e1c7d444af3376644b25fe01d0e23f2ee003b9"
 metafile = true
 
 [[files]]
@@ -2275,6 +2280,11 @@ hash = "a5f34b7110b5b16ab5b911d6f993c2a15f03f30aad6c111de591fae2f314aef7"
 metafile = true
 
 [[files]]
+file = "mods/snow-imprints.pw.toml"
+hash = "5e263b6eedad21a622e270bb63255fc79bad7158f203fd023e6498d38ff979cd"
+metafile = true
+
+[[files]]
 file = "mods/snow-real-magic.pw.toml"
 hash = "c7285624980392f4719a76819691250ecec027be873ee29023d9209bf3b67dc7"
 metafile = true
@@ -2327,11 +2337,6 @@ metafile = true
 [[files]]
 file = "mods/tectonic.pw.toml"
 hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
-metafile = true
-
-[[files]]
-file = "mods/the-roads-more-travelled.pw.toml"
-hash = "f65b4e90302b592586700eb2b2aa23026f1a785b22f1835b1457593f2d020a4f"
 metafile = true
 
 [[files]]
