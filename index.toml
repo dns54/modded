@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/frostiful.json"
+hash = "459352c6862b5af318fe09c466297b46a848067d77981fbbb465f857feb0176b"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
@@ -1739,6 +1743,10 @@ hash = "34772e30d131202ff069a51d8242784e29623ae6aa8a2c0d55aef5c59d301618"
 [[files]]
 file = "kubejs/server_scripts/festive_foods.js"
 hash = "1ec5ccd0e373a71c7a4016457247ca9c5ca90cec66bfb84be19b86ed7a90aed6"
+
+[[files]]
+file = "kubejs/server_scripts/frostiful_compat.js"
+hash = "0489b7f56d65df4b845234f4a164a3691c99ae429c2ca5fb180cb24f4692337e"
 
 [[files]]
 file = "kubejs/server_scripts/horse_meat.js"
