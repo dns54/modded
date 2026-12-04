@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/coldsweat/client.toml"
+hash = "2449d61284379a9ab89a3f07b58290f907933cfc9424a2190ac554869046ed6f"
+
+[[files]]
+file = "config/coldsweat/main.toml"
+hash = "543c46f5a8fccbeba280437f25b6a7a30ea1e26af6c998a8de8c22318dabe684"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
@@ -1802,7 +1810,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "fc8954e0d3fa66b917d2c84ee04d07b073a9eb6f719d09e1ff85527c1d61a10e"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
@@ -1967,7 +1975,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "e0be0290332d12aa066c39ce5509bf9badc636c1b7272aee15d538bb7e90879f"
+hash = "0b15f42d5cd2a028556ee45edb26d2709d4dd1b6dd09e4fa485ef1fb967e5b86"
 metafile = true
 
 [[files]]
@@ -2342,7 +2350,7 @@ metafile = true
 
 [[files]]
 file = "mods/waystones.pw.toml"
-hash = "870219130f6ab3005d0ed77ff73070074bd2780f09ef67f57d5d9a2199b40e9f"
+hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
 
 [[files]]
@@ -2372,5 +2380,5 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
 metafile = true

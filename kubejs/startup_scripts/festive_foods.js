@@ -3,7 +3,6 @@
 // Item textures: kubejs/assets/kubejs/textures/item/<id>.png.
 // 3D block models/textures/blockstates: strict 1:1 FD voxel scale.
 // Tags, recipes & loot tables: server_scripts/festive_foods.js.
-// Cold Sweat warmth values: config/coldsweat/item.toml.
 
 const FestiveSoundType = Java.loadClass('net.minecraft.world.level.block.SoundType')
 const FDPieBlock = Java.loadClass('vectorwing.farmersdelight.common.block.PieBlock')
