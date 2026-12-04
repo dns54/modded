@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/coldsweat/main.toml"
-hash = "bdb3f35f0c44b06320e4ecc012d16faaa0f22512f3181ebd2c907ecc3b04de6f"
-
-[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
