@@ -1826,6 +1826,16 @@ hash = "e1f4a53e3e52b534add5dd018597fefd345d9bd6350b9c46ef0ec281fc62af8e"
 metafile = true
 
 [[files]]
+file = "mods/beltborne-lanterns-accessories-layer.pw.toml"
+hash = "f2b037021bb0510627b38f06e96c1b9bce92a3b8bc57a26a098177a5dc08b01b"
+metafile = true
+
+[[files]]
+file = "mods/beltborne-lanterns.pw.toml"
+hash = "075359f5bddddabc3a5feb2c8d0405cd3ee50db5f869b228018ec435c8ea0070"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
