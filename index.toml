@@ -1,14 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/coldsweat/client.toml"
-hash = "2449d61284379a9ab89a3f07b58290f907933cfc9424a2190ac554869046ed6f"
-
-[[files]]
-file = "config/coldsweat/main.toml"
-hash = "543c46f5a8fccbeba280437f25b6a7a30ea1e26af6c998a8de8c22318dabe684"
-
-[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
@@ -1758,7 +1750,7 @@ hash = "d2000c375333b3f571362672cc6431293737bfa57d637db0dfbad633355b1e3e"
 
 [[files]]
 file = "kubejs/startup_scripts/christmas_accessories.js"
-hash = "92fb6639b460052efb738951bfbc9382fbe38d484d131d947521c63463e5e4e8"
+hash = "1c30a29064d38bebe9e3175364d855c8d71d7889eaabb97e1926da6fbf1421cc"
 
 [[files]]
 file = "kubejs/startup_scripts/computercraft_items.js"
@@ -1766,7 +1758,7 @@ hash = "88db7da674643682767ca1086eb47deaf45356524f72239be64634da3ed79ad4"
 
 [[files]]
 file = "kubejs/startup_scripts/festive_foods.js"
-hash = "bd7a32946f6a3b977c9b85e9b6711ed6a89a42d93a2ba3e4d679c92598527105"
+hash = "2d925d90dfc7407abc95b99d0ec24d1fbee90e2f860e96c66f41730a9749dd41"
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
@@ -1866,11 +1858,6 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
-metafile = true
-
-[[files]]
-file = "mods/cold-sweat.pw.toml"
-hash = "9e1ebf962e6178fc60a416fd43d8b8dc5368fecf0127d93c73346fd73d0919a7"
 metafile = true
 
 [[files]]
@@ -2201,6 +2188,11 @@ metafile = true
 [[files]]
 file = "mods/no-mans-land.pw.toml"
 hash = "d5cef080d071a3e9dcc3514417fd8eedbaa1da5c79a28a0989b2beaa7164835f"
+metafile = true
+
+[[files]]
+file = "mods/overflowing-bars.pw.toml"
+hash = "cb40fc0e1e0a3338d57b34a5ba2612ae9a9f0e32619695c4da637a98b4e52cf3"
 metafile = true
 
 [[files]]
