@@ -1900,7 +1900,7 @@ metafile = true
 
 [[files]]
 file = "mods/colorwheel.pw.toml"
-hash = "c7f9286eabbfd298a73a92dc91031a27a8551a7cda8656f2173a4ba8cc0ac1a2"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
 
 [[files]]
@@ -2341,6 +2341,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+metafile = true
+
+[[files]]
+file = "mods/sooty-chimneys.pw.toml"
+hash = "924b292f54a9a8c7196773b03e1f503a0eb70af4c0aa06a02bfb6c8f4617c660"
 metafile = true
 
 [[files]]
