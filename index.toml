@@ -1790,7 +1790,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "77a64771394392c291b5eca89943972f3e9d42c0f66c01fc755d07c7a1bbc5cd"
+hash = "c2fb51dbf87b9d684fb3ce3a09bb15d210f8d65bd113e9de0e4d72ac36bf8a11"
 metafile = true
 
 [[files]]
@@ -2100,7 +2100,7 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-api.pw.toml"
-hash = "b7cfca17d3eacf7f687a92cd6a9982595575b96bf59c32abdf02f48b4736c05f"
+hash = "7e1463746a1d3e03699c4cbe7c772340fdc7e612acb2803aef000bdefb90fece"
 metafile = true
 
 [[files]]
@@ -2241,6 +2241,11 @@ metafile = true
 [[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true
 
 [[files]]
