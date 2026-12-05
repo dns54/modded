@@ -1804,6 +1804,11 @@ hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
+file = "mods/astikorcarts-redux.pw.toml"
+hash = "5d9bdb9a8bcd02fe6f867d52c52a8f20100422de6db324b02543a1d2aff362fa"
+metafile = true
+
+[[files]]
 file = "mods/asyncparticles.pw.toml"
 hash = "63a480658fe7579453ce3e18d9a1622d062767ecfb09fdf18ceb6db47b560f23"
 metafile = true
@@ -2069,6 +2074,11 @@ hash = "97344bc7bf1a1fc945bfce66e66b0cb8f3325f70c2d3f4e5488e4a1a400cb54e"
 metafile = true
 
 [[files]]
+file = "mods/horseman.pw.toml"
+hash = "48a90e4fb9f09c27e0cd4d7a202d2b22806bcfe7ee2d3d99ddff214838cc2da3"
+metafile = true
+
+[[files]]
 file = "mods/hybrid-api.pw.toml"
 hash = "d2a5dbd90b927d700febdfb08bd2ce5ef1ab5684fa1eee5ca2dc5e1a412f6551"
 metafile = true
@@ -2081,11 +2091,6 @@ metafile = true
 [[files]]
 file = "mods/hybrid-delights.pw.toml"
 hash = "61c1fed5f3c3ee49c74560b0f3e0a177016a273648f32c1b20cd9db84caf33e3"
-metafile = true
-
-[[files]]
-file = "mods/icys-better-horses.pw.toml"
-hash = "d3047b5517cbe741111e185d8f1a6f246abd7d01f5197bb82e5c8fe693af2e0b"
 metafile = true
 
 [[files]]
@@ -2206,11 +2211,6 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
-metafile = true
-
-[[files]]
-file = "mods/modonomicon.pw.toml"
-hash = "f527b20bcb20d862d1679b4c02d40fd736690175a95789ec5a810c49063881c4"
 metafile = true
 
 [[files]]
