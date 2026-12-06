@@ -1749,10 +1749,6 @@ file = "kubejs/server_scripts/frostiful_compat.js"
 hash = "0489b7f56d65df4b845234f4a164a3691c99ae429c2ca5fb180cb24f4692337e"
 
 [[files]]
-file = "kubejs/server_scripts/horse_meat.js"
-hash = "de89e9285635b6294db729a2daf5134638cbf69810fee4b5dd288d6e2ac9d965"
-
-[[files]]
 file = "kubejs/server_scripts/winter_lock.js"
 hash = "d2000c375333b3f571362672cc6431293737bfa57d637db0dfbad633355b1e3e"
 
