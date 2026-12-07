@@ -1136,6 +1136,11 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
+file = "mods/loconautics.pw.toml"
+hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
+metafile = true
+
+[[files]]
 file = "mods/lodestonelib.pw.toml"
 hash = "f5d0701055478e980b50849f199f266e6ab1940277a17ad2e5060df0d978be83"
 metafile = true
@@ -1327,12 +1332,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "dd945602b75e990a597fda385e5bbeefb2e02c580974d779df286be65f6a0a1d"
+hash = "97a4808908b00b2f4b53cd3ae7b0b591a4f5ba866889c6be456fe86ef818b03b"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "a716161a4dd3d0a6818ad797f6f4e3ee3c4908a57bd87b31094654882aa4bb93"
+hash = "fa2b7bc69a408d811767086dcb22d40fbaffba841e67749f243cd766a2db9ac4"
 metafile = true
 
 [[files]]
