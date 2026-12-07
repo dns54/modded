@@ -721,11 +721,6 @@ hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
-file = "mods/architectury-api.pw.toml"
-hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
-metafile = true
-
-[[files]]
 file = "mods/astikorcarts-redux.pw.toml"
 hash = "5d9bdb9a8bcd02fe6f867d52c52a8f20100422de6db324b02543a1d2aff362fa"
 metafile = true
@@ -803,6 +798,11 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
 metafile = true
 
 [[files]]
@@ -1071,6 +1071,11 @@ hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
+file = "mods/irisbonk.pw.toml"
+hash = "7871f24e8175a3ed712e8f5d33a042743771b183313183d5530dc1357c40e7c5"
+metafile = true
+
+[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "7b2a2b43fe954008be6c638acb6c10586af817fa56b124b407dc23563b9675c1"
 metafile = true
@@ -1161,11 +1166,6 @@ hash = "450ed5663bf1d12ffddc78eda5aa56cb7808cbdac6db8102d18461361aaa555f"
 metafile = true
 
 [[files]]
-file = "mods/markdownmanual.pw.toml"
-hash = "f16f12f50147b493bc8b321ab26337b78cb892efdcf48cef6ddddefa1d4ea927"
-metafile = true
-
-[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
 metafile = true
@@ -1208,11 +1208,6 @@ metafile = true
 [[files]]
 file = "mods/no-mans-land.pw.toml"
 hash = "d5cef080d071a3e9dcc3514417fd8eedbaa1da5c79a28a0989b2beaa7164835f"
-metafile = true
-
-[[files]]
-file = "mods/opencomputers-ii.pw.toml"
-hash = "8500cde59334352ed5a8bc8ade4e5e965079e19c63c605e80d58882889ae516e"
 metafile = true
 
 [[files]]
@@ -1406,8 +1401,23 @@ hash = "0ea8ab3c8eebc336062f5e2da28c50f460fdc555913a9a66e4f27972c3a5e1ef"
 metafile = true
 
 [[files]]
+file = "mods/veil-bonk.pw.toml"
+hash = "4bcac2b12c0355cc2e8beb0a8056845e12b1503f1ca31cdb61babd9c30607387"
+metafile = true
+
+[[files]]
+file = "mods/veil.pw.toml"
+hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
+metafile = true
+
+[[files]]
 file = "mods/velvet-api.pw.toml"
 hash = "689739dbc65768a51d31729598352c5cac3fd9369203bea125d745112bba23b0"
+metafile = true
+
+[[files]]
+file = "mods/vista_tv.pw.toml"
+hash = "971bc865a3dd7c97b14f3a1f412f1367545c41571a2ac48869dafae24d3b1e64"
 metafile = true
 
 [[files]]
