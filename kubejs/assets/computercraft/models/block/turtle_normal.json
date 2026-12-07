@@ -1,7 +1,0 @@
-{
-	"parent": "computercraft:block/turtle_base",
-	"textures": {
-		"0": "computercraft:block/turtle_normal",
-		"particle": "computercraft:block/turtle_normal"
-	}
-}
