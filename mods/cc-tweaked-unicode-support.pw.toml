@@ -1,0 +1,13 @@
+name = "CC: Tweaked Unicode Support"
+filename = "cc_tweaked_unicode_support-1.21.1-neoforge-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rs5qthkA/versions/uhTiPJvG/cc_tweaked_unicode_support-1.21.1-neoforge-1.0.4.jar"
+hash-format = "sha512"
+hash = "4556748da885a0032c4fea1905b8254e5c83c6116b7099cd48fee2aad3d406c02b0b5eceac02942c00680df28445b602857a2c6c29520793834053c453993e97"
+
+[update]
+[update.modrinth]
+mod-id = "rs5qthkA"
+version = "uhTiPJvG"

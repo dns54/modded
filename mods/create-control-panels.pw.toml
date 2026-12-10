@@ -1,0 +1,13 @@
+name = "Create Control Panels"
+filename = "create_controlling-neoforge-0.3.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "89ab5ddebebb83d62b8fb79a67b0e319b6742502"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10140639
+project-id = 1773450

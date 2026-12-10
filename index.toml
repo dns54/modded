@@ -721,6 +721,11 @@ hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
+metafile = true
+
+[[files]]
 file = "mods/asyncparticles.pw.toml"
 hash = "63a480658fe7579453ce3e18d9a1622d062767ecfb09fdf18ceb6db47b560f23"
 metafile = true
@@ -781,6 +786,11 @@ hash = "05884675211a3b35feddbdef24e8da4d970954a21e5e5586a9bf5a97a1103033"
 metafile = true
 
 [[files]]
+file = "mods/blocks-bogies.pw.toml"
+hash = "07f30551060d5eb77a36ad9eb26131751d790d8e43378faf4143c6f53f0da245"
+metafile = true
+
+[[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
 metafile = true
@@ -788,6 +798,21 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
+metafile = true
+
+[[files]]
+file = "mods/cc-graphics.pw.toml"
+hash = "b04ec453e62bb149c60b87732450855e9b6fd4334992f88d630e381929b53d84"
+metafile = true
+
+[[files]]
+file = "mods/cc-simple-voice-microphone-integration.pw.toml"
+hash = "2c65fde7e5de1932dffca34515b51b6b368ca2998c86e619e1012a11ca623184"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked-unicode-support.pw.toml"
+hash = "9d22abd7e178da62d70c485bdd42b887e89f0f4e6eeef29e2a029ada837e8e50"
 metafile = true
 
 [[files]]
@@ -809,6 +834,10 @@ metafile = true
 file = "mods/colorwheel.pw.toml"
 hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
+
+[[files]]
+file = "mods/computercraft_cee_addon-1.0.0+86f9ab3.jar"
+hash = "3a801a8686c197fc2671911e374c2de0c54b2cb302d8cabb24066682baaea56e"
 
 [[files]]
 file = "mods/controlling.pw.toml"
@@ -846,6 +875,11 @@ hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
+file = "mods/create-control-panels.pw.toml"
+hash = "8118f894872a3ebde079f9127275594f38bee34991f52e928e46a35d6fc33aad"
+metafile = true
+
+[[files]]
 file = "mods/create-deco.pw.toml"
 hash = "67a405e6307f900d168deaa954a4309c3b44a6025e4efd7b8e774b6f9d3a69cd"
 metafile = true
@@ -873,6 +907,16 @@ metafile = true
 [[files]]
 file = "mods/create-integrated-farming.pw.toml"
 hash = "c9506b73dff84761324a0248757ebe255164a8c92f759360a4191e53e6228466"
+metafile = true
+
+[[files]]
+file = "mods/create-simurail.pw.toml"
+hash = "5e3953835097abddaf6433051da33c4fa57a4bbdd5877f12912ca4d0a663eb8a"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails-1.21.1.pw.toml"
+hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
 metafile = true
 
 [[files]]
@@ -1098,6 +1142,11 @@ metafile = true
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "ebf0dae777cc19c354a662dc8144009dff7269b2d05624b4591fcb7de56fc14e"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-alpine-whispers.pw.toml"
+hash = "1e4078278d88d4d8113b2df2689e700673b71c08a1c14fb1c28c59cb01ae7e56"
 metafile = true
 
 [[files]]
