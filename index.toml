@@ -1290,6 +1290,11 @@ hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
+file = "mods/ruminate.pw.toml"
+hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
+metafile = true
+
+[[files]]
 file = "mods/rustic-delight.pw.toml"
 hash = "ac9db8b319aa7a53d06c5209998dcf8a2d9a6bd17fbd14c3f6dd859727d434a7"
 metafile = true
@@ -1316,7 +1321,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
+hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
 metafile = true
 
 [[files]]
