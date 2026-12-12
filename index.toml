@@ -1065,6 +1065,11 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/immersive-seasons.pw.toml"
+hash = "e474c8e20a7a797b4c109a159701b4398045f00594a4a2c00598ecace267b999"
+metafile = true
+
+[[files]]
 file = "mods/integrated-aether.pw.toml"
 hash = "feb09404523f9947d8e9de2e786952d88bceaf77f6c6d1369dd4620eabedc471"
 metafile = true
