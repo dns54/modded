@@ -827,7 +827,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "5ecab3df023a066302f62b2d25d5417a07a3a727d2b675b58274623d9e06b22d"
+hash = "d7e6ba08f546f1af45a43ccd5daa37a7c80313713fe6157018e9820813175b54"
 metafile = true
 
 [[files]]
@@ -912,6 +912,11 @@ metafile = true
 [[files]]
 file = "mods/create-simurail.pw.toml"
 hash = "5e3953835097abddaf6433051da33c4fa57a4bbdd5877f12912ca4d0a663eb8a"
+metafile = true
+
+[[files]]
+file = "mods/create-split-the-atom.pw.toml"
+hash = "a12ccc41931933d11f8da62e20e91723d6f738ebeacea38c6ca7b83d8614e866"
 metafile = true
 
 [[files]]
@@ -1066,7 +1071,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-seasons.pw.toml"
-hash = "e474c8e20a7a797b4c109a159701b4398045f00594a4a2c00598ecace267b999"
+hash = "7bde0a28a06412b92aae04b59c1e46850692fab180d75d3254984eeff1f325ee"
 metafile = true
 
 [[files]]
@@ -1201,7 +1206,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "e76597d2a6e250298c0c377b8541926e12aef59bfe73a6d7b062ee9e5881c798"
+hash = "40ea8f866fbe03a1332a2afc05aab3a4ccbe9c818c18b7f563b23ad82b7b23ad"
 metafile = true
 
 [[files]]
