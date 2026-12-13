@@ -807,7 +807,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
@@ -865,6 +865,11 @@ hash = "8118f894872a3ebde079f9127275594f38bee34991f52e928e46a35d6fc33aad"
 metafile = true
 
 [[files]]
+file = "mods/create-design-n-decor.pw.toml"
+hash = "e05bc0c3ee97da0dfcf9dabd3c3eaee0e90819091ead3f500ddc3b1caf77fe54"
+metafile = true
+
+[[files]]
 file = "mods/create-diesel-generators.pw.toml"
 hash = "c9a4c5929341af6f88616f13151b3efdc44eb868db7d9c01ba5300ef96d9b8a3"
 metafile = true
@@ -912,6 +917,11 @@ metafile = true
 [[files]]
 file = "mods/creativecore.pw.toml"
 hash = "a48d51c25cb52354a3301b43788756f919ad547d3607bd9fac2fe3ef7bfbd688"
+metafile = true
+
+[[files]]
+file = "mods/ctm.pw.toml"
+hash = "e0b7b35b16b7bd9bd494a4e32c2b5058bb67fa4b0979e33551fe40247ea937ef"
 metafile = true
 
 [[files]]
@@ -982,11 +992,6 @@ metafile = true
 [[files]]
 file = "mods/frostiful.pw.toml"
 hash = "8f844c7794b54157357143e1a5518ab53656a0062f3c86d8c87f6e661a511754"
-metafile = true
-
-[[files]]
-file = "mods/fusion-connected-textures.pw.toml"
-hash = "ed3ea4a28a0e9c706c4d69a9cec0211caa51883068a9df631c53176fc06a4096"
 metafile = true
 
 [[files]]
@@ -1160,7 +1165,7 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-alpine-whispers.pw.toml"
-hash = "1e4078278d88d4d8113b2df2689e700673b71c08a1c14fb1c28c59cb01ae7e56"
+hash = "56b67b63daea9e2654c96be6419e795153d5e56436fa967a29a0a4e508ccfa50"
 metafile = true
 
 [[files]]
@@ -1215,7 +1220,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "40ea8f866fbe03a1332a2afc05aab3a4ccbe9c818c18b7f563b23ad82b7b23ad"
+hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
 
 [[files]]
@@ -1450,7 +1455,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil-bonk.pw.toml"
-hash = "4bcac2b12c0355cc2e8beb0a8056845e12b1503f1ca31cdb61babd9c30607387"
+hash = "bbfabe5cc57bdfdf9ed493f4b50156be1b8c83891049852fc9b48c5d0e5d56b6"
 metafile = true
 
 [[files]]
@@ -1465,7 +1470,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "4699d6a6192460ce797feb111f3f665e889a532a22cc380888d9dafe99c67160"
+hash = "be12c33e62c21f92406f85f7d95bb6c200e8e6feb59774a906a1637a1c72bce5"
 metafile = true
 
 [[files]]

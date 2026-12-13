@@ -1,13 +1,13 @@
 name = "Veil Bonk"
-filename = "veil_bonk-1.21.1-0.3.2-neoforge.jar"
+filename = "veil_bonk-1.21.1-0.3.3-neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/uS8gMGuE/versions/qc0dkIux/veil_bonk-1.21.1-0.3.2-neoforge.jar"
+url = "https://cdn.modrinth.com/data/uS8gMGuE/versions/ETZEjXZe/veil_bonk-1.21.1-0.3.3-neoforge.jar"
 hash-format = "sha512"
-hash = "53de6a0c4b80b1be3e79d3a4a4fbc2839355a10dc2dc1e7952a064b2b63ab814da0841d06b061b2b2fd476b99ab62268b2aeac8e84e4edce21852993326821b1"
+hash = "3caf792c13141fd254588ce1fcf808b73f49d10ef6f444df88ffc6c7787e4f195bfbc3f4462c55e5806991280fc8250be283f819630fc0a9623ba96326f06ad7"
 
 [update]
 [update.modrinth]
 mod-id = "uS8gMGuE"
-version = "qc0dkIux"
+version = "ETZEjXZe"
