@@ -1,7 +1,8 @@
 {
   "schema_version": 2,
   "default_packs": [
-    "mod/industrialhellscape:resourcepacks/inhell_ctm_textures"
+    "mod/industrialhellscape:resourcepacks/inhell_ctm_textures",
+    "file/AetherAdornments v.1.0.zip"
   ],
   "pack_overrides": {
     "mod/industrialhellscape:resourcepacks/inhell_ctm_textures": {
@@ -11,6 +12,12 @@
     },
     "mod/industrialhellscape:resourcepacks/inhell_fusion_textures": {
       "hidden": true
+    },
+    "file/AetherAdornments v.1.0.zip": {
+      "default_position": "TOP",
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
     }
   }
 }

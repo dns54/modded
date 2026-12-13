@@ -10,7 +10,7 @@ hash = "88cacd906daa069c329e8441cda6239b84377a611620055c63e1bb39fd10ac72"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "d29eaeeec6bbe377fac4c9241d1da98c3bf42d446fbb34c2277e04d3d726eb73"
+hash = "7ce8ce4fae522e27cd769428f4452b7d480bce6e18b6f6f5f64ef306c9a988c7"
 
 [[files]]
 file = "config/rusticdelight-common.toml"
@@ -1153,6 +1153,16 @@ hash = "7871f24e8175a3ed712e8f5d33a042743771b183313183d5530dc1357c40e7c5"
 metafile = true
 
 [[files]]
+file = "mods/irons-artifice.pw.toml"
+hash = "536b76de549036e2dfe6d159d84427eae3a50c7e7466bf181b91deeb21a2ef8f"
+metafile = true
+
+[[files]]
+file = "mods/irons-jewelry.pw.toml"
+hash = "42fc720ae8e49004d59c46ee3bfd0579b65048c06a51aa65883b114f71560dde"
+metafile = true
+
+[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "7b2a2b43fe954008be6c638acb6c10586af817fa56b124b407dc23563b9675c1"
 metafile = true
@@ -1590,6 +1600,11 @@ metafile = true
 [[files]]
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/aether-adornments.pw.toml"
+hash = "e1385a0fc84dd754493414cb96b9368e8e218e08b43dbca2403a25b18382d22f"
 metafile = true
 
 [[files]]

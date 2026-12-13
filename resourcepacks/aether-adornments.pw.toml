@@ -1,0 +1,13 @@
+name = "Aether Adornments"
+filename = "AetherAdornments v.1.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/2bOgwWpB/versions/469r59g9/AetherAdornments%20v.1.0.zip"
+hash-format = "sha512"
+hash = "dab4a452b420f8e48d2807d44f0c9ff3fc66dd172553de808565fe1d1e453e7af0f7a301b4b469d4433b3e87fc0f710a0215813ac916cae2f3b7c26fb223721e"
+
+[update]
+[update.modrinth]
+mod-id = "2bOgwWpB"
+version = "469r59g9"
