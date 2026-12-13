@@ -1,0 +1,13 @@
+name = "JEIOptimizer"
+filename = "jeioptimizer-1.21.1-1.2.3-19.76.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/GRvMb5oF/versions/EaulIFkA/jeioptimizer-1.21.1-1.2.3-19.76.jar"
+hash-format = "sha512"
+hash = "65dcfc0c5596ec01a52cbdc4277878f2adae3ba0a1b5cc65d0516abca0aed7f9f47b7172adcc12406cf776c9707ecebc318b8c676a4e3bbe97dadf46766fe8e4"
+
+[update]
+[update.modrinth]
+mod-id = "GRvMb5oF"
+version = "EaulIFkA"
