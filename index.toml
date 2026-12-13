@@ -1169,6 +1169,11 @@ hash = "56b67b63daea9e2654c96be6419e795153d5e56436fa967a29a0a4e508ccfa50"
 metafile = true
 
 [[files]]
+file = "mods/lets-do-foundation.pw.toml"
+hash = "eede425f26764e520d80d6d76f132b450eab91b1c3ac642b62f2e613444a3818"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
