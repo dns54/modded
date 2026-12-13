@@ -1318,6 +1318,11 @@ hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
+file = "mods/modpack-fixes.pw.toml"
+hash = "215362866b8f7aa1fbb88d87c04f6de03974cf216e6b06bf4686980cc11ce9d4"
+metafile = true
+
+[[files]]
 file = "mods/moonlight.pw.toml"
 hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
