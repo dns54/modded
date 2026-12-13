@@ -1194,8 +1194,8 @@ hash = "450ed5663bf1d12ffddc78eda5aa56cb7808cbdac6db8102d18461361aaa555f"
 metafile = true
 
 [[files]]
-file = "mods/memorymod.pw.toml"
-hash = "6dad1d71bb398e6d14bcb8dae311243c8a553d96aa4d0a8a43e6485057f6b6ab"
+file = "mods/memguard.pw.toml"
+hash = "e23a60dfd9bf167fd3391b5c5aee1e3e1cdd6f91bf0f36956826365b4b79f2b5"
 metafile = true
 
 [[files]]
