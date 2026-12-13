@@ -1,0 +1,13 @@
+name = "Immersive Portals Revamped"
+filename = "immersive_portals_revamped-2.10.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5e76e5a7646c39f59f01cdbe2b27f4251f07317c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10139182
+project-id = 1735987

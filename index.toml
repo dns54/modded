@@ -1070,6 +1070,11 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/immersive-portals-aeronautics.pw.toml"
+hash = "44883ce8439dd2b9820a9a1997ca5e9f372ad48355729b30d01d2be2ff356814"
+metafile = true
+
+[[files]]
 file = "mods/immersive-seasons.pw.toml"
 hash = "7bde0a28a06412b92aae04b59c1e46850692fab180d75d3254984eeff1f325ee"
 metafile = true
@@ -1446,7 +1451,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "4699d6a6192460ce797feb111f3f665e889a532a22cc380888d9dafe99c67160"
+hash = "be12c33e62c21f92406f85f7d95bb6c200e8e6feb59774a906a1637a1c72bce5"
 metafile = true
 
 [[files]]
