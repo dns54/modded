@@ -1070,8 +1070,8 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
-file = "mods/immersive-portals-aeronautics.pw.toml"
-hash = "44883ce8439dd2b9820a9a1997ca5e9f372ad48355729b30d01d2be2ff356814"
+file = "mods/immersive-portals-neoforge.pw.toml"
+hash = "ac0f4ecde3f081c4b951981b3d2ea8c08b49e61399b13a91e23d84c59306cac1"
 metafile = true
 
 [[files]]
@@ -1097,6 +1097,11 @@ metafile = true
 [[files]]
 file = "mods/integrated-villages.pw.toml"
 hash = "db54cb927f9cd27005bd0eff8ca9567153982fd3953da4e33a1b0c89bfb421f2"
+metafile = true
+
+[[files]]
+file = "mods/ipsable.pw.toml"
+hash = "69729173ade9613667fbe75268d96341844b5882de4bfb0acf7867f05d1c66c8"
 metafile = true
 
 [[files]]
