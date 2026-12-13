@@ -9,6 +9,10 @@ file = "config/naturalist-server.toml"
 hash = "88cacd906daa069c329e8441cda6239b84377a611620055c63e1bb39fd10ac72"
 
 [[files]]
+file = "config/resourcepackoverrides.json"
+hash = "d29eaeeec6bbe377fac4c9241d1da98c3bf42d446fbb34c2277e04d3d726eb73"
+
+[[files]]
 file = "config/rusticdelight-common.toml"
 hash = "d5aa493c7f650e8c6734bdb00cbd897dfeb4c73665cc94f2838b783cbbebae11"
 
@@ -686,6 +690,16 @@ hash = "20dfb8bc6554a13dc19b606224923c3167ec1b8bb37f6c8bfe812e07980dc2c4"
 metafile = true
 
 [[files]]
+file = "mods/accessories-compat-layer.pw.toml"
+hash = "b77da93300cfb9a239aa33ad731f9672ae3c74d3218aa149df89449962cb8594"
+metafile = true
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
+metafile = true
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
 metafile = true
@@ -921,7 +935,7 @@ metafile = true
 
 [[files]]
 file = "mods/ctm.pw.toml"
-hash = "e0b7b35b16b7bd9bd494a4e32c2b5058bb67fa4b0979e33551fe40247ea937ef"
+hash = "fa13d87b5db41c2f963a919872ef276dd44ef0567f3cd23ca8dbe7b923e8a7ac"
 metafile = true
 
 [[files]]
@@ -1296,6 +1310,11 @@ metafile = true
 [[files]]
 file = "mods/redomesticate.pw.toml"
 hash = "66d251d672f39321ed485afc80b34233a464c9a43845c442ab607bcfce5664eb"
+metafile = true
+
+[[files]]
+file = "mods/resource-pack-overrides.pw.toml"
+hash = "b8101dca20d054277d99e75b43dd8db44dea64a761d2ab69fdda9f6d59d9e6f1"
 metafile = true
 
 [[files]]
