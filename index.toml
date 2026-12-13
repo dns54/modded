@@ -750,6 +750,11 @@ hash = "63a480658fe7579453ce3e18d9a1622d062767ecfb09fdf18ceb6db47b560f23"
 metafile = true
 
 [[files]]
+file = "mods/atlas-api.pw.toml"
+hash = "4d611e688a4c09c69c90b5070e54e9dc13510d26e156b8bd12907ccd10048537"
+metafile = true
+
+[[files]]
 file = "mods/azurelib.pw.toml"
 hash = "ec80c2b62fbf93a70aae05bdcedf59102bab665a9f5cc3991998a7e448e106ac"
 metafile = true
