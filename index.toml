@@ -705,6 +705,16 @@ hash = "74861362fa4cd4d10b2d9f07937526e00c8a2c978ef548f5a7037ba4715261f2"
 metafile = true
 
 [[files]]
+file = "mods/advanced-core-info.pw.toml"
+hash = "256899955fcb35137c834f7791eb8c628e2546f1c512667db46064f28c7f3f07"
+metafile = true
+
+[[files]]
+file = "mods/advanced-loot-info.pw.toml"
+hash = "7ad3dc89e97e2dfc764b2fd4075226a42479f028d4e3d66e004d71939b148616"
+metafile = true
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
 metafile = true
@@ -994,6 +1004,11 @@ hash = "320e38a0bb24767b93473c7d6c969c8ed4e3bf014d7db36a74ad646504ed16ce"
 metafile = true
 
 [[files]]
+file = "mods/emi.pw.toml"
+hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
+metafile = true
+
+[[files]]
 file = "mods/euphoria-patches.pw.toml"
 hash = "041674b7b42be0e3dfed5759bd162a4ab1f4a2fa9a9216ef7057c459d856faa4"
 metafile = true
@@ -1206,11 +1221,6 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
-metafile = true
-
-[[files]]
-file = "mods/jeioptimizer.pw.toml"
-hash = "b5cb526ba5dcf6ceff23d706e5eae03b5b5f2a523510ccb78ea5ba614cee07c0"
 metafile = true
 
 [[files]]
