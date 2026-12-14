@@ -1,13 +1,13 @@
 name = "Create: Split the Atom"
-filename = "sta-0.7.0.jar"
+filename = "sta-0.7.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "233ef3ef7d6077abb8865c19ab95419116eac25c"
+hash = "06f9c298b34c38c1b6d8c2efe9427d4a77ca3b1b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10244063
+file-id = 10309927
 project-id = 1858816
