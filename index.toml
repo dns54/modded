@@ -1004,6 +1004,11 @@ hash = "320e38a0bb24767b93473c7d6c969c8ed4e3bf014d7db36a74ad646504ed16ce"
 metafile = true
 
 [[files]]
+file = "mods/emi-jei-grid-fix.pw.toml"
+hash = "cf9e405ce7fbed3b8f67a28199011366dd0d949d3f00559ec426092fc6db2de4"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
 metafile = true
