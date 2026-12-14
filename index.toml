@@ -645,16 +645,6 @@ file = "kubejs/config/web_server.json"
 hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
-file = "kubejs/data/better-combat-x-cataclysm-spellbooks-compatibility.pw.toml"
-hash = "93ae22d386c3d6708f61d72eeb2716065dfbb934f3f5c5553beb3be6aa596dd3"
-metafile = true
-
-[[files]]
-file = "kubejs/data/create-computercraft-recipes.pw.toml"
-hash = "703897ad61aafe06e96aa7bc366a23d731a4f045447dbcc79763334213cc179a"
-metafile = true
-
-[[files]]
 file = "kubejs/data/kubejs/curios/entities/players.json"
 hash = "9c38bbbff1dd3027419eaf6c7b5fcd4457a1ba1f6f5b7bc1ed04a3c44329c71b"
 
@@ -805,6 +795,11 @@ hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
 
 [[files]]
+file = "mods/better-combat-x-cataclysm-spellbooks-compatibility.pw.toml"
+hash = "9ad7eb1595c5b0c11a083423af79531610ef44edcf977791e0d41114f74679c1"
+metafile = true
+
+[[files]]
 file = "mods/better-combat.pw.toml"
 hash = "438170e7e704a1b8ed67bf0521dc5d77cdeeaabf6f729dba9f8dfdad75330acf"
 metafile = true
@@ -929,6 +924,11 @@ hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
+file = "mods/create-computercraft-recipes.pw.toml"
+hash = "e4b25fed4afc7a0bb327d43e72dd8aa96c0d3ee6c8a85def9b13dc3d63a6dbb1"
+metafile = true
+
+[[files]]
 file = "mods/create-control-panels.pw.toml"
 hash = "8118f894872a3ebde079f9127275594f38bee34991f52e928e46a35d6fc33aad"
 metafile = true
@@ -965,7 +965,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-simurail.pw.toml"
-hash = "5e3953835097abddaf6433051da33c4fa57a4bbdd5877f12912ca4d0a663eb8a"
+hash = "298304448e1a7027feeb7efc23b8d8e380aa6ab34c84188e7d9b6775be3c5467"
 metafile = true
 
 [[files]]

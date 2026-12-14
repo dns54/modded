@@ -1,6 +1,7 @@
 name = "Create Simurail"
 filename = "simurail-0.1.6+mc1.21.1.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/Y1cfijof/versions/GfiO23Qd/simurail-0.1.6%2Bmc1.21.1.jar"
