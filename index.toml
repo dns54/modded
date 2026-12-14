@@ -1099,13 +1099,14 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
-file = "mods/immersive-seasons.pw.toml"
-hash = "7bde0a28a06412b92aae04b59c1e46850692fab180d75d3254984eeff1f325ee"
+file = "mods/immersive-portals-aeronautics.pw.toml"
+hash = "2a15facb670c4accf826151da58995b14b761c1c1bf173061e5d6081081587e3"
 metafile = true
 
 [[files]]
-file = "mods/immersive_portals_revamped-2.10.5.22-pr18-pr19.jar"
-hash = "36e0bc018b05fa03c44d50cc4b3ae17fee35d93affb48dfe68dfe6a57ba93a13"
+file = "mods/immersive-seasons.pw.toml"
+hash = "7bde0a28a06412b92aae04b59c1e46850692fab180d75d3254984eeff1f325ee"
+metafile = true
 
 [[files]]
 file = "mods/industrial-hellscape.pw.toml"
@@ -1174,7 +1175,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "7f25695df1321ec75f3a40eaf14436d622de5e26cb6671ec4ff3e89a9166dde7"
+hash = "836f33e7196a126528fbf573b1154f2fda37873fe0469f37fa882059502dd232"
 metafile = true
 
 [[files]]
@@ -1469,7 +1470,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]
@@ -1564,7 +1565,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil-bonk.pw.toml"
-hash = "bbfabe5cc57bdfdf9ed493f4b50156be1b8c83891049852fc9b48c5d0e5d56b6"
+hash = "1344b46914dea0cb230ff44cf99b3cada2fe1c368c9096ec36272afab1ef84ad"
 metafile = true
 
 [[files]]
@@ -1579,7 +1580,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "be12c33e62c21f92406f85f7d95bb6c200e8e6feb59774a906a1637a1c72bce5"
+hash = "459e463fff8d14e1cb32b1e53b337408165ebf7a98be457f708d7ea3efb3a60b"
 metafile = true
 
 [[files]]
