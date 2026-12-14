@@ -54,7 +54,7 @@ hash = "87e01ee3df09c77b6dbb32fa13c6481870b9083d60f1fa692c0f28c22a9c67af"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "fa43688be7fd2ffecc2bd0fd31e92be8fd6357781f537158546063bac7362e48"
+hash = "045847a486028d8d76c1f0df974cddc877b6ecc51ca8dc578a535f911d33d4c9"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/christmas_pudding_leftovers.json"
@@ -505,6 +505,10 @@ file = "kubejs/assets/kubejs/textures/item/alpine_raclette.png"
 hash = "2510bde7d86b21b94cd8daa772fbaf1b10bd0f5a002ccca3ea86c18e322d3531"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/basic_integrated_circuit.png"
+hash = "48898f7b0e8e9b00393dc18710db85cc83c9b32815f98d12a6250f3883106236"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/berry_kissel.png"
 hash = "abccba250e7815c7f59f1b9cbca82bb21968bf9c17fbd9f0a420f03b06dbf93d"
 
@@ -539,6 +543,18 @@ hash = "31c70e52c4ef25ad5003c676739bf15a1356eb56c9f8d078d4e871f279702c47"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/herring_in_a_fur_coat.png"
 hash = "8f1585b2c548376ecfcf3b0fc847693e91272bb6bb0b6986fd98c7b65049c41b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/incomplete_integrated_circuit.png"
+hash = "e6b7a662adf041582954493dbbc9f7787be309ec4f107a23adca426f93ba7da1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/integrated_circuit.png"
+hash = "67ea4d1d7ffc2b026f53dd281811197395df8df2e0d0e1d4b5a4387172bfcdf7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lapis_sheet.png"
+hash = "f98fb4df173dd78cf36df39653b154d1fb86efedfefcd75fa81f61f44f44eff0"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/layered_honey_cake.png"
@@ -661,6 +677,10 @@ file = "kubejs/server_scripts/christmas_accessories.js"
 hash = "ee22b12caf5183ee47c85270d1d2b75ec4fbd14a439190d4eab22da7d5f8a04c"
 
 [[files]]
+file = "kubejs/server_scripts/computercraft.js"
+hash = "f2c17505da9ccfe8509d1872bb42cc754abba000f79d7f652b338c6c083264d7"
+
+[[files]]
 file = "kubejs/server_scripts/festive_foods.js"
 hash = "1ec5ccd0e373a71c7a4016457247ca9c5ca90cec66bfb84be19b86ed7a90aed6"
 
@@ -679,6 +699,10 @@ hash = "d2000c375333b3f571362672cc6431293737bfa57d637db0dfbad633355b1e3e"
 [[files]]
 file = "kubejs/startup_scripts/christmas_accessories.js"
 hash = "1c30a29064d38bebe9e3175364d855c8d71d7889eaabb97e1926da6fbf1421cc"
+
+[[files]]
+file = "kubejs/startup_scripts/computercraft_items.js"
+hash = "f4363e2ca81ae49edbbc5f3b6060651da585f35e2219d621004d92cc2a72f4bc"
 
 [[files]]
 file = "kubejs/startup_scripts/festive_foods.js"
@@ -781,7 +805,7 @@ metafile = true
 
 [[files]]
 file = "mods/asyncparticles.pw.toml"
-hash = "63a480658fe7579453ce3e18d9a1622d062767ecfb09fdf18ceb6db47b560f23"
+hash = "df720925ba5fcdb903d5e4c6b83129b0f36471daf431cc0e74de56beaa47d445"
 metafile = true
 
 [[files]]
@@ -954,11 +978,6 @@ hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
-file = "mods/create-computercraft-recipes.pw.toml"
-hash = "e4b25fed4afc7a0bb327d43e72dd8aa96c0d3ee6c8a85def9b13dc3d63a6dbb1"
-metafile = true
-
-[[files]]
 file = "mods/create-control-panels.pw.toml"
 hash = "8118f894872a3ebde079f9127275594f38bee34991f52e928e46a35d6fc33aad"
 metafile = true
@@ -1041,11 +1060,6 @@ metafile = true
 [[files]]
 file = "mods/elysium-api.pw.toml"
 hash = "320e38a0bb24767b93473c7d6c969c8ed4e3bf014d7db36a74ad646504ed16ce"
-metafile = true
-
-[[files]]
-file = "mods/emi-jei-grid-fix.pw.toml"
-hash = "cf9e405ce7fbed3b8f67a28199011366dd0d949d3f00559ec426092fc6db2de4"
 metafile = true
 
 [[files]]
@@ -1299,6 +1313,11 @@ hash = "5a96006110f4cdd98460a994373153909a5f0bf6cb68c5ac3a64adbda86eb302"
 metafile = true
 
 [[files]]
+file = "mods/kubejs-create.pw.toml"
+hash = "531aa276b74eabc24566c57412527767238c74ee16b9c646dff511f56dba990c"
+metafile = true
+
+[[files]]
 file = "mods/kubejs-curios.pw.toml"
 hash = "f5758164cc32ca8301640b289f7f5ad9d3ed9104a51ca61da6303af0e202999b"
 metafile = true
@@ -1375,7 +1394,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
+hash = "a09eb54213f40143d6620fdbac4268c6b03d0863f5a6b7e2d794dc52e86de9f8"
 metafile = true
 
 [[files]]
@@ -1390,7 +1409,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "215362866b8f7aa1fbb88d87c04f6de03974cf216e6b06bf4686980cc11ce9d4"
+hash = "5874daa9bb75cda5c0f2a411d1ed6bbd41ec6ca7539fc6cb4695e260e1869e71"
 metafile = true
 
 [[files]]
@@ -1420,7 +1439,7 @@ metafile = true
 
 [[files]]
 file = "mods/no-mans-land.pw.toml"
-hash = "d5cef080d071a3e9dcc3514417fd8eedbaa1da5c79a28a0989b2beaa7164835f"
+hash = "6ca5887511732d634a0540c1368ad709b1f7d66a16929c4c1af8ba64efe4791e"
 metafile = true
 
 [[files]]
