@@ -10,7 +10,7 @@ hash = "88cacd906daa069c329e8441cda6239b84377a611620055c63e1bb39fd10ac72"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "7ce8ce4fae522e27cd769428f4452b7d480bce6e18b6f6f5f64ef306c9a988c7"
+hash = "7e0d40568bc84b5f4129f8ca046c2fdb9e3d6f4d3228e1bc520d82ca3dce76f0"
 
 [[files]]
 file = "config/rusticdelight-common.toml"
@@ -645,6 +645,16 @@ file = "kubejs/config/web_server.json"
 hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
+file = "kubejs/data/better-combat-x-cataclysm-spellbooks-compatibility.pw.toml"
+hash = "93ae22d386c3d6708f61d72eeb2716065dfbb934f3f5c5553beb3be6aa596dd3"
+metafile = true
+
+[[files]]
+file = "kubejs/data/create-computercraft-recipes.pw.toml"
+hash = "703897ad61aafe06e96aa7bc366a23d731a4f045447dbcc79763334213cc179a"
+metafile = true
+
+[[files]]
 file = "kubejs/data/kubejs/curios/entities/players.json"
 hash = "9c38bbbff1dd3027419eaf6c7b5fcd4457a1ba1f6f5b7bc1ed04a3c44329c71b"
 
@@ -832,6 +842,11 @@ metafile = true
 [[files]]
 file = "mods/cataclysm-spellbooks.pw.toml"
 hash = "f9a374ce592b015a17933e43418539b215fa7c6caa706dfe6ca5495675821648"
+metafile = true
+
+[[files]]
+file = "mods/cataclysm-x-bettercombat-compat.pw.toml"
+hash = "0ec08f2988aebbe3956aae0d0fed490fae8755bfc3a18d6be8fbd8c09b728108"
 metafile = true
 
 [[files]]
@@ -1036,6 +1051,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+metafile = true
+
+[[files]]
+file = "mods/farmers-spell.pw.toml"
+hash = "f07797dbb73e10ed3c6778c0425925ef39b6bf90249f9beb5e2f2d500d8b0829"
 metafile = true
 
 [[files]]
@@ -1389,6 +1409,11 @@ hash = "2c96e01b4d0914dc9960ea36ac38e0c8f530299f3bbaf00e95ab766939d2a11c"
 metafile = true
 
 [[files]]
+file = "mods/placebo.pw.toml"
+hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
+metafile = true
+
+[[files]]
 file = "mods/platform.pw.toml"
 hash = "a76b6068b10171b1fc244d5cb0a9dfbd0694b33e25c62eeeb5726c73d297cd3d"
 metafile = true
@@ -1479,6 +1504,11 @@ hash = "a5f34b7110b5b16ab5b911d6f993c2a15f03f30aad6c111de591fae2f314aef7"
 metafile = true
 
 [[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
+metafile = true
+
+[[files]]
 file = "mods/snow-real-magic.pw.toml"
 hash = "c7285624980392f4719a76819691250ecec027be873ee29023d9209bf3b67dc7"
 metafile = true
@@ -1554,6 +1584,11 @@ hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
 metafile = true
 
 [[files]]
+file = "mods/the-aethers-delight.pw.toml"
+hash = "055283aa7790b335df36917fd72eb9f35f4d5cbe3a1e66d53efba4fe79ec1266"
+metafile = true
+
+[[files]]
 file = "mods/thermoo-patches.pw.toml"
 hash = "c2955cfaed2d7d431c16897d9aeca3a40ada7e05d0c03e2c76377a70b31486e3"
 metafile = true
@@ -1576,6 +1611,11 @@ metafile = true
 [[files]]
 file = "mods/treechop.pw.toml"
 hash = "da1c1cf28e8d5ffe377998d29d59eae29a2020f2de7a0aea7f7253acdc695cfd"
+metafile = true
+
+[[files]]
+file = "mods/universal-jewelry.pw.toml"
+hash = "6dd94753af49b9bdc32f8c2938ed03c0436e41c571f411837d6a6d22d73096a9"
 metafile = true
 
 [[files]]
@@ -1636,6 +1676,16 @@ metafile = true
 [[files]]
 file = "resourcepacks/aether-adornments.pw.toml"
 hash = "e1385a0fc84dd754493414cb96b9368e8e218e08b43dbca2403a25b18382d22f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/computer-craft-recreated.pw.toml"
+hash = "81de186c008b60dc1525a9cd717a8318d8b5240b312b604a7abb3d1a29a35869"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
+hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
 metafile = true
 
 [[files]]
