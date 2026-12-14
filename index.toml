@@ -1658,9 +1658,8 @@ hash = "7b4d98d9a07495eb4c8e7181a6fbff38ffed9cec7995104937cd17b764dcd9e0"
 metafile = true
 
 [[files]]
-file = "mods/tmrv.pw.toml"
-hash = "40f7d1c072b54e11492e7774835901d4f5d757b01cac54947657695f580afd3a"
-metafile = true
+file = "mods/toomanyrecipeviewers-0.9.1-dev.4+mc.21.1.jar"
+hash = "dba21863ec8c2e1367a2c0f2bd50431af9efe38f44ea4703f782ce1889c45dec"
 
 [[files]]
 file = "mods/treechop.pw.toml"
