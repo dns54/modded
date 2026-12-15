@@ -875,7 +875,12 @@ metafile = true
 
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
-hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+hash = "3c48ad3a52e2ceae4d7e7b09f90b632e233fa78d4280e263b81a36bed555bfb5"
+metafile = true
+
+[[files]]
+file = "mods/bye-pregen.pw.toml"
+hash = "009fc320908a1ad0aef67435d0c48fe62e3007ab5767722b7643543952d5a886"
 metafile = true
 
 [[files]]
@@ -916,11 +921,6 @@ metafile = true
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
-metafile = true
-
-[[files]]
-file = "mods/chunky.pw.toml"
-hash = "68cc51e721e993a8b7a2cbaf45369933b22b07a9c82327ab14757ee10684aa81"
 metafile = true
 
 [[files]]
@@ -1033,6 +1033,11 @@ hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
+file = "mods/createbetterfps.pw.toml"
+hash = "b48d7a05a72aafa2cf84933cbfe89777e7d64d73c919380a6ae1984f15192736"
+metafile = true
+
+[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "a48d51c25cb52354a3301b43788756f919ad547d3607bd9fac2fe3ef7bfbd688"
 metafile = true
@@ -1074,7 +1079,7 @@ metafile = true
 
 [[files]]
 file = "mods/enchantment-descriptions.pw.toml"
-hash = "88b9e727611f06350c407aeb4ccb41207b5058fef127abe0ff24c13505618aaf"
+hash = "889b8b58391e2e6652dd4e8f2c24b3119026a02a30bb3b9de264890f747581cf"
 metafile = true
 
 [[files]]
@@ -1113,6 +1118,11 @@ hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
+file = "mods/flerovium.pw.toml"
+hash = "20513e4a2c2606a25599ed98ee7d10147ce1c795449729472cb80d2ba755327d"
+metafile = true
+
+[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
@@ -1133,6 +1143,11 @@ hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
 
 [[files]]
+file = "mods/geckolibbetterfps.pw.toml"
+hash = "ab008a475e08a5955195094af79929e0e181ad4865f52c5da27ebda64cb60efe"
+metafile = true
+
+[[files]]
 file = "mods/geophilic-backport.pw.toml"
 hash = "ad7073cfde54792c62c5d11647638405da3d77be01190a888f96a7f9b655a372"
 metafile = true
@@ -1140,6 +1155,11 @@ metafile = true
 [[files]]
 file = "mods/geophilic.pw.toml"
 hash = "a25c9bea00a19293f8b2c5958dea71e60fbe6db7800693862c3e8f624750f4b6"
+metafile = true
+
+[[files]]
+file = "mods/gla.pw.toml"
+hash = "2cb7be6535523c37e32f1f0961b88d297bf5f53b0b496765f6d4a21bf99928ad"
 metafile = true
 
 [[files]]
@@ -1449,7 +1469,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "2c96e01b4d0914dc9960ea36ac38e0c8f530299f3bbaf00e95ab766939d2a11c"
+hash = "f4043906ffe41d93ed6a558d80242f1c277674b9d0435592f73084daf6841f7a"
 metafile = true
 
 [[files]]
@@ -1479,7 +1499,7 @@ metafile = true
 
 [[files]]
 file = "mods/prickle.pw.toml"
-hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
+hash = "4c3ae8d66598407880f171303e0790d2c30c0cd10804022ea0407059cfd95992"
 metafile = true
 
 [[files]]
@@ -1548,6 +1568,11 @@ hash = "bcaac076ac981463ee57b7469430e5fb7ff99f8e2387681e7ac737ca5d22596b"
 metafile = true
 
 [[files]]
+file = "mods/serene-slice-compat.pw.toml"
+hash = "e99bbf7ea712c8dbb1f264b05a5f03c4a791d30fe50148976f2c4e0690947be1"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
 metafile = true
@@ -1560,6 +1585,11 @@ metafile = true
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
+metafile = true
+
+[[files]]
+file = "mods/slipstream.pw.toml"
+hash = "f1d17173ed7e3fad73624e23ec0c04d7825acdf21d3c078244fb813e3e930e1f"
 metafile = true
 
 [[files]]
@@ -1594,7 +1624,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
-hash = "63eeeb6266ee35ddc518c48ff10e46918e9f947ff484c73c40b529aeb0e985ee"
+hash = "80335521d4200bbbb0506da57e75e77811f55d39c6e23a0f53e7f6ca03e814e7"
 metafile = true
 
 [[files]]
@@ -1604,7 +1634,7 @@ metafile = true
 
 [[files]]
 file = "mods/sparkweave.pw.toml"
-hash = "fd2b9d3767476d9200521917dd71b8aeeba5e0e23f8160457bd864e96190d300"
+hash = "4ade5c5c114dd881fff2ea80256ac3ff978b8b16aab0c1de9509ca514940e463"
 metafile = true
 
 [[files]]
@@ -1664,7 +1694,7 @@ metafile = true
 
 [[files]]
 file = "mods/tmrv-updated.pw.toml"
-hash = "925f66c4a11e59a86cd61c99d388a5655f57be74a3be95d33080514a3ff308db"
+hash = "e523621ea74479c89379d994b887cd982be4f14c2ca5bdd51d35078d48619380"
 metafile = true
 
 [[files]]

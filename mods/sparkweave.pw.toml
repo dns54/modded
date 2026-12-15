@@ -1,6 +1,6 @@
 name = "Sparkweave Engine"
 filename = "Sparkweave-NeoForge-0.510.0.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/nf68xfAw/versions/j8reYKe3/Sparkweave-NeoForge-0.510.0.jar"
