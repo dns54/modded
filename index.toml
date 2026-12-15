@@ -1112,11 +1112,6 @@ hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
-file = "mods/flerovium.pw.toml"
-hash = "2d280ae173820d88a5c7b6ad6500330ecf63aa7d1f9fbea46e9a4c1d3178005c"
-metafile = true
-
-[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
