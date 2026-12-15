@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/apotheosis/apothic_attributes.cfg"
+hash = "256a47ab28ee0a410928198714ef30e5ca7a2f2d2f1f8838e6ee248d056a2a2e"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
@@ -1033,11 +1037,6 @@ hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
-file = "mods/createbetterfps.pw.toml"
-hash = "b48d7a05a72aafa2cf84933cbfe89777e7d64d73c919380a6ae1984f15192736"
-metafile = true
-
-[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "a48d51c25cb52354a3301b43788756f919ad547d3607bd9fac2fe3ef7bfbd688"
 metafile = true
@@ -1065,11 +1064,6 @@ metafile = true
 [[files]]
 file = "mods/elysium-api.pw.toml"
 hash = "320e38a0bb24767b93473c7d6c969c8ed4e3bf014d7db36a74ad646504ed16ce"
-metafile = true
-
-[[files]]
-file = "mods/embers-atlas.pw.toml"
-hash = "b6b5e6138e90682be34edd59d5dcf84ae7f481b5c6fdba96239ff53fda001d03"
 metafile = true
 
 [[files]]
@@ -1599,7 +1593,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
@@ -1730,6 +1724,16 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "aba95d9a82a7cedda4c0ce936ead9c764d0ffbc10483f0648d022213df7bb703"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "f4bc20e3483a7a935b9ee674227aad73d24ecc4ea93e6c2d99955927a2197b20"
 metafile = true
 
 [[files]]
