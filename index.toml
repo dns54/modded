@@ -1063,6 +1063,11 @@ hash = "320e38a0bb24767b93473c7d6c969c8ed4e3bf014d7db36a74ad646504ed16ce"
 metafile = true
 
 [[files]]
+file = "mods/embers-atlas.pw.toml"
+hash = "b6b5e6138e90682be34edd59d5dcf84ae7f481b5c6fdba96239ff53fda001d03"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
 metafile = true
@@ -1658,8 +1663,8 @@ hash = "7b4d98d9a07495eb4c8e7181a6fbff38ffed9cec7995104937cd17b764dcd9e0"
 metafile = true
 
 [[files]]
-file = "mods/toomanyrecipeviewers.pw.toml"
-hash = "f466bc667e9bd4a0d4ad73c95e009b13721d52d02f029e794bd5c7efbd5b6f09"
+file = "mods/tmrv-updated.pw.toml"
+hash = "925f66c4a11e59a86cd61c99d388a5655f57be74a3be95d33080514a3ff308db"
 metafile = true
 
 [[files]]
@@ -1700,16 +1705,6 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-minimap.pw.toml"
-hash = "e97cb865d7a8c8310905d9140899fa55ea23c3fff2e23a17255ce2c162322ad7"
-metafile = true
-
-[[files]]
-file = "mods/xaeros-world-map.pw.toml"
-hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
 metafile = true
 
 [[files]]
