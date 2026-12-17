@@ -734,12 +734,12 @@ metafile = true
 
 [[files]]
 file = "mods/advanced-core-info.pw.toml"
-hash = "256899955fcb35137c834f7791eb8c628e2546f1c512667db46064f28c7f3f07"
+hash = "2ac48d6a6e382e25643d15a72efcd4af7fd8ba9478d85c1956d38c6e90716eef"
 metafile = true
 
 [[files]]
 file = "mods/advanced-loot-info.pw.toml"
-hash = "7ad3dc89e97e2dfc764b2fd4075226a42479f028d4e3d66e004d71939b148616"
+hash = "11eed2094156213103dbfe16b46335355a009732eb5ea54ad8e75050ad0a6e36"
 metafile = true
 
 [[files]]
@@ -934,7 +934,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "102eb2e76dba1707953037c4285f796500b374dc550cdedd64d5125c7db146f6"
+hash = "7b2b9ed4e9f560b5e903e616864895286a1855473c703613bdab79215b3a704f"
 metafile = true
 
 [[files]]
@@ -977,11 +977,6 @@ hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
 metafile = true
 
 [[files]]
-file = "mods/create-central-kitchen.pw.toml"
-hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
-metafile = true
-
-[[files]]
 file = "mods/create-control-panels.pw.toml"
 hash = "8118f894872a3ebde079f9127275594f38bee34991f52e928e46a35d6fc33aad"
 metafile = true
@@ -1009,11 +1004,6 @@ metafile = true
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
-metafile = true
-
-[[files]]
-file = "mods/create-integrated-farming.pw.toml"
-hash = "c9506b73dff84761324a0248757ebe255164a8c92f759360a4191e53e6228466"
 metafile = true
 
 [[files]]
@@ -1158,7 +1148,7 @@ metafile = true
 
 [[files]]
 file = "mods/healing-campfire.pw.toml"
-hash = "40d864c1d08edc2cc41ad9e58803c22e23f20309932b4ac0726e0a99348cbe9d"
+hash = "8ab7d8f0f4aefec9c761d8869050e668afe463c8578d0618e275c59879b3cdf2"
 metafile = true
 
 [[files]]
@@ -1263,7 +1253,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "7b2a2b43fe954008be6c638acb6c10586af817fa56b124b407dc23563b9675c1"
+hash = "df73c75604891c191a3ff94525f6aac9d99e306b12c318eaa1bf38cd74c7ed5d"
 metafile = true
 
 [[files]]
@@ -1293,7 +1283,7 @@ metafile = true
 
 [[files]]
 file = "mods/jasione.pw.toml"
-hash = "f85e238f07782d2ba3c79d1e55636e1ed58e7da91052c6c6b6c79183035ddc8b"
+hash = "3f8609571ab8474b3559ef200244cf8059adca5f69fc413f4a8bc5c111357921"
 metafile = true
 
 [[files]]
@@ -1562,11 +1552,6 @@ hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
 metafile = true
 
 [[files]]
-file = "mods/simply-tents.pw.toml"
-hash = "a5f34b7110b5b16ab5b911d6f993c2a15f03f30aad6c111de591fae2f314aef7"
-metafile = true
-
-[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
 metafile = true
@@ -1578,7 +1563,7 @@ metafile = true
 
 [[files]]
 file = "mods/snow-real-magic.pw.toml"
-hash = "c7285624980392f4719a76819691250ecec027be873ee29023d9209bf3b67dc7"
+hash = "b8a666b6d43c23967f91f0cb500419570608fb8f4cf17093fbb2be472ee78783"
 metafile = true
 
 [[files]]
@@ -1703,7 +1688,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil.pw.toml"
-hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
+hash = "d9936b00bc4f7e70c7f9d13c9d6e7370679668332be11ba2c8dca3427acaa2f8"
 metafile = true
 
 [[files]]
