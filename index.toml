@@ -887,11 +887,6 @@ hash = "3c48ad3a52e2ceae4d7e7b09f90b632e233fa78d4280e263b81a36bed555bfb5"
 metafile = true
 
 [[files]]
-file = "mods/bye-pregen.pw.toml"
-hash = "009fc320908a1ad0aef67435d0c48fe62e3007ab5767722b7643543952d5a886"
-metafile = true
-
-[[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
 metafile = true
