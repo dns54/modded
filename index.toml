@@ -1146,6 +1146,11 @@ hash = "6bc3b96615f522db24a452d0f23681861890a967ee026819672ebbd02f5719e9"
 metafile = true
 
 [[files]]
+file = "mods/grapplemod-skybound.pw.toml"
+hash = "e2ec4d2dbf88e45a09198b9a44ca0553c1e458701e6757997d0d5055b39bb7be"
+metafile = true
+
+[[files]]
 file = "mods/healing-campfire.pw.toml"
 hash = "8ab7d8f0f4aefec9c761d8869050e668afe463c8578d0618e275c59879b3cdf2"
 metafile = true
