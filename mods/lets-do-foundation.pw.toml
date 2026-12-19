@@ -1,13 +1,13 @@
 name = "[Let's Do] Foundation"
-filename = "letsdo-foundation-neoforge-1.1.0.jar"
+filename = "letsdo-foundation-neoforge-1.1.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar"
+url = "https://cdn.modrinth.com/data/fUmGbGfK/versions/CtS45OJ5/letsdo-foundation-neoforge-1.1.1.jar"
 hash-format = "sha512"
-hash = "50f777b086b6dceaf01ff6c4aab7816b2a4d76ebecd639aad94548168ae3cde29ad64d34746529956eff49b094916382fdc05f7df896b1d2cda7a36d3bcc10d4"
+hash = "91b98d17e209c8bc45a58f1e9f3ad61eceb5bb5e9bccaefc46264af7b7ae2895b913417ce23e667e3c3932c9a9cb676299f42a437871fadc45f6de058daa2cf6"
 
 [update]
 [update.modrinth]
 mod-id = "fUmGbGfK"
-version = "eJNr3phb"
+version = "CtS45OJ5"

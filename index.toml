@@ -758,12 +758,12 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "b159116b52fcdcbf28f805f7200e7dab8a66e6e9c8f87c0d0f1cc7cb693aed34"
+hash = "9d8938c6a8b8ef34074b5e9791da1707ae635bc170652d4318fe17d4ae90cac6"
 metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "ccbb234dc2884ceec2d68f5b376b620fa6a761dba6371f0b64efb073bca9f94b"
+hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
 metafile = true
 
 [[files]]
@@ -823,7 +823,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "ec80c2b62fbf93a70aae05bdcedf59102bab665a9f5cc3991998a7e448e106ac"
+hash = "f9a8ebfd98f54eca6ce641ab7b6304be2fbee8cf9ae717ac6764e3535ce21538"
 metafile = true
 
 [[files]]
@@ -833,7 +833,7 @@ metafile = true
 
 [[files]]
 file = "mods/baguettelib.pw.toml"
-hash = "ad964c7bc216dc509aba7cc617456a340e7746565e79d0cd4fab8a4d31ec95ed"
+hash = "ede2c09e1e2c896fe110c967e20dae4447576d57c87157d3f3175de1f1f82719"
 metafile = true
 
 [[files]]
@@ -933,7 +933,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "7b2b9ed4e9f560b5e903e616864895286a1855473c703613bdab79215b3a704f"
+hash = "941164537a95227e950f0ef427e82faf86760711e19c9a799b8059891024d6e5"
 metafile = true
 
 [[files]]
@@ -1027,7 +1027,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "a48d51c25cb52354a3301b43788756f919ad547d3607bd9fac2fe3ef7bfbd688"
+hash = "7aaf6cab898b9e61a46ca213c8f073f322ce434cc991f3ac4c53ef92b489a0cc"
 metafile = true
 
 [[files]]
@@ -1187,7 +1187,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-portals-aeronautics.pw.toml"
-hash = "2a15facb670c4accf826151da58995b14b761c1c1bf173061e5d6081081587e3"
+hash = "92730e8a309161db8dbacff06269e661317cefb1558f55260b4a714053fa7be1"
 metafile = true
 
 [[files]]
@@ -1257,7 +1257,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "d4eb15bbb7ad77b86a1f7c63cf260dd8419892626b8a8eb3055b5373f0569ec6"
+hash = "052f7557de9ed75f093304c3798ff333f6b4af9fb6811740f9f3ca80394c6b24"
 metafile = true
 
 [[files]]
@@ -1302,7 +1302,7 @@ metafile = true
 
 [[files]]
 file = "mods/kubejs-curios.pw.toml"
-hash = "f5758164cc32ca8301640b289f7f5ad9d3ed9104a51ca61da6303af0e202999b"
+hash = "c25b41b1271fc90e92dcbae4c9146d2df463c1e76208af93ad084a90a2f76819"
 metafile = true
 
 [[files]]
@@ -1337,7 +1337,7 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-foundation.pw.toml"
-hash = "eede425f26764e520d80d6d76f132b450eab91b1c3ac642b62f2e613444a3818"
+hash = "a6b591c56e3055196ce73919f8862e890eb6f573642c915b28e77e4c9e9ea4e8"
 metafile = true
 
 [[files]]
@@ -1387,7 +1387,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "3992b5cbb9ece7d5bf6aa7a4ca8dcb7f7d524051cefb8737c30629433f55487e"
+hash = "7fda35308304afaada027ccc861f1cfb1997997a77ba8d34297cdc4c8286f477"
 metafile = true
 
 [[files]]
@@ -1417,7 +1417,7 @@ metafile = true
 
 [[files]]
 file = "mods/no-mans-land.pw.toml"
-hash = "6ca5887511732d634a0540c1368ad709b1f7d66a16929c4c1af8ba64efe4791e"
+hash = "018121601e231ef137649e52e268355cb6be4b6d0600ba9baad2ec61be873df2"
 metafile = true
 
 [[files]]
@@ -1557,7 +1557,7 @@ metafile = true
 
 [[files]]
 file = "mods/snowy-spirit.pw.toml"
-hash = "1f27e7a98d0478ab31dbfd68b4716d65865586c8bd26ea289d72463b9e3de39f"
+hash = "1d9ef15e8c3b7286af92705ce6d09d7dea9402cf99978bb6667f27e4dd6a6632"
 metafile = true
 
 [[files]]
@@ -1577,7 +1577,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "9f55b85749f88c4bc8ea21405812b015278ab61407226b508af63cfeaa026316"
+hash = "6e32501fa398f8b2e410220d8c5a77b71a447a61a0f1eaca593cb7056a33bd2c"
 metafile = true
 
 [[files]]
@@ -1602,7 +1602,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
-hash = "a84f7b320926970b11a158f1eb734d9b4127188883d20945ed4d33ffe13da7a1"
+hash = "6ac3526951f73f981adca0948c49ca197cc65a313539c346c6ce43b4b49c694b"
 metafile = true
 
 [[files]]
@@ -1612,7 +1612,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "5f43daeca7f7fd7c869fd5722d2eb46f8feb31d9fbff108b921042903bdaff4c"
+hash = "7e93c200175de80c4a1c84a362d0a9fa290d1c8fec7a29df5325b1a16ac09dd0"
 metafile = true
 
 [[files]]

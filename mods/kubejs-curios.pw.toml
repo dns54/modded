@@ -1,13 +1,13 @@
 name = "KubeJS Curios"
-filename = "kubejs_curios_neoforge_1.21.1-1.0.4.jar"
+filename = "kubejs_curios_neoforge_1.21.1-2.0.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d76c4181e1436bc85f108c7191f1ed7ee374d318"
+hash = "bf18c50c7669c99c07273d94637b37b9930130a3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6825089
+file-id = 10380829
 project-id = 1255211
