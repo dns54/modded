@@ -5,7 +5,7 @@
 // Eating one grants Warmhearted for warmFoodWarmthTime ticks (config/frostiful.json).
 ServerEvents.tags('item', event => {
   event.add('frostiful:warm_foods', [
-    '#c:foods/soup', // vanilla, Farmer's Delight, Miner's Delight, Hearth & Harvest, No Man's Land soups/stews
+    '#c:foods/soup', // vanilla, Farmer's Delight, Miner's Delight, Brewin' and Chewin', My Nether's Delight, No Man's Land soups/stews
 
     // Hot drinks
     'farmersdelight:apple_cider', // warm upstream
@@ -15,6 +15,13 @@ ServerEvents.tags('item', event => {
     'rusticdelight:coffee', 'rusticdelight:dark_coffee', 'rusticdelight:milk_coffee',
     'rusticdelight:honey_coffee', 'rusticdelight:syrup_coffee', 'rusticdelight:pumpkin_coffee',
     'rusticdelight:chocolate_coffee', 'rusticdelight:cherry_blossom_coffee',
+    'bountifulfares:apple_cider_cup', 'bountifulfares:plum_cider_cup', 'bountifulfares:hoary_cider_cup',
+    'bountifulfares:green_tea_cup', 'bountifulfares:black_tea_cup', 'bountifulfares:chamomile_tea_cup',
+    'bountifulfares:honeysuckle_tea_cup', 'bountifulfares:bellflower_tea_cup',
+    'bountifulfares:torchflower_tea_cup', 'bountifulfares:mistletoe_tea_cup',
+    'windswept:ginger_tea', 'windswept:lavender_tea',
+    'nomansdelight:lavender_tea',
+    'culturaldelights:apple_cider', 'culturaldelights:butterbeer',
 
     // Soups/stews missing from #c:foods/soup
     'farmersdelight:onion_soup',
@@ -26,6 +33,12 @@ ServerEvents.tags('item', event => {
     'hybrid_delights:bisque', 'hybrid_delights:chowder', 'hybrid_delights:fishermans_soup',
     'hybrid_delights:lobster_stew',
     'rusticdelight:bell_pepper_soup', 'rusticdelight:calamari_soup',
+    'bountifulfares:apple_stew', 'bountifulfares:bountiful_stew', 'bountifulfares:coconut_stew',
+    'bountifulfares:fish_stew', 'bountifulfares:leek_stew', 'bountifulfares:stone_stew',
+    'bountifulfares:crimson_chow', 'bountifulfares:warped_chow',
+    'windswept:chestnut_soup', 'windswept:goat_stew',
+    'nomansdelight:living_soup_bowl',
+    'culturaldelights:creamed_corn', 'culturaldelights:spicy_curry', 'culturaldelights:cinnamon_mint_curry',
     'kubejs:venison_winter_stew',
 
     // Hot winter dishes (served hot, though not soups)
@@ -46,5 +59,8 @@ ServerEvents.tags('worldgen/biome', event => {
     'nomansland:alchemist_ruins',
     'quark:glimmering_weald',
     'hybrid_aquatic:sulfuric_caves',
+    'galosphere:crystal_canyons',
+    'galosphere:lichen_caves',
+    'galosphere:pink_salt_caves',
   ])
 })

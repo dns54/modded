@@ -1,0 +1,13 @@
+name = "Caverns & Chasms"
+filename = "caverns_and_chasms-1.21.1-3.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tfjmPSbI/versions/E97qohOw/caverns_and_chasms-1.21.1-3.1.2.jar"
+hash-format = "sha512"
+hash = "aadcf07091e2ab29921983da72299775a20b2cd05d4c89c1f66c4f645c73afa8bd023df55b4db5882ed6e986373ddb474f0368af1fa597ee27c7b3091306c88d"
+
+[update]
+[update.modrinth]
+mod-id = "tfjmPSbI"
+version = "E97qohOw"

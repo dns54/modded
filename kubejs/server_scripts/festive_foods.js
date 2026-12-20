@@ -17,52 +17,76 @@ const FESTIVE_FEASTS = [
 
 ServerEvents.tags('item', event => {
   // Cross-mod ingredient unification tags
-  event.add('c:foods/raw_venison', [
-    'nomansland:raw_venison',
-    'naturalist:venison',
-  ])
-  event.add('c:foods/cooked_venison', [
-    'nomansland:cooked_venison',
-    'nomansland:seared_venison',
-    'naturalist:cooked_venison',
-  ])
+  // Undo flouranddoughrecipes's Naturalist-deer preference (Naturalist deer is disabled in
+  // config/naturalist-server.toml; only No Man's Land deer exist in this pack).
+  event.remove('c:foods/raw_venison', 'naturalist:venison')
+  event.add('c:foods/raw_venison', 'nomansland:raw_venison')
+  event.remove('c:foods/cooked_venison', 'naturalist:cooked_venison')
+  event.add('c:foods/cooked_venison', 'nomansland:cooked_venison')
   event.add('c:drinks/syrup', [
     'nomansland:maple_syrup_bottle',
-    'hearthandharvest:syrup_bottle',
     'rusticdelight:syrup',
   ])
   event.add('rusticdelight:syrup', ['#c:drinks/syrup'])
   event.add('c:cooking_oil', [
-    'hearthandharvest:cooking_oil',
     'rusticdelight:cooking_oil',
     'hybrid_delights:sunflower_oil',
+    'culturaldelights:cooking_oil',
   ])
   event.add('rusticdelight:cooking_oil', ['#c:cooking_oil'])
+  event.add('c:foods/cheese', [
+    '#brewinandchewin:foods/cheese_wedge',
+    'culturaldelights:cheese_wedge',
+  ])
+  event.add('c:foods/nuts', [
+    'bountifulfares:walnut',
+  ])
+  event.add('c:foods/cooked_sausage', [
+    'culturaldelights:cooked_sausage',
+  ])
+  event.add('c:foods/candy_cane', [
+    'snowyspirit:candy_cane',
+    'windswept:candy_cane',
+  ])
+  event.add('c:foods/berry', [
+    'bountifulfares:elderberries',
+  ])
   event.add('c:drinks/red_wine', [
-    'hearthandharvest:red_grape_wine',
+    'bountifulfares:elderberry_wine_bottle',
+    'culturaldelights:wine',
   ])
   event.add('c:drinks/cider', [
     'farmersdelight:apple_cider',
-    'hearthandharvest:hard_cider',
+    'bountifulfares:apple_cider_cup',
+    'bountifulfares:plum_cider_cup',
+    'bountifulfares:hoary_cider_cup',
+    'culturaldelights:apple_cider',
   ])
   event.add('c:drinks/festive_spirit', [
     '#c:drinks/red_wine',
-    'hearthandharvest:hard_cider',
-    'hearthandharvest:mead',
+    'brewinandchewin:mead',
+    'brewinandchewin:red_rum',
+    'brewinandchewin:saccharine_rum',
+    'bountifulfares:mead_bottle',
+    'nomansland:maple_mead_bottle',
+    'culturaldelights:mead',
+    'culturaldelights:brandy',
+    'culturaldelights:rum',
   ])
   event.add('c:foods/berry_jam', [
-    'hearthandharvest:sweet_berry_jam',
-    'hearthandharvest:raspberry_jam',
-    'hearthandharvest:blueberry_jam',
-    'hearthandharvest:cherry_jam',
+    'brewinandchewin:sweet_berry_jam',
+    'brewinandchewin:glow_berry_marmalade',
   ])
   event.add('c:foods/marshmallow', [
-    'hearthandharvest:marshmallow_stick',
-    'hearthandharvest:roasted_marshmallow_stick',
+    'culturaldelights:marshmallow',
+    'culturaldelights:marshmallow_on_a_stick',
+    'culturaldelights:caramelized_marshmallow_on_a_stick',
   ])
   event.add('c:foods/raclette_onion', [
     'farmersdelight:onion',
-    'hearthandharvest:pickled_onions',
+    'brewinandchewin:pickled_pickles',
+    'culturaldelights:pickle',
+    'bountifulfares:pickled_beetroot',
   ])
 
   // Tag our own festive drinks, meals, pies, slices & feasts into standard categories
@@ -135,7 +159,7 @@ ServerEvents.recipes(event => {
 
   fd.cooking(
     'drinks',
-    ['#rusticdelight:coffee_ingredients', '#rusticdelight:coffee_ingredients', '#c:drinks/milk', '#c:foods/chocolate', 'snowyspirit:candy_cane'],
+    ['#rusticdelight:coffee_ingredients', '#rusticdelight:coffee_ingredients', '#c:drinks/milk', '#c:foods/chocolate', '#c:foods/candy_cane'],
     'kubejs:peppermint_mocha',
     1.0, 200, 'minecraft:glass_bottle'
   ).id('kubejs:cooking/peppermint_mocha')
@@ -173,14 +197,14 @@ ServerEvents.recipes(event => {
   // =========================================================================
   fd.cooking(
     'misc',
-    ['nomansland:walnuts', 'nomansland:walnuts', 'minecraft:sugar', '#c:butter', '#c:crops/ginger'],
+    ['#c:foods/walnuts', '#c:foods/walnuts', 'minecraft:sugar', '#c:butter', '#c:crops/ginger'],
     '2x kubejs:candied_walnuts',
     1.0, 140
   ).id('kubejs:cooking/candied_walnuts')
 
   event.shapeless('2x kubejs:peppermint_bark', [
     '#c:foods/chocolate',
-    'snowyspirit:candy_cane',
+    '#c:foods/candy_cane',
     'nomansland:wild_mint',
     'minecraft:sugar',
   ]).id('kubejs:crafting/peppermint_bark')
@@ -194,7 +218,7 @@ ServerEvents.recipes(event => {
 
   fd.cooking(
     'meals',
-    ['#c:foods/cheese', '#c:foods/cheese', 'minecraft:baked_potato', 'hearthandharvest:cooked_sausage', '#c:foods/raclette_onion'],
+    ['#c:foods/cheese', '#c:foods/cheese', 'minecraft:baked_potato', '#c:foods/cooked_sausage', '#c:foods/raclette_onion'],
     'kubejs:alpine_raclette',
     1.0, 200, 'minecraft:bowl'
   ).id('kubejs:cooking/alpine_raclette')
@@ -214,13 +238,13 @@ ServerEvents.recipes(event => {
   // =========================================================================
   event.shaped('kubejs:mince_pie', [
     'WGW',
-    'ARA',
+    'AFA',
     'BPS',
   ], {
-    W: '#c:crops/wheat',
+    W: '#c:flours/wheat',
     G: '#c:crops/ginger',
     A: 'minecraft:apple',
-    R: 'hearthandharvest:raisins',
+    F: '#c:foods/berry',
     B: '#c:butter',
     P: 'farmersdelight:pie_crust',
     S: 'minecraft:sugar',
@@ -298,8 +322,8 @@ ServerEvents.recipes(event => {
   // =========================================================================
   event.shapeless('kubejs:roast_duck', [
     'naturalist:cooked_duck',
-    'hearthandharvest:baked_apple',
-    'hearthandharvest:baked_apple',
+    'minecraft:apple',
+    'minecraft:apple',
     'minecraft:baked_potato',
     'minecraft:baked_potato',
     '#c:crops/onion',
@@ -321,10 +345,29 @@ ServerEvents.recipes(event => {
 
   fd.cooking(
     'meals',
-    ['hearthandharvest:raisins', '#c:foods/berry', '#c:flours/wheat', '#c:butter', '#c:crops/ginger', '#c:drinks/festive_spirit'],
+    ['#c:foods/walnuts', '#c:foods/berry', '#c:flours/wheat', '#c:butter', '#c:crops/ginger', '#c:drinks/festive_spirit'],
     'kubejs:christmas_pudding',
     2.0, 300, 'minecraft:bowl'
   ).id('kubejs:cooking/christmas_pudding')
+
+  // =========================================================================
+  // 5. Compat fixes: undo flouranddoughrecipes's Naturalist-venison cutting overrides
+  //    (Naturalist deer is disabled in this pack; only No Man's Land deer exist)
+  // =========================================================================
+  event.remove({ id: 'nomansdelight:cutting/venison' })
+  event.remove({ id: 'nomansdelight:cutting/cooked_venison' })
+
+  fd.cutting(
+    ['nomansland:raw_venison'],
+    '#c:tools/knife',
+    ['2x nomansdelight:venison_chop']
+  ).id('nomansdelight:cutting/venison')
+
+  fd.cutting(
+    ['nomansland:cooked_venison'],
+    '#c:tools/knife',
+    ['2x nomansdelight:cooked_venison_chop']
+  ).id('nomansdelight:cutting/cooked_venison')
 })
 
 // Block loot tables matching Farmer's Delight:

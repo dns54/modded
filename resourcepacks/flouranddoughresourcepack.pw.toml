@@ -1,0 +1,13 @@
+name = "Flour and Dough ResourcePack"
+filename = "flour_and_dough_recipes_resourcepack.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7rHvN6fx/versions/OxpgVe3N/flour_and_dough_recipes_resourcepack.zip"
+hash-format = "sha512"
+hash = "009fdfbdd801e547773b7a33eb34e0cb0b0202225c080ab582621b52f76d40ce199e46d50cccd50b196d09a90e7f501b0ecd236a5abba9e7c644aabf1a0e6014"
+
+[update]
+[update.modrinth]
+mod-id = "7rHvN6fx"
+version = "OxpgVe3N"

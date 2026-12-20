@@ -18,11 +18,7 @@ hash = "88cacd906daa069c329e8441cda6239b84377a611620055c63e1bb39fd10ac72"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "7e0d40568bc84b5f4129f8ca046c2fdb9e3d6f4d3228e1bc520d82ca3dce76f0"
-
-[[files]]
-file = "config/rusticdelight-common.toml"
-hash = "d5aa493c7f650e8c6734bdb00cbd897dfeb4c73665cc94f2838b783cbbebae11"
+hash = "0f44af00e53ea30d030929bce65028782f63e2650cd6d4358e005b15a27a8bb0"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
@@ -669,16 +665,21 @@ file = "kubejs/config/web_server.json"
 hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
+file = "kubejs/data/flouranddoughrecipes.pw.toml"
+hash = "7525b0d12c92072647b0fa23adc62a8903b5b91f23b0717d2b1acbdf1e1a4c46"
+metafile = true
+
+[[files]]
 file = "kubejs/data/kubejs/curios/entities/players.json"
 hash = "9c38bbbff1dd3027419eaf6c7b5fcd4457a1ba1f6f5b7bc1ed04a3c44329c71b"
 
 [[files]]
 file = "kubejs/server_scripts/better_combat.js"
-hash = "8d882a7a5491fc9658ccf7850968ae83e43951e4fcea5e032525e33c3f4b98e1"
+hash = "aaff4928899f98f9475948e4b9d66a6fd5b6d643a8087c97dcdd83bffe6a7a40"
 
 [[files]]
 file = "kubejs/server_scripts/block_runner_paths.js"
-hash = "b6d4eaad8f439f384e98a2164ddaf0c9c54d1f36a20de02f3a2e046f4a7f951d"
+hash = "dab078ffed1e6df602b445031cc84ee29efc3f19578754e825abba9fdb061183"
 
 [[files]]
 file = "kubejs/server_scripts/christmas_accessories.js"
@@ -690,15 +691,15 @@ hash = "f2c17505da9ccfe8509d1872bb42cc754abba000f79d7f652b338c6c083264d7"
 
 [[files]]
 file = "kubejs/server_scripts/festive_foods.js"
-hash = "1ec5ccd0e373a71c7a4016457247ca9c5ca90cec66bfb84be19b86ed7a90aed6"
+hash = "82f6e7f75c089d7e074c968c66f10fba1fcf001a5ebfec4d778b22caf257cbae"
 
 [[files]]
 file = "kubejs/server_scripts/frostiful_compat.js"
-hash = "0489b7f56d65df4b845234f4a164a3691c99ae429c2ca5fb180cb24f4692337e"
+hash = "76ebd7f78f92dbb66bc67dc7d881a51beaa8b72e6b48ab43b9894e75be9f25d2"
 
 [[files]]
 file = "kubejs/server_scripts/serene_seasons.js"
-hash = "2ec600268ece77a5664ac23228146fc840cb0045b03bdee290fe4bfd1a757d24"
+hash = "9264663722e55e9f430479b2cdd15cf96f81345fc8c2674aabe378db1430c9f0"
 
 [[files]]
 file = "kubejs/server_scripts/winter_lock.js"
@@ -758,7 +759,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "9d8938c6a8b8ef34074b5e9791da1707ae635bc170652d4318fe17d4ae90cac6"
+hash = "eacf1448a13b8df46bcb39e78ad164be69c4b199269255da6df38768bbe48c30"
 metafile = true
 
 [[files]]
@@ -773,7 +774,7 @@ metafile = true
 
 [[files]]
 file = "mods/apotheosis.pw.toml"
-hash = "e154d7fb16dc7eb6ace7b88b3896955bb66f58c2daafe93c7ae3327ee418a509"
+hash = "a19271cda854818e8d949b755be509927f4d73fbd2621283ec3f2014be7f63f0"
 metafile = true
 
 [[files]]
@@ -823,7 +824,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "f9a8ebfd98f54eca6ce641ab7b6304be2fbee8cf9ae717ac6764e3535ce21538"
+hash = "5e18accb3d76ec16ccd391551879cdb46046b6a6d254998c359a1108ecdf5367"
 metafile = true
 
 [[files]]
@@ -882,8 +883,28 @@ hash = "07f30551060d5eb77a36ad9eb26131751d790d8e43378faf4143c6f53f0da245"
 metafile = true
 
 [[files]]
+file = "mods/blueprint.pw.toml"
+hash = "4f335f04d67f9792efb4bd5aa16dae10e00901935922916f69a0cbc11737cb72"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "3c48ad3a52e2ceae4d7e7b09f90b632e233fa78d4280e263b81a36bed555bfb5"
+metafile = true
+
+[[files]]
+file = "mods/bountiful-fares.pw.toml"
+hash = "27c8eef1410befa6346d47531884da9c1d2a2c3e8f549141d877619dc06435d6"
+metafile = true
+
+[[files]]
+file = "mods/bountiful-pears.pw.toml"
+hash = "e3a598678d229a619dc9a9d46fd80dca4438683a7c405d7071d5bc6c4ad933e8"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
 metafile = true
 
 [[files]]
@@ -893,7 +914,7 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
+hash = "dfbbf8063fa60f0dc88f1665d38f50f8ceef21c5972497c55869e9e0f1c64b9b"
 metafile = true
 
 [[files]]
@@ -904,6 +925,11 @@ metafile = true
 [[files]]
 file = "mods/cataclysm-x-bettercombat-compat.pw.toml"
 hash = "0ec08f2988aebbe3956aae0d0fed490fae8755bfc3a18d6be8fbd8c09b728108"
+metafile = true
+
+[[files]]
+file = "mods/caverns-and-chasms.pw.toml"
+hash = "3c3ced2886d369947dec31ef33fb8e4027a688f640fd6eb34cc90ffff3a0a55d"
 metafile = true
 
 [[files]]
@@ -933,7 +959,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "941164537a95227e950f0ef427e82faf86760711e19c9a799b8059891024d6e5"
+hash = "87ca8367ebf5d193fe05d89d5ca5c7022ac806c41f033daf22d26664b068389e"
 metafile = true
 
 [[files]]
@@ -1036,6 +1062,11 @@ hash = "fa13d87b5db41c2f963a919872ef276dd44ef0567f3cd23ca8dbe7b923e8a7ac"
 metafile = true
 
 [[files]]
+file = "mods/cultural-delights.pw.toml"
+hash = "955992554ebec576235798f82bf53ff8155fea7cce2d18a763d4f5ef78ab9db1"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
@@ -1072,7 +1103,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "99857db04ebd4c6fedbff4dede7032163f15ecd355699b3a496018e87bb967c5"
+hash = "b16d1d7ee1fc62601a209b9bd8b944c7f6d4392109cb232ec611eabd53d294b8"
 metafile = true
 
 [[files]]
@@ -1116,6 +1147,11 @@ hash = "03e0f9ad9cc9d5376496eb72566890aa32cfbbaa94dedea6588dc6d841e94121"
 metafile = true
 
 [[files]]
+file = "mods/galosphere.pw.toml"
+hash = "a87a4a2c45223994ce2024026d9c88b93712cf1fa915279d0ba5e8e7090b5583"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
 metafile = true
@@ -1132,7 +1168,7 @@ metafile = true
 
 [[files]]
 file = "mods/gla.pw.toml"
-hash = "2cb7be6535523c37e32f1f0961b88d297bf5f53b0b496765f6d4a21bf99928ad"
+hash = "cc97db96d62c2a189f744d80f722c29d7610d57d4118f84e10d9a2eb1b02e4e8"
 metafile = true
 
 [[files]]
@@ -1156,16 +1192,6 @@ hash = "8ab7d8f0f4aefec9c761d8869050e668afe463c8578d0618e275c59879b3cdf2"
 metafile = true
 
 [[files]]
-file = "mods/hearth-and-harvest.pw.toml"
-hash = "97344bc7bf1a1fc945bfce66e66b0cb8f3325f70c2d3f4e5488e4a1a400cb54e"
-metafile = true
-
-[[files]]
-file = "mods/horseman.pw.toml"
-hash = "b15db0af7d70f6c8beabd8028b3617c62f5915f6674d6059e14246d4cbb3e5a9"
-metafile = true
-
-[[files]]
 file = "mods/hybrid-api.pw.toml"
 hash = "d9dcb694d5b425170563796de784801f1614d6be410df4ca68f64c239024c496"
 metafile = true
@@ -1178,6 +1204,11 @@ metafile = true
 [[files]]
 file = "mods/hybrid-delights.pw.toml"
 hash = "61c1fed5f3c3ee49c74560b0f3e0a177016a273648f32c1b20cd9db84caf33e3"
+metafile = true
+
+[[files]]
+file = "mods/icys-better-horses.pw.toml"
+hash = "d3047b5517cbe741111e185d8f1a6f246abd7d01f5197bb82e5c8fe693af2e0b"
 metafile = true
 
 [[files]]
@@ -1218,6 +1249,11 @@ metafile = true
 [[files]]
 file = "mods/integrated-catalcysm.pw.toml"
 hash = "08da9cb280f7b2ef97b5b1c2fb32d153fcb361d55aed5b97a77cbb29fa921d20"
+metafile = true
+
+[[files]]
+file = "mods/integrated-mining.pw.toml"
+hash = "2cf9e10498095a44a97b516b3cf90fde8d34c62a6239ea27afe1813797119425"
 metafile = true
 
 [[files]]
@@ -1342,7 +1378,7 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-foundation.pw.toml"
-hash = "a6b591c56e3055196ce73919f8862e890eb6f573642c915b28e77e4c9e9ea4e8"
+hash = "0a3f46f06ceee8975aa10942295f9b4a59d6ed35ea65fee5814dfcbd2b2ef6b1"
 metafile = true
 
 [[files]]
@@ -1391,6 +1427,11 @@ hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "6f44c162ccc69ff1ed1af3097f876369c13781434837a9d29d02a33dbf9920ee"
+metafile = true
+
+[[files]]
 file = "mods/modpack-fixes.pw.toml"
 hash = "7fda35308304afaada027ccc861f1cfb1997997a77ba8d34297cdc4c8286f477"
 metafile = true
@@ -1413,6 +1454,11 @@ metafile = true
 [[files]]
 file = "mods/naturalist.pw.toml"
 hash = "607da40a1b301721af35c07c3ee5eb06f82c2a13722037d0cd7d2584ab2dbe57"
+metafile = true
+
+[[files]]
+file = "mods/nexuslib.pw.toml"
+hash = "e24020e34416dcfc9ccb39d2a221f3b122289a7baea8c858cbffcbf0ed663992"
 metafile = true
 
 [[files]]
@@ -1552,7 +1598,7 @@ metafile = true
 
 [[files]]
 file = "mods/slipstream.pw.toml"
-hash = "f1d17173ed7e3fad73624e23ec0c04d7825acdf21d3c078244fb813e3e930e1f"
+hash = "c8ca2eb0db739db79b09f3d66d034121992042586131fa9c252db8b8c53f34c0"
 metafile = true
 
 [[files]]
@@ -1582,7 +1628,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "6e32501fa398f8b2e410220d8c5a77b71a447a61a0f1eaca593cb7056a33bd2c"
+hash = "e4efc28887c36a87252fe73c4cb57984fae5dd38fde442135ab6e0254de2bc25"
 metafile = true
 
 [[files]]
@@ -1617,7 +1663,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "7e93c200175de80c4a1c84a362d0a9fa290d1c8fec7a29df5325b1a16ac09dd0"
+hash = "7ad2f79116328f1651d94c8cda9340881430d847f31fd7ca87b601bca34be002"
 metafile = true
 
 [[files]]
@@ -1628,11 +1674,6 @@ metafile = true
 [[files]]
 file = "mods/terrablender.pw.toml"
 hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
-metafile = true
-
-[[files]]
-file = "mods/the-aethers-delight.pw.toml"
-hash = "055283aa7790b335df36917fd72eb9f35f4d5cbe3a1e66d53efba4fe79ec1266"
 metafile = true
 
 [[files]]
@@ -1701,6 +1742,11 @@ hash = "13cf7527bae1c7fee5228544367577fb7fc56cb85d2e02dd0d2afc30857e91f7"
 metafile = true
 
 [[files]]
+file = "mods/windswept.pw.toml"
+hash = "e6add5c438aaf45243f804e0696307b24a185e159da32a1ba4f3865c0de8b6c2"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "aba95d9a82a7cedda4c0ce936ead9c764d0ffbc10483f0648d022213df7bb703"
 metafile = true
@@ -1738,6 +1784,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
 hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/flouranddoughresourcepack.pw.toml"
+hash = "4c35861f2b91b1a28c445f3ec12ebaa64dc2a082b4a2dee502b8216220cb7f72"
 metafile = true
 
 [[files]]

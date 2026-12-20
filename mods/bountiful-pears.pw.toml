@@ -1,0 +1,13 @@
+name = "Bountiful Pears"
+filename = "bountifulpears-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6Dp7qelE/versions/yfZcd64N/bountifulpears-1.1.0.jar"
+hash-format = "sha512"
+hash = "846ed55ff23c91b258b0e5b9c68c68b0d72e7d08f824a7d84f5babb364973b52b6331522bd631f62d6d1a7e55f8e6e8464ff1b90a1a43de0148e9a96b0be98b8"
+
+[update]
+[update.modrinth]
+mod-id = "6Dp7qelE"
+version = "yfZcd64N"
