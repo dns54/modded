@@ -1598,7 +1598,7 @@ metafile = true
 
 [[files]]
 file = "mods/slipstream.pw.toml"
-hash = "c8ca2eb0db739db79b09f3d66d034121992042586131fa9c252db8b8c53f34c0"
+hash = "f1d17173ed7e3fad73624e23ec0c04d7825acdf21d3c078244fb813e3e930e1f"
 metafile = true
 
 [[files]]
