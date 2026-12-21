@@ -918,13 +918,13 @@ hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
 
 [[files]]
-file = "mods/collective.pw.toml"
-hash = "87ca8367ebf5d193fe05d89d5ca5c7022ac806c41f033daf22d26664b068389e"
+file = "mods/colorwheel.pw.toml"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
 
 [[files]]
-file = "mods/colorwheel.pw.toml"
-hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
+file = "mods/comfortable-campfires.pw.toml"
+hash = "8067e26b8ea1eb23d134841508a6ab96b1eba73074353b5556ce7a4176589876"
 metafile = true
 
 [[files]]
@@ -1047,6 +1047,11 @@ hash = "889b8b58391e2e6652dd4e8f2c24b3119026a02a30bb3b9de264890f747581cf"
 metafile = true
 
 [[files]]
+file = "mods/etcetera.pw.toml"
+hash = "bdccc7f31c5d36bd5eeb33be0c76a89c1c3ac29ab1eb2d770eb7b53edb115f97"
+metafile = true
+
+[[files]]
 file = "mods/eternal-nether.pw.toml"
 hash = "9dfa76ffc920d0abefb53c682dbd3a7129ff149761dcd33587971a440ecc025f"
 metafile = true
@@ -1142,8 +1147,8 @@ hash = "e2ec4d2dbf88e45a09198b9a44ca0553c1e458701e6757997d0d5055b39bb7be"
 metafile = true
 
 [[files]]
-file = "mods/healing-campfire.pw.toml"
-hash = "8ab7d8f0f4aefec9c761d8869050e668afe463c8578d0618e275c59879b3cdf2"
+file = "mods/hearths.pw.toml"
+hash = "40b201d2061f1a0df66401984c5242a8786f24f775f9f15991a280c2a80dc715"
 metafile = true
 
 [[files]]
@@ -1689,6 +1694,11 @@ metafile = true
 [[files]]
 file = "mods/velvet-api.pw.toml"
 hash = "689739dbc65768a51d31729598352c5cac3fd9369203bea125d745112bba23b0"
+metafile = true
+
+[[files]]
+file = "mods/vintage-beams.pw.toml"
+hash = "3751aeeacc3e5968c3484192e5805f48c1f4613fe3d30d8c1bae97d49d61050f"
 metafile = true
 
 [[files]]
