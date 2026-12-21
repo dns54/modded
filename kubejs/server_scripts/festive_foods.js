@@ -24,18 +24,21 @@ ServerEvents.tags('item', event => {
   event.add('c:cooking_oil', [
     'rusticdelight:cooking_oil',
     'hybrid_delights:sunflower_oil',
-    'culturaldelights:cooking_oil',
   ])
   event.add('rusticdelight:cooking_oil', ['#c:cooking_oil'])
   event.add('c:foods/cheese', [
     '#brewinandchewin:foods/cheese_wedge',
-    'culturaldelights:cheese_wedge',
   ])
   event.add('c:foods/nuts', [
     'bountifulfares:walnut',
   ])
   event.add('c:foods/cooked_sausage', [
-    'culturaldelights:cooked_sausage',
+    'barbequesdelight:grilled_pork_sausage_skewer',
+  ])
+  event.add('c:foods/raclette_meat', [
+    '#c:foods/cooked_sausage',
+    'farmersdelight:cooked_bacon',
+    'farmersdelight:smoked_ham',
   ])
   event.add('c:foods/candy_cane', [
     'snowyspirit:candy_cane',
@@ -46,14 +49,12 @@ ServerEvents.tags('item', event => {
   ])
   event.add('c:drinks/red_wine', [
     'bountifulfares:elderberry_wine_bottle',
-    'culturaldelights:wine',
   ])
   event.add('c:drinks/cider', [
     'farmersdelight:apple_cider',
     'bountifulfares:apple_cider_cup',
     'bountifulfares:plum_cider_cup',
     'bountifulfares:hoary_cider_cup',
-    'culturaldelights:apple_cider',
   ])
   event.add('c:drinks/festive_spirit', [
     '#c:drinks/red_wine',
@@ -62,23 +63,14 @@ ServerEvents.tags('item', event => {
     'brewinandchewin:saccharine_rum',
     'bountifulfares:mead_bottle',
     'nomansland:maple_mead_bottle',
-    'culturaldelights:mead',
-    'culturaldelights:brandy',
-    'culturaldelights:rum',
   ])
   event.add('c:foods/berry_jam', [
     'brewinandchewin:sweet_berry_jam',
     'brewinandchewin:glow_berry_marmalade',
   ])
-  event.add('c:foods/marshmallow', [
-    'culturaldelights:marshmallow',
-    'culturaldelights:marshmallow_on_a_stick',
-    'culturaldelights:caramelized_marshmallow_on_a_stick',
-  ])
   event.add('c:foods/raclette_onion', [
     'farmersdelight:onion',
     'brewinandchewin:pickled_pickles',
-    'culturaldelights:pickle',
     'bountifulfares:pickled_beetroot',
   ])
 
@@ -159,7 +151,7 @@ ServerEvents.recipes(event => {
 
   fd.cooking(
     'drinks',
-    ['#c:drinks/milk', 'minecraft:cocoa_beans', 'minecraft:cocoa_beans', 'minecraft:sugar', '#c:foods/marshmallow'],
+    ['#c:drinks/milk', 'minecraft:cocoa_beans', 'minecraft:cocoa_beans', 'minecraft:sugar', 'minecraft:sugar', '#c:eggs'],
     'kubejs:marshmallow_hot_cocoa',
     1.0, 200, 'minecraft:glass_bottle'
   ).id('kubejs:cooking/marshmallow_hot_cocoa')
@@ -190,7 +182,7 @@ ServerEvents.recipes(event => {
   // =========================================================================
   fd.cooking(
     'misc',
-    ['#c:foods/walnuts', '#c:foods/walnuts', 'minecraft:sugar', '#c:butter', '#c:crops/ginger'],
+    ['#c:foods/walnuts', '#c:foods/walnuts', 'minecraft:sugar', '#c:drinks/syrup', '#c:crops/ginger'],
     '2x kubejs:candied_walnuts',
     1.0, 140
   ).id('kubejs:cooking/candied_walnuts')
@@ -211,7 +203,7 @@ ServerEvents.recipes(event => {
 
   fd.cooking(
     'meals',
-    ['#c:foods/cheese', '#c:foods/cheese', 'minecraft:baked_potato', '#c:foods/cooked_sausage', '#c:foods/raclette_onion'],
+    ['#c:foods/cheese', '#c:foods/cheese', 'minecraft:baked_potato', '#c:foods/raclette_meat', '#c:foods/raclette_onion'],
     'kubejs:alpine_raclette',
     1.0, 200, 'minecraft:bowl'
   ).id('kubejs:cooking/alpine_raclette')
@@ -240,7 +232,7 @@ ServerEvents.recipes(event => {
     E: '#c:eggs',
     S: 'minecraft:sugar',
     F: '#c:flours/wheat',
-    U: '#c:butter',
+    U: '#c:cooking_oil',
   }).id('kubejs:crafting/yule_log')
 
   event.shaped('kubejs:tree_cake', [
@@ -249,7 +241,7 @@ ServerEvents.recipes(event => {
     'EME',
   ], {
     E: '#c:eggs',
-    B: '#c:butter',
+    B: '#c:cooking_oil',
     F: '#c:flours/wheat',
     S: 'minecraft:sugar',
     M: '#c:drinks/milk',
@@ -263,19 +255,18 @@ ServerEvents.recipes(event => {
     H: 'minecraft:honey_bottle',
     M: '#c:drinks/milk',
     F: '#c:flours/wheat',
-    B: '#c:butter',
+    B: '#c:cooking_oil',
     S: 'minecraft:sugar',
     E: '#c:eggs',
   }).id('kubejs:crafting/layered_honey_cake')
 
   event.shaped('kubejs:lazy_cake', [
     'KCK',
-    'BMS',
+    'MMS',
     'KCK',
   ], {
     K: '#c:foods/cookie',
     C: '#c:foods/chocolate',
-    B: '#c:butter',
     M: '#c:drinks/milk',
     S: 'minecraft:sugar',
   }).id('kubejs:crafting/lazy_cake')
@@ -306,7 +297,7 @@ ServerEvents.recipes(event => {
     'minecraft:baked_potato',
     'minecraft:baked_potato',
     '#c:crops/onion',
-    '#c:butter',
+    '#c:cooking_oil',
     '#c:drinks/syrup',
     'minecraft:bowl',
   ]).id('kubejs:crafting/roast_duck')
@@ -324,7 +315,7 @@ ServerEvents.recipes(event => {
 
   fd.cooking(
     'meals',
-    ['#c:foods/walnuts', '#c:foods/berry', '#c:flours/wheat', '#c:butter', '#c:crops/ginger', '#c:drinks/festive_spirit'],
+    ['#c:foods/walnuts', '#c:foods/berry', '#c:flours/wheat', '#c:eggs', '#c:crops/ginger', '#c:drinks/festive_spirit'],
     'kubejs:christmas_pudding',
     2.0, 300, 'minecraft:bowl'
   ).id('kubejs:cooking/christmas_pudding')

@@ -651,11 +651,11 @@ hash = "f2c17505da9ccfe8509d1872bb42cc754abba000f79d7f652b338c6c083264d7"
 
 [[files]]
 file = "kubejs/server_scripts/festive_foods.js"
-hash = "3bb5628b2140a3664a379f725da9781b579428bb7eb0c427b58686c659f696d2"
+hash = "f8ea331ce0fc85625d729bbddbf155f238877e403c6136a9eb007b85fec1a505"
 
 [[files]]
 file = "kubejs/server_scripts/frostiful_compat.js"
-hash = "76ebd7f78f92dbb66bc67dc7d881a51beaa8b72e6b48ab43b9894e75be9f25d2"
+hash = "e50e02a0719c3239cac89ab7c9d7b67ecf0814b615a9fc97c0d5a318ad97bd1a"
 
 [[files]]
 file = "kubejs/server_scripts/serene_seasons.js"
@@ -1014,11 +1014,6 @@ metafile = true
 [[files]]
 file = "mods/ctm.pw.toml"
 hash = "fa13d87b5db41c2f963a919872ef276dd44ef0567f3cd23ca8dbe7b923e8a7ac"
-metafile = true
-
-[[files]]
-file = "mods/cultural-delights.pw.toml"
-hash = "955992554ebec576235798f82bf53ff8155fea7cce2d18a763d4f5ef78ab9db1"
 metafile = true
 
 [[files]]

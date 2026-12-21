@@ -21,7 +21,6 @@ ServerEvents.tags('item', event => {
     'bountifulfares:torchflower_tea_cup', 'bountifulfares:mistletoe_tea_cup',
     'windswept:ginger_tea', 'windswept:lavender_tea',
     'nomansdelight:lavender_tea',
-    'culturaldelights:apple_cider', 'culturaldelights:butterbeer',
 
     // Soups/stews missing from #c:foods/soup
     'farmersdelight:onion_soup',
@@ -38,7 +37,6 @@ ServerEvents.tags('item', event => {
     'bountifulfares:crimson_chow', 'bountifulfares:warped_chow',
     'windswept:chestnut_soup', 'windswept:goat_stew',
     'nomansdelight:living_soup_bowl',
-    'culturaldelights:creamed_corn', 'culturaldelights:spicy_curry', 'culturaldelights:cinnamon_mint_curry',
     'kubejs:venison_winter_stew',
 
     // Hot winter dishes (served hot, though not soups)
