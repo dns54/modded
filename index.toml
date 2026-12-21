@@ -779,7 +779,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "5e18accb3d76ec16ccd391551879cdb46046b6a6d254998c359a1108ecdf5367"
+hash = "ab974b2072c90affdd1a1e34c6fc13b87fd27d67d3dfab291421601ef72cbb3b"
 metafile = true
 
 [[files]]
@@ -993,7 +993,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-simurail.pw.toml"
-hash = "4e8b30d6358e51c12c4f0c1188da862a5d0e836c76c636141f119c4bd0244709"
+hash = "ea4179367a3525e6eee78f34ea965d10ecac7d5b71a79890755d2cbb407eb9c3"
 metafile = true
 
 [[files]]
@@ -1388,7 +1388,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "7fda35308304afaada027ccc861f1cfb1997997a77ba8d34297cdc4c8286f477"
+hash = "9040d4ede59f42accfa745e724afc2b17e9d1007d99becf34fb1d5c22c2d39d4"
 metafile = true
 
 [[files]]
@@ -1443,7 +1443,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "59bfe85f43c0c63a97f3aa05f1052fc376772465ffe9c57c9fb9975e08783669"
+hash = "f4043906ffe41d93ed6a558d80242f1c277674b9d0435592f73084daf6841f7a"
 metafile = true
 
 [[files]]
@@ -1523,7 +1523,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable.pw.toml"
-hash = "fc0210472f4f21f9d54c97bf126eb20f85639f63f6f5d16da68fe6857ecabcf0"
+hash = "00838cfa74376ea3a0cf52292d541f6a03f782ed0c2391211b3275a19984566d"
 metafile = true
 
 [[files]]
@@ -1573,7 +1573,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]
@@ -1683,7 +1683,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil.pw.toml"
-hash = "a5db107d211b5ffe56d23cb4875a609ea387cf11605d99cc073e655cacbb9a0f"
+hash = "174f14f91b030aa3aeb7e722e458276518b89c81dca8899c11e8899ceb166cac"
 metafile = true
 
 [[files]]
