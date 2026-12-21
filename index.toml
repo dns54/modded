@@ -14,7 +14,7 @@ hash = "88cacd906daa069c329e8441cda6239b84377a611620055c63e1bb39fd10ac72"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "0f44af00e53ea30d030929bce65028782f63e2650cd6d4358e005b15a27a8bb0"
+hash = "7e0d40568bc84b5f4129f8ca046c2fdb9e3d6f4d3228e1bc520d82ca3dce76f0"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
@@ -661,11 +661,6 @@ file = "kubejs/config/web_server.json"
 hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
-file = "kubejs/data/flouranddoughrecipes.pw.toml"
-hash = "7525b0d12c92072647b0fa23adc62a8903b5b91f23b0717d2b1acbdf1e1a4c46"
-metafile = true
-
-[[files]]
 file = "kubejs/data/kubejs/curios/entities/players.json"
 hash = "9c38bbbff1dd3027419eaf6c7b5fcd4457a1ba1f6f5b7bc1ed04a3c44329c71b"
 
@@ -687,7 +682,7 @@ hash = "f2c17505da9ccfe8509d1872bb42cc754abba000f79d7f652b338c6c083264d7"
 
 [[files]]
 file = "kubejs/server_scripts/festive_foods.js"
-hash = "82f6e7f75c089d7e074c968c66f10fba1fcf001a5ebfec4d778b22caf257cbae"
+hash = "e5943d86371dbbc83cc093b75d6c631c24e8890ba43407ad8eda44182908a34f"
 
 [[files]]
 file = "kubejs/server_scripts/frostiful_compat.js"
@@ -1765,11 +1760,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
 hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
-metafile = true
-
-[[files]]
-file = "resourcepacks/flouranddoughresourcepack.pw.toml"
-hash = "4c35861f2b91b1a28c445f3ec12ebaa64dc2a082b4a2dee502b8216220cb7f72"
 metafile = true
 
 [[files]]

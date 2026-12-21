@@ -4,8 +4,7 @@
     "mod/industrialhellscape:resourcepacks/inhell_ctm_textures",
     "file/AetherAdornments v.1.0.zip",
     "file/CreateSophBackpacks.zip",
-    "file/Computer Craft Recreated v1.3.zip",
-    "file/flour_and_dough_recipes_resourcepack.zip"
+    "file/Computer Craft Recreated v1.3.zip"
   ],
   "pack_overrides": {
     "mod/industrialhellscape:resourcepacks/inhell_ctm_textures": {
@@ -29,12 +28,6 @@
       "force_compatible": true
     },
     "file/Computer Craft Recreated v1.3.zip": {
-      "default_position": "TOP",
-      "required": true,
-      "hidden": true,
-      "force_compatible": true
-    },
-    "file/flour_and_dough_recipes_resourcepack.zip": {
       "default_position": "TOP",
       "required": true,
       "hidden": true,

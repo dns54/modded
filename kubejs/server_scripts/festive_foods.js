@@ -17,8 +17,7 @@ const FESTIVE_FEASTS = [
 
 ServerEvents.tags('item', event => {
   // Cross-mod ingredient unification tags
-  // Undo flouranddoughrecipes's Naturalist-deer preference (Naturalist deer is disabled in
-  // config/naturalist-server.toml; only No Man's Land deer exist in this pack).
+  // Naturalist deer is disabled in config/naturalist-server.toml; only No Man's Land deer exist.
   event.remove('c:foods/raw_venison', 'naturalist:venison')
   event.add('c:foods/raw_venison', 'nomansland:raw_venison')
   event.remove('c:foods/cooked_venison', 'naturalist:cooked_venison')
@@ -349,25 +348,6 @@ ServerEvents.recipes(event => {
     'kubejs:christmas_pudding',
     2.0, 300, 'minecraft:bowl'
   ).id('kubejs:cooking/christmas_pudding')
-
-  // =========================================================================
-  // 5. Compat fixes: undo flouranddoughrecipes's Naturalist-venison cutting overrides
-  //    (Naturalist deer is disabled in this pack; only No Man's Land deer exist)
-  // =========================================================================
-  event.remove({ id: 'nomansdelight:cutting/venison' })
-  event.remove({ id: 'nomansdelight:cutting/cooked_venison' })
-
-  fd.cutting(
-    ['nomansland:raw_venison'],
-    '#c:tools/knife',
-    ['2x nomansdelight:venison_chop']
-  ).id('nomansdelight:cutting/venison')
-
-  fd.cutting(
-    ['nomansland:cooked_venison'],
-    '#c:tools/knife',
-    ['2x nomansdelight:cooked_venison_chop']
-  ).id('nomansdelight:cutting/cooked_venison')
 })
 
 // Block loot tables matching Farmer's Delight:
