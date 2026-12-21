@@ -1,5 +1,5 @@
 // Festive & Cozy Foods (via Farmer's Delight PieBlock & RotatedFeastBlock custom stepped hitboxes).
-// 20 curated dishes (28 items total: 12 standalone foods/drinks + 8 placeable pies/cakes/feasts + 8 slices/servings).
+// 19 curated dishes (26 items total: 12 standalone foods/drinks + 7 placeable pies/cakes/feasts + 7 slices/servings).
 // Item textures: kubejs/assets/kubejs/textures/item/<id>.png.
 // 3D block models/textures/blockstates: strict 1:1 FD voxel scale.
 // Tags, recipes & loot tables: server_scripts/festive_foods.js.
@@ -20,7 +20,7 @@ const MCRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegist
 const MCResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 const JSupplier = Java.loadClass('java.util.function.Supplier')
 
-const CUSTOM_PIE_IDS = ['mince_pie', 'yule_log', 'tree_cake', 'layered_honey_cake', 'lazy_cake']
+const CUSTOM_PIE_IDS = ['yule_log', 'tree_cake', 'layered_honey_cake', 'lazy_cake']
 const CUSTOM_FEAST_IDS = ['roast_duck', 'glazed_venison_roast', 'christmas_pudding']
 const CUSTOM_BLOCKS = {}
 
@@ -105,10 +105,7 @@ StartupEvents.registry('item', event => {
     ['farmersdelight:comfort', 2400, 0],
   ])
 
-  // 4. Pie & Cake Slices (5)
-  snack('mince_pie_slice', 4, 0.4, [
-    ['farmersdelight:comfort', 1200, 0],
-  ])
+  // 4. Pie & Cake Slices (4)
   snack('yule_log_slice', 5, 0.5, [
     ['farmersdelight:comfort', 1800, 0],
   ])
@@ -214,10 +211,7 @@ StartupEvents.registry('block', event => {
     })
   }
 
-  // 1. Mince Pie — matches standard FD 12x4x12 quadrant pie shape directly
-  customPie('mince_pie', null)
-
-  // 2. Yule Log — shrinking log loaf along X (14 -> 11 -> 8 -> 5) + side branch knot on bites 0..1
+  // 1. Yule Log — shrinking log loaf along X (14 -> 11 -> 8 -> 5) + side branch knot on bites 0..1
   const yuleBranch = MCBlock.box(6, 2, 12, 9, 5, 14)
   customPie('yule_log', [
     join(MCBlock.box(2, 0, 4, 14, 6, 12), yuleBranch),
@@ -226,7 +220,7 @@ StartupEvents.registry('block', event => {
     MCBlock.box(2, 0, 4,  5, 6, 12),
   ])
 
-  // 3. Tree Cake (Šakotis) — 3-tier tapered hollow quadrant silhouette + all chunky spikes 1:1 (y=0..12)
+  // 2. Tree Cake (Šakotis) — 3-tier tapered hollow quadrant silhouette + all chunky spikes 1:1 (y=0..12)
   const treeHollowCore = MCBlock.box(7, 0, 7, 9, 12, 9)
   const treeTier = (y0, y1, hw, bite) => {
     const lo = 8 - hw
@@ -275,7 +269,7 @@ StartupEvents.registry('block', event => {
     return shape
   }))
 
-  // 4. Layered Honey Cake (Medutis) — tall 8px quadrant cake hitbox
+  // 3. Layered Honey Cake (Medutis) — tall 8px quadrant cake hitbox
   customPie('layered_honey_cake', [
     MCBlock.box(2, 0, 2, 14, 8, 14),
     join(MCBlock.box(2, 0, 8, 8, 8, 14), MCBlock.box(2, 0, 2, 14, 8, 8)),
@@ -283,7 +277,7 @@ StartupEvents.registry('block', event => {
     MCBlock.box(8, 0, 2, 14, 8, 8),
   ])
 
-  // 5. Lazy Cake (Tinginys) — stepped rounded biscuit-chocolate loaf shrinking cleanly along X (14 -> 11 -> 8 -> 5)
+  // 4. Lazy Cake (Tinginys) — stepped rounded biscuit-chocolate loaf shrinking cleanly along X (14 -> 11 -> 8 -> 5)
   customPie('lazy_cake', [14, 11, 8, 5].map(xMax =>
     join(MCBlock.box(2, 0, 4, xMax, 5, 12), MCBlock.box(2, 5, 5, xMax, 6, 11))
   ))

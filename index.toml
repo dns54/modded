@@ -10,11 +10,11 @@ hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
 [[files]]
 file = "config/naturalist-server.toml"
-hash = "88cacd906daa069c329e8441cda6239b84377a611620055c63e1bb39fd10ac72"
+hash = "87317254261950e69da7a7af65a6e1db71a6ce5631235449539bd3b71c6c58ea"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "7e0d40568bc84b5f4129f8ca046c2fdb9e3d6f4d3228e1bc520d82ca3dce76f0"
+hash = "0f44af00e53ea30d030929bce65028782f63e2650cd6d4358e005b15a27a8bb0"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
@@ -37,10 +37,6 @@ file = "kubejs/assets/kubejs/blockstates/lazy_cake.json"
 hash = "7a6803628ef6bba036bea73c831180bb6a6283c4c4d8f53a3ff6d873f3972bd3"
 
 [[files]]
-file = "kubejs/assets/kubejs/blockstates/mince_pie.json"
-hash = "688ae9b421eb75be6e2b28f113821c733f91f8b88bacdc1625d18ac1c8ed7bb2"
-
-[[files]]
 file = "kubejs/assets/kubejs/blockstates/roast_duck.json"
 hash = "3699ca96d4319646afe7fe1d545270a5f9d0ce73d511a6c97c57b7205921b5dc"
 
@@ -54,7 +50,7 @@ hash = "87e01ee3df09c77b6dbb32fa13c6481870b9083d60f1fa692c0f28c22a9c67af"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "045847a486028d8d76c1f0df974cddc877b6ecc51ca8dc578a535f911d33d4c9"
+hash = "7e336c6f613ad63cf1143c1ac0573d8689eddd07716afb4016573507c4f15c89"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/christmas_pudding_leftovers.json"
@@ -127,22 +123,6 @@ hash = "c8a6061d6d68390a2f7221ac99b645dbc4723851e1b670be1bb2570d5c4136a7"
 [[files]]
 file = "kubejs/assets/kubejs/models/block/lazy_cake_slice3.json"
 hash = "0fbb76f47fd0256d4a7bceee3eed3bdbe70fa028b5e607d6165cad3689275ff2"
-
-[[files]]
-file = "kubejs/assets/kubejs/models/block/mince_pie.json"
-hash = "4257e8e60d2aaefaae4985acee1806ee659e7feeef073d7f29f4ed87df85ae5c"
-
-[[files]]
-file = "kubejs/assets/kubejs/models/block/mince_pie_slice1.json"
-hash = "cbbdd0ec025dfd92c37356347e9188328aa086459cdb253003fc996ef7dbcc81"
-
-[[files]]
-file = "kubejs/assets/kubejs/models/block/mince_pie_slice2.json"
-hash = "1399192e939a83fac485829b333b6c0f6a997b434a00246738e55d0fb43bdf5b"
-
-[[files]]
-file = "kubejs/assets/kubejs/models/block/mince_pie_slice3.json"
-hash = "bda38b517815e204f576f34e8e658238af809b4d08a9696ea28a4b58574ea363"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/roast_duck_leftovers.json"
@@ -271,14 +251,6 @@ hash = "99a970cbe80ae86da8f558db144521c9c8874068cb4c35b940f27a76c5e2244c"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/marshmallow_hot_cocoa.json"
 hash = "05a406120cf334d468ca1937dcfa3416d9ad18d688feeba8b0fad970e8ec0843"
-
-[[files]]
-file = "kubejs/assets/kubejs/models/item/mince_pie.json"
-hash = "94bc74198036b45848c99937fb06dd63031e06cfff610c957c7570621fb563cf"
-
-[[files]]
-file = "kubejs/assets/kubejs/models/item/mince_pie_slice.json"
-hash = "5b9e7a8c0eb473e29f4d201f70142d5bd609cf0586bac1237e97966bf83dd0c5"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/mulled_cider.json"
@@ -429,14 +401,6 @@ file = "kubejs/assets/kubejs/textures/block/lazy_cake_outer.png"
 hash = "92de3f70b324413d4cda4849a7a8049c64caec451ab7e29916b6b311f1570153"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/block/mince_pie_inner.png"
-hash = "be217b04cd9f31d507b1d1d5a77bc10532f5c5c5a331f3d30770dd8b97b727be"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/block/mince_pie_top.png"
-hash = "9b787ca154a3b174e345459d1f27350b0381d5b02cbd83493bc02fa62e61ba6f"
-
-[[files]]
 file = "kubejs/assets/kubejs/textures/block/roast_duck.png"
 hash = "cfdb2e8092ea6b03bc9a75d973560478ce7f88736d634707d0dc68cb3a85266d"
 
@@ -577,14 +541,6 @@ file = "kubejs/assets/kubejs/textures/item/marshmallow_hot_cocoa.png"
 hash = "61a415fb2658dc88b47d2039afab85b5d5efc2d6d8030a92ec881e2029535fd9"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/item/mince_pie.png"
-hash = "64d3e7a9f034a3af07ae47533f10c3ae539e43d35293bdb77ed2b9191c9039f9"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/mince_pie_slice.png"
-hash = "294c970bd774f2a3cd67f407b7aeb881d2ae85389da4cf51a53bc6bed1ee6e9a"
-
-[[files]]
 file = "kubejs/assets/kubejs/textures/item/mulled_cider.png"
 hash = "468f7f10493608536b34962ad80f2710992085ef834066b423bc15949297bee0"
 
@@ -654,15 +610,28 @@ hash = "539898e8d20029e896e96c1bf0073ff26d2366d10ffd2f5fe5ecf5b4a50b9b5b"
 
 [[files]]
 file = "kubejs/client_scripts/festive_foods.js"
-hash = "72b631f0273866f0b4eacf7a5133c8f96e37cb66a92c52f3dca988c5e15364da"
+hash = "98df37214b9812660854d984a2e0dcbaf5fa92a1e11793cfea9040a351226f91"
 
 [[files]]
 file = "kubejs/config/web_server.json"
 hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
+file = "kubejs/data/flouranddoughrecipes.pw.toml"
+hash = "7525b0d12c92072647b0fa23adc62a8903b5b91f23b0717d2b1acbdf1e1a4c46"
+metafile = true
+
+[[files]]
 file = "kubejs/data/kubejs/curios/entities/players.json"
 hash = "9c38bbbff1dd3027419eaf6c7b5fcd4457a1ba1f6f5b7bc1ed04a3c44329c71b"
+
+[[files]]
+file = "kubejs/data/nomansland/neoforge/biome_modifier/spawns/deer/spawn_deer_forest.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/nomansland/neoforge/biome_modifier/spawns/deer/spawn_deer_taiga.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "kubejs/server_scripts/better_combat.js"
@@ -682,7 +651,7 @@ hash = "f2c17505da9ccfe8509d1872bb42cc754abba000f79d7f652b338c6c083264d7"
 
 [[files]]
 file = "kubejs/server_scripts/festive_foods.js"
-hash = "e5943d86371dbbc83cc093b75d6c631c24e8890ba43407ad8eda44182908a34f"
+hash = "3bb5628b2140a3664a379f725da9781b579428bb7eb0c427b58686c659f696d2"
 
 [[files]]
 file = "kubejs/server_scripts/frostiful_compat.js"
@@ -706,7 +675,7 @@ hash = "f4363e2ca81ae49edbbc5f3b6060651da585f35e2219d621004d92cc2a72f4bc"
 
 [[files]]
 file = "kubejs/startup_scripts/festive_foods.js"
-hash = "2d925d90dfc7407abc95b99d0ec24d1fbee90e2f860e96c66f41730a9749dd41"
+hash = "309593062d7ea1190b5487d9a536a435972cd2e40e405d4b2d2eaaf30b327a09"
 
 [[files]]
 file = "mods/abyssal-decor.pw.toml"
@@ -1393,6 +1362,11 @@ hash = "450ed5663bf1d12ffddc78eda5aa56cb7808cbdac6db8102d18461361aaa555f"
 metafile = true
 
 [[files]]
+file = "mods/manual-labour.pw.toml"
+hash = "f1ac9a2b6f3c53303c52c359f47469c801dc04f3dd8a7be84f73492eff2fb70d"
+metafile = true
+
+[[files]]
 file = "mods/miners-delight.pw.toml"
 hash = "13481133d139f134bd3407983e29f86df835ff66bacb013d9d43e14f155241f4"
 metafile = true
@@ -1760,6 +1734,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
 hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/flouranddoughresourcepack.pw.toml"
+hash = "4c35861f2b91b1a28c445f3ec12ebaa64dc2a082b4a2dee502b8216220cb7f72"
 metafile = true
 
 [[files]]

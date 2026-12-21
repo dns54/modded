@@ -1,5 +1,5 @@
 // Renders native Farmer's Delight food-effect tooltips (Comfort, Nourishment, Speed, Regeneration)
-// on our 19 buffed festive foods, matching FD's ConsumableItem / DrinkableItem tooltip formatting 1:1.
+// on our 18 buffed festive foods, matching FD's ConsumableItem / DrinkableItem tooltip formatting 1:1.
 // Keeping plain Item registration avoids ConsumableItem + usingConvertsTo double-container returns.
 const FestiveFDConfig = Java.loadClass('vectorwing.farmersdelight.common.Configuration')
 const FestiveFDTextUtils = Java.loadClass('vectorwing.farmersdelight.common.utility.TextUtils')
@@ -19,8 +19,7 @@ const FESTIVE_BUFFED_FOODS = [
   'kubejs:venison_winter_stew',
   'kubejs:alpine_raclette',
   'kubejs:herring_in_a_fur_coat',
-  // Pie & Cake Slices (5)
-  'kubejs:mince_pie_slice',
+  // Pie & Cake Slices (4)
   'kubejs:yule_log_slice',
   'kubejs:tree_cake_slice',
   'kubejs:layered_honey_cake_slice',

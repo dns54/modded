@@ -2,7 +2,6 @@
 // and FD-coherent block loot tables (prevents infinite-food re-breaking exploit on partially eaten blocks).
 
 const FESTIVE_PIES = [
-  'mince_pie',
   'yule_log',
   'tree_cake',
   'layered_honey_cake',
@@ -17,11 +16,6 @@ const FESTIVE_FEASTS = [
 
 ServerEvents.tags('item', event => {
   // Cross-mod ingredient unification tags
-  // Naturalist deer is disabled in config/naturalist-server.toml; only No Man's Land deer exist.
-  event.remove('c:foods/raw_venison', 'naturalist:venison')
-  event.add('c:foods/raw_venison', 'nomansland:raw_venison')
-  event.remove('c:foods/cooked_venison', 'naturalist:cooked_venison')
-  event.add('c:foods/cooked_venison', 'nomansland:cooked_venison')
   event.add('c:drinks/syrup', [
     'nomansland:maple_syrup_bottle',
     'rusticdelight:syrup',
@@ -233,22 +227,8 @@ ServerEvents.recipes(event => {
   ]).id('kubejs:crafting/herring_in_a_fur_coat')
 
   // =========================================================================
-  // 3. Placeable Pies & Cakes (5 — Shaped 3x3 + Cutting Board + 2x2 Reassembly)
+  // 3. Placeable Pies & Cakes (4 — Shaped 3x3 + Cutting Board + 2x2 Reassembly)
   // =========================================================================
-  event.shaped('kubejs:mince_pie', [
-    'WGW',
-    'AFA',
-    'BPS',
-  ], {
-    W: '#c:flours/wheat',
-    G: '#c:crops/ginger',
-    A: 'minecraft:apple',
-    F: '#c:foods/berry',
-    B: '#c:butter',
-    P: 'farmersdelight:pie_crust',
-    S: 'minecraft:sugar',
-  }).id('kubejs:crafting/mince_pie')
-
   event.shaped('kubejs:yule_log', [
     'CBC',
     'MES',
@@ -348,6 +328,19 @@ ServerEvents.recipes(event => {
     'kubejs:christmas_pudding',
     2.0, 300, 'minecraft:bowl'
   ).id('kubejs:cooking/christmas_pudding')
+
+  // =========================================================================
+  // 5. Flour & Dough Recipes compat for Bountiful Fares 3.1+ Mince Pie
+  //    (mirrors the datapack's BF pie overrides: #c:flours/wheat + #c:eggs + FD pie crust)
+  // =========================================================================
+  event.remove({ id: 'bountifulfares:mince_pie' })
+  event.shapeless('bountifulfares:mince_pie', [
+    '#bountifulfares:cooked_meat_ingredients',
+    '#c:flours/wheat',
+    '#c:eggs',
+    '#c:foods/walnuts',
+    'farmersdelight:pie_crust',
+  ]).id('bountifulfares:mince_pie')
 })
 
 // Block loot tables matching Farmer's Delight:
