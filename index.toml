@@ -1117,6 +1117,11 @@ hash = "a25c9bea00a19293f8b2c5958dea71e60fbe6db7800693862c3e8f624750f4b6"
 metafile = true
 
 [[files]]
+file = "mods/gla.pw.toml"
+hash = "cc97db96d62c2a189f744d80f722c29d7610d57d4118f84e10d9a2eb1b02e4e8"
+metafile = true
+
+[[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
 metafile = true
@@ -1544,6 +1549,11 @@ metafile = true
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
+metafile = true
+
+[[files]]
+file = "mods/slipstream.pw.toml"
+hash = "0cc4d03def084887a1981584e1fdadbae659e6714af117b61c53c0728903cfbe"
 metafile = true
 
 [[files]]
