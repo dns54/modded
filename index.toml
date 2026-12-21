@@ -5,10 +5,6 @@ file = "config/apotheosis/apothic_attributes.cfg"
 hash = "256a47ab28ee0a410928198714ef30e5ca7a2f2d2f1f8838e6ee248d056a2a2e"
 
 [[files]]
-file = "config/lodestone-client.toml"
-hash = "e5d0e26af5f2edd03045c9af3232a7d23d8082f5c789b39ef358389fc787dea2"
-
-[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
@@ -813,11 +809,6 @@ hash = "1f1cab010a5a3d8b06c893775307bd8f0c67e1713624b9048a39361dca28dea5"
 metafile = true
 
 [[files]]
-file = "mods/asyncparticles.pw.toml"
-hash = "df720925ba5fcdb903d5e4c6b83129b0f36471daf431cc0e74de56beaa47d445"
-metafile = true
-
-[[files]]
 file = "mods/atlas-api.pw.toml"
 hash = "4d611e688a4c09c69c90b5070e54e9dc13510d26e156b8bd12907ccd10048537"
 metafile = true
@@ -1003,7 +994,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-control-panels.pw.toml"
-hash = "8118f894872a3ebde079f9127275594f38bee34991f52e928e46a35d6fc33aad"
+hash = "5b2b287996d84ec90720b417d69416ed324fa6768296bc78ed2aadd228eed5b1"
 metafile = true
 
 [[files]]
@@ -1033,7 +1024,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-simurail.pw.toml"
-hash = "298304448e1a7027feeb7efc23b8d8e380aa6ab34c84188e7d9b6775be3c5467"
+hash = "4e8b30d6358e51c12c4f0c1188da862a5d0e836c76c636141f119c4bd0244709"
 metafile = true
 
 [[files]]
@@ -1074,11 +1065,6 @@ metafile = true
 [[files]]
 file = "mods/deep-aether.pw.toml"
 hash = "e3211d7d54a7203a183ed3b453be5dd52d27f389dbef26dd7e769f20e1dea81f"
-metafile = true
-
-[[files]]
-file = "mods/diorama-map.pw.toml"
-hash = "cb9f2b48d02515ffe1759f0eda6815e7989041a9e16d6fc59ca696e2ec286383"
 metafile = true
 
 [[files]]
@@ -1219,11 +1205,6 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
-metafile = true
-
-[[files]]
-file = "mods/immersive-portals-aeronautics.pw.toml"
-hash = "92730e8a309161db8dbacff06269e661317cefb1558f55260b4a714053fa7be1"
 metafile = true
 
 [[files]]
@@ -1482,6 +1463,11 @@ hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
 metafile = true
 
 [[files]]
+file = "mods/particle-core.pw.toml"
+hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
+metafile = true
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "59bfe85f43c0c63a97f3aa05f1052fc376772465ffe9c57c9fb9975e08783669"
 metafile = true
@@ -1563,7 +1549,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable.pw.toml"
-hash = "fadb5c9cfe145e51992894fe57209fc8f1696ef892ee9702a24c6205f042e9b2"
+hash = "fc0210472f4f21f9d54c97bf126eb20f85639f63f6f5d16da68fe6857ecabcf0"
 metafile = true
 
 [[files]]
@@ -1728,7 +1714,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "459e463fff8d14e1cb32b1e53b337408165ebf7a98be457f708d7ea3efb3a60b"
+hash = "32cffccdd12d0a71a7f2088e6a786148f655f18ebc19f45b801f4e04725de01c"
 metafile = true
 
 [[files]]
@@ -1739,6 +1725,16 @@ metafile = true
 [[files]]
 file = "mods/windswept.pw.toml"
 hash = "e6add5c438aaf45243f804e0696307b24a185e159da32a1ba4f3865c0de8b6c2"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "aba95d9a82a7cedda4c0ce936ead9c764d0ffbc10483f0648d022213df7bb703"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "f4bc20e3483a7a935b9ee674227aad73d24ecc4ea93e6c2d99955927a2197b20"
 metafile = true
 
 [[files]]
