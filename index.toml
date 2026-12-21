@@ -14,7 +14,7 @@ hash = "87317254261950e69da7a7af65a6e1db71a6ce5631235449539bd3b71c6c58ea"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "0f44af00e53ea30d030929bce65028782f63e2650cd6d4358e005b15a27a8bb0"
+hash = "e957f569e876cd31efefb1a97c59b0cedeacefa55a2a90c73f866b40b51f0995"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"

@@ -1,6 +1,8 @@
 {
   "schema_version": 2,
   "default_packs": [
+    "vanilla",
+    "mod_resources",
     "mod/industrialhellscape:resourcepacks/inhell_ctm_textures",
     "file/AetherAdornments v.1.0.zip",
     "file/CreateSophBackpacks.zip",
@@ -8,6 +10,9 @@
     "file/flour_and_dough_recipes_resourcepack.zip"
   ],
   "pack_overrides": {
+    "mod_resources": {
+      "default_position": "BOTTOM"
+    },
     "mod/industrialhellscape:resourcepacks/inhell_ctm_textures": {
       "default_position": "TOP",
       "required": true,
