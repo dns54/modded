@@ -874,7 +874,7 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "dfbbf8063fa60f0dc88f1665d38f50f8ceef21c5972497c55869e9e0f1c64b9b"
+hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
 metafile = true
 
 [[files]]
@@ -909,7 +909,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
+hash = "4994aea04371402e19cfed72af81bb9ceb6d180b507df0408a7abf0764f53d15"
 metafile = true
 
 [[files]]
@@ -963,7 +963,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-control-panels.pw.toml"
-hash = "5b2b287996d84ec90720b417d69416ed324fa6768296bc78ed2aadd228eed5b1"
+hash = "af4553ab85a9a6f5a964188b521426cb1367939ae66e5333062242168930becf"
 metafile = true
 
 [[files]]
@@ -983,17 +983,17 @@ metafile = true
 
 [[files]]
 file = "mods/create-electro-energetics.pw.toml"
-hash = "d9da6eb607351b0667e98eca68ff3fe3e5106cded14cb9c089147528d2fc35bb"
+hash = "ffd293555eae6d7f2bad617d63e6f50b1eb8e04ed362e9a3766a7a4cfb8b2365"
 metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
+hash = "5c62cf6185d743842bb264bc2b30730bd3090134038a2bcc32b82218e79229f1"
 metafile = true
 
 [[files]]
 file = "mods/create-simurail.pw.toml"
-hash = "ea4179367a3525e6eee78f34ea965d10ecac7d5b71a79890755d2cbb407eb9c3"
+hash = "61cb52c65b9a3ed97217a83ef50659dab748d55ebdc106b261849f839a37127c"
 metafile = true
 
 [[files]]
@@ -1058,7 +1058,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "041674b7b42be0e3dfed5759bd162a4ab1f4a2fa9a9216ef7057c459d856faa4"
+hash = "bf615dd658ed81b7ace04f64d533831217e1c7e36025feafd01bf83df315c04f"
 metafile = true
 
 [[files]]
@@ -1243,7 +1243,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-jewelry.pw.toml"
-hash = "42fc720ae8e49004d59c46ee3bfd0579b65048c06a51aa65883b114f71560dde"
+hash = "e4254dd92fb8ff5fcd63990268a890b4c359f6116719e17f9d70630c1f34c654"
 metafile = true
 
 [[files]]
@@ -1328,12 +1328,12 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-alpine-whispers.pw.toml"
-hash = "56b67b63daea9e2654c96be6419e795153d5e56436fa967a29a0a4e508ccfa50"
+hash = "5399ee178f144cdd606f207b129f2e433d63201976b6c6a133454f04c2003500"
 metafile = true
 
 [[files]]
 file = "mods/lets-do-foundation.pw.toml"
-hash = "0a3f46f06ceee8975aa10942295f9b4a59d6ed35ea65fee5814dfcbd2b2ef6b1"
+hash = "f668b5849cdcc0d13ba0836577a49ee9a590af1c3e9d47933b78d265a92040f9"
 metafile = true
 
 [[files]]
@@ -1383,12 +1383,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
+hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
 metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "6f44c162ccc69ff1ed1af3097f876369c13781434837a9d29d02a33dbf9920ee"
+hash = "12040990e5ee7698cebfc33cd6caf17937711534dc888031c730b4d09eda4d0a"
 metafile = true
 
 [[files]]
@@ -1398,12 +1398,12 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
+hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
 metafile = true
 
 [[files]]
 file = "mods/mru.pw.toml"
-hash = "2fee19326825d0bfbfdd94b5a7c6ca5603f803e769f28870b53c7eeda519a243"
+hash = "4ada915678c0b66d8ff5650ea2179329c104843133fd57e19b8ee12879825721"
 metafile = true
 
 [[files]]
@@ -1488,7 +1488,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "d132ec4799c929466c439349bdbbefcda8fcd75cc2f67c430b87a604ccbcfa42"
+hash = "2c1577c64d948f556eb46f00cd1a541559cfe4bb20906fde8c3edf10d28844d8"
 metafile = true
 
 [[files]]
@@ -1603,7 +1603,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound.pw.toml"
-hash = "4063a3c0f2f9a6544a870f0b90679441d7333652875dafbe3db255fc67f72c82"
+hash = "9de9e0826db9032500ee98dfc972b5b256ba86ca21776c1469a4b0d4eb10b390"
 metafile = true
 
 [[files]]
@@ -1693,7 +1693,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil.pw.toml"
-hash = "174f14f91b030aa3aeb7e722e458276518b89c81dca8899c11e8899ceb166cac"
+hash = "1262c6bc4b746a395c40feb9148c865dd4e64d7cab9ed6e1f6bda876a811fa91"
 metafile = true
 
 [[files]]
@@ -1707,8 +1707,13 @@ hash = "3751aeeacc3e5968c3484192e5805f48c1f4613fe3d30d8c1bae97d49d61050f"
 metafile = true
 
 [[files]]
+file = "mods/vista-aero.pw.toml"
+hash = "7589f6544d41f61e1975c90a51497385406d97dda9703a88647927f671cc56bb"
+metafile = true
+
+[[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "32cffccdd12d0a71a7f2088e6a786148f655f18ebc19f45b801f4e04725de01c"
+hash = "d54d7d2172a77475f068c1470f7ba72c40e8f8c3bbc1ddaf24c2953dd86f468f"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "Create: Electro Energetics"
-filename = "electroenergetics-1.21.1-1.1.4.jar"
+filename = "electroenergetics-1.21.1-1.1.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qYJdIoAx/versions/ZMfRgLy5/electroenergetics-1.21.1-1.1.4.jar"
+url = "https://cdn.modrinth.com/data/qYJdIoAx/versions/BY2BpwBL/electroenergetics-1.21.1-1.1.5.jar"
 hash-format = "sha512"
-hash = "022ba387a614954942f45e613807d8416692dc91f808ab6420fd36981d547747b6b8d38802e40161991fd95ebe2502e91197b57fdc629fe2fbb50c4fb7375de0"
+hash = "26fe4cf86226d1a1c7bfc29c99da4ed98febd2289c40661c2d771ecbbcaf49e08d21c0075fc8d60e9f398cf4e948f3e00f4caa2052e4a29eda408497d59590dd"
 
 [update]
 [update.modrinth]
 mod-id = "qYJdIoAx"
-version = "ZMfRgLy5"
+version = "BY2BpwBL"
