@@ -779,7 +779,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "856a964833a89f9c3031faa488d98abe9b822609b15c99bba85abad9e27b10c6"
+hash = "e61ddf4bd951770c9c27bc895ef4d87353592c6423d17b2a0e50ea262496b62d"
 metafile = true
 
 [[files]]
@@ -1198,7 +1198,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-seasons.pw.toml"
-hash = "4b7bc553f212b489634e660795e7b12b5d03abd7523278d1a23e62f8e72a9e97"
+hash = "b3ce7293f9b566a730ce05a54a888bf599e7c1a298ef188f3135b80ea285e45b"
 metafile = true
 
 [[files]]
@@ -1348,7 +1348,7 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-foundation.pw.toml"
-hash = "f668b5849cdcc0d13ba0836577a49ee9a590af1c3e9d47933b78d265a92040f9"
+hash = "d01d17cc28210b4eb96b53677c3315a83617e91950a85189f273531b8aa259a1"
 metafile = true
 
 [[files]]
@@ -1428,7 +1428,7 @@ metafile = true
 
 [[files]]
 file = "mods/naturalist.pw.toml"
-hash = "607da40a1b301721af35c07c3ee5eb06f82c2a13722037d0cd7d2584ab2dbe57"
+hash = "be56e2e54c43ed3e129e094c0c496d14fa474f40ca06d856c04d02add458d104"
 metafile = true
 
 [[files]]
