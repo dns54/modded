@@ -779,7 +779,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "ab974b2072c90affdd1a1e34c6fc13b87fd27d67d3dfab291421601ef72cbb3b"
+hash = "856a964833a89f9c3031faa488d98abe9b822609b15c99bba85abad9e27b10c6"
 metafile = true
 
 [[files]]
@@ -825,6 +825,11 @@ metafile = true
 [[files]]
 file = "mods/biolith.pw.toml"
 hash = "cc79b689faf345a5aa19ead3423726b6f87c267d686fb5807738e0cd20756679"
+metafile = true
+
+[[files]]
+file = "mods/biomespy.pw.toml"
+hash = "4675caad29a4e22cd03f9e1229dd78c2aec147d450f4ef50ea8255016f74c008"
 metafile = true
 
 [[files]]
@@ -1067,6 +1072,11 @@ hash = "b16d1d7ee1fc62601a209b9bd8b944c7f6d4392109cb232ec611eabd53d294b8"
 metafile = true
 
 [[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
+metafile = true
+
+[[files]]
 file = "mods/explosive-enhancement-forge.pw.toml"
 hash = "e2ac64c1fe834e9ea0a9094e5baf15a69be32cb219b8feea00803b5b2b8c50ef"
 metafile = true
@@ -1182,8 +1192,13 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/immersive-seasons-create.pw.toml"
+hash = "1129a9f3f7825f54312538eb1b18be0ad7a22b36dcf6ee4d212423047909e7c9"
+metafile = true
+
+[[files]]
 file = "mods/immersive-seasons.pw.toml"
-hash = "7bde0a28a06412b92aae04b59c1e46850692fab180d75d3254984eeff1f325ee"
+hash = "4b7bc553f212b489634e660795e7b12b5d03abd7523278d1a23e62f8e72a9e97"
 metafile = true
 
 [[files]]
@@ -1398,7 +1413,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "a6d31caa637ebc8c85f504093b244a7ce715b89ffb99b2a067d9e891498df93d"
+hash = "a431385917783360aa1fb7ab5bea3bcef7c759cc09bf892fed91b3dc4c7f1c70"
 metafile = true
 
 [[files]]
@@ -1414,6 +1429,11 @@ metafile = true
 [[files]]
 file = "mods/naturalist.pw.toml"
 hash = "607da40a1b301721af35c07c3ee5eb06f82c2a13722037d0cd7d2584ab2dbe57"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
 metafile = true
 
 [[files]]
@@ -1593,7 +1613,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "e4efc28887c36a87252fe73c4cb57984fae5dd38fde442135ab6e0254de2bc25"
+hash = "fef117077d5d4b9a907f3960773bd1129822d2f2fca1b3dfe63c3ca19670bd48"
 metafile = true
 
 [[files]]
@@ -1633,7 +1653,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "7ad2f79116328f1651d94c8cda9340881430d847f31fd7ca87b601bca34be002"
+hash = "3b08342102beffbefd944c9da1ee079193d0d9f7cbe430bbc3582a51f693fa68"
 metafile = true
 
 [[files]]
@@ -1708,12 +1728,12 @@ metafile = true
 
 [[files]]
 file = "mods/vista-aero.pw.toml"
-hash = "7589f6544d41f61e1975c90a51497385406d97dda9703a88647927f671cc56bb"
+hash = "1a4b754d82de185e23471a6550add429c1d8ff82133651bbf0d62b01d83ae35e"
 metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "d54d7d2172a77475f068c1470f7ba72c40e8f8c3bbc1ddaf24c2953dd86f468f"
+hash = "33afa88d58502e795acbc96b486beef7c6a26d5dbc2d349751b1914c570efab9"
 metafile = true
 
 [[files]]
