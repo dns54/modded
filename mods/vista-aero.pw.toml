@@ -4,10 +4,10 @@ side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "69a11490c7cb473351f2d9bfb8fcc18e951fb1de"
+hash = "7da2e86156321ab6cb1c24324956b166ee8ff019"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10618981
+file-id = 10645115
 project-id = 1889739

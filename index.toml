@@ -858,6 +858,11 @@ hash = "3c48ad3a52e2ceae4d7e7b09f90b632e233fa78d4280e263b81a36bed555bfb5"
 metafile = true
 
 [[files]]
+file = "mods/botany-pots.pw.toml"
+hash = "da045434a9f317ecfef588e409566b6679c76eed01ddc3a0652edce203113a68"
+metafile = true
+
+[[files]]
 file = "mods/bountiful-fares.pw.toml"
 hash = "27c8eef1410befa6346d47531884da9c1d2a2c3e8f549141d877619dc06435d6"
 metafile = true
@@ -1403,7 +1408,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "1937c9ddf1829aef17687cbb1fa3b2dde504de1c853f9600e1cd6424c750488e"
+hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
 
 [[files]]
@@ -1613,12 +1618,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "db09b78d9159698100a35ab1f3f512cb9954f1bc1b387eea429ccbbf168a96e0"
+hash = "08bcdc7737c02a1cf772f81f07af81f2bf1c036272e93528a97185482b44b3bf"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "fef117077d5d4b9a907f3960773bd1129822d2f2fca1b3dfe63c3ca19670bd48"
+hash = "04ae20d318f2dcffbff4b01044ba305d3dbdebd2f985ee296ddb6409d6edd140"
 metafile = true
 
 [[files]]
@@ -1733,12 +1738,12 @@ metafile = true
 
 [[files]]
 file = "mods/vista-aero.pw.toml"
-hash = "1a4b754d82de185e23471a6550add429c1d8ff82133651bbf0d62b01d83ae35e"
+hash = "cc182e309414310f8cb143f12edf7cc06679773f150ad2fd0b415135ec100b31"
 metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "33afa88d58502e795acbc96b486beef7c6a26d5dbc2d349751b1914c570efab9"
+hash = "4f38589cebe4fc457a2a44c2a5744eda15cf94169cd1a218e67b51a67f9c3cd8"
 metafile = true
 
 [[files]]
