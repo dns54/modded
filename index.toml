@@ -1187,7 +1187,7 @@ metafile = true
 
 [[files]]
 file = "mods/icys-better-horses.pw.toml"
-hash = "d3047b5517cbe741111e185d8f1a6f246abd7d01f5197bb82e5c8fe693af2e0b"
+hash = "86cd7fd57aed7f2886addb6a641f18768a1d516dee76984d871b29583afd22f3"
 metafile = true
 
 [[files]]
@@ -1307,7 +1307,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
+hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
 metafile = true
 
 [[files]]
@@ -1357,12 +1357,12 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-alpine-whispers.pw.toml"
-hash = "5399ee178f144cdd606f207b129f2e433d63201976b6c6a133454f04c2003500"
+hash = "7de5c00562942310053ec079266000ffbb9c0cdb4ef85f953b50f908a814b713"
 metafile = true
 
 [[files]]
 file = "mods/lets-do-foundation.pw.toml"
-hash = "d01d17cc28210b4eb96b53677c3315a83617e91950a85189f273531b8aa259a1"
+hash = "a5fe53a23602cdc809da62b0c273ab87f7c58c09cab98d9bffad387e3aca91e9"
 metafile = true
 
 [[files]]
@@ -1627,7 +1627,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "04ae20d318f2dcffbff4b01044ba305d3dbdebd2f985ee296ddb6409d6edd140"
+hash = "4e92b728606131bb5bdb993af6052baaad4c5059e0720bf11348cb7f7cd80ab8"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "[Let's Do] Alpine Whispers"
-filename = "letsdo-alpinewhispers-neoforge-1.0.6.jar"
+filename = "letsdo-alpinewhispers-neoforge-1.0.7.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SSPTBIrB/versions/5TsB0Pt3/letsdo-alpinewhispers-neoforge-1.0.6.jar"
+url = "https://cdn.modrinth.com/data/SSPTBIrB/versions/qo0idW3Y/letsdo-alpinewhispers-neoforge-1.0.7.jar"
 hash-format = "sha512"
-hash = "4ee2594c8332e26f0880518bdca2685d7abe7330de388b4a11b45f7b5ec4ac0232dad434bc1b77ff3dbec58185c0f30d7d042b174bda26707575cae30b35187d"
+hash = "2bb9e51ebe24a144edc07940c6ac3a7e0666543e3c385b898b1b9f84d7888def9fbc52552412a0719114a8cc143ff57c801baaba15b423d0013305d4540a52a1"
 
 [update]
 [update.modrinth]
 mod-id = "SSPTBIrB"
-version = "5TsB0Pt3"
+version = "qo0idW3Y"
