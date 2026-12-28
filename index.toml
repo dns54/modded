@@ -718,7 +718,7 @@ metafile = true
 
 [[files]]
 file = "mods/alltheleaks.pw.toml"
-hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
+hash = "84bb1c9bde75416ec6299067c47953e30f2475d717aa9c85af1f9e548d32278e"
 metafile = true
 
 [[files]]
@@ -728,7 +728,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
+hash = "c173e6dd236b2a0d6ba8de0c19c5a63e0075797066f6be1d39c8ae79c03b439e"
 metafile = true
 
 [[files]]
@@ -783,7 +783,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "e61ddf4bd951770c9c27bc895ef4d87353592c6423d17b2a0e50ea262496b62d"
+hash = "16ce784d3c4d481aa77129abdddf807265df6fc0cb889d3086908e1e9f0bc351"
 metafile = true
 
 [[files]]
@@ -992,7 +992,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-dragons-plus.pw.toml"
-hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
+hash = "7c89ecb61f0ecb57bea18d6f2b91da824283cf748f707c188182844f3b0489e2"
 metafile = true
 
 [[files]]
@@ -1002,7 +1002,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "5c62cf6185d743842bb264bc2b30730bd3090134038a2bcc32b82218e79229f1"
+hash = "449b16842873efbc52b71786d6c7cab8b354b98058da0fbde4180a7726912119"
 metafile = true
 
 [[files]]
@@ -1077,7 +1077,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "b16d1d7ee1fc62601a209b9bd8b944c7f6d4392109cb232ec611eabd53d294b8"
+hash = "dda0d08b83516833f21cdb17f9b8589c65f0ad536c0611d83538f6f8ef1b35ae"
 metafile = true
 
 [[files]]
@@ -1197,7 +1197,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
+hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
 metafile = true
 
 [[files]]
@@ -1232,7 +1232,7 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-mining.pw.toml"
-hash = "2cf9e10498095a44a97b516b3cf90fde8d34c62a6239ea27afe1813797119425"
+hash = "d97a70f07cb2561cc46c7a9e34cdd81ba46c548bf55da6fdedb29b27ce23b517"
 metafile = true
 
 [[files]]
@@ -1416,11 +1416,6 @@ hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
 
 [[files]]
-file = "mods/modonomicon.pw.toml"
-hash = "12040990e5ee7698cebfc33cd6caf17937711534dc888031c730b4d09eda4d0a"
-metafile = true
-
-[[files]]
 file = "mods/modpack-fixes.pw.toml"
 hash = "9040d4ede59f42accfa745e724afc2b17e9d1007d99becf34fb1d5c22c2d39d4"
 metafile = true
@@ -1442,7 +1437,7 @@ metafile = true
 
 [[files]]
 file = "mods/naturalist.pw.toml"
-hash = "be56e2e54c43ed3e129e094c0c496d14fa474f40ca06d856c04d02add458d104"
+hash = "0be17e52c97ff263054fbc21607c0d1f473167d122adeac4ff6e098d076181ae"
 metafile = true
 
 [[files]]
@@ -1527,7 +1522,7 @@ metafile = true
 
 [[files]]
 file = "mods/redomesticate.pw.toml"
-hash = "66d251d672f39321ed485afc80b34233a464c9a43845c442ab607bcfce5664eb"
+hash = "6389d02dd8b590da48fcacff52b453d3d9f2279238306a61e10e7a16ee941ace"
 metafile = true
 
 [[files]]
@@ -1747,7 +1742,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "4f38589cebe4fc457a2a44c2a5744eda15cf94169cd1a218e67b51a67f9c3cd8"
+hash = "182dd5b8d7e9cfbfc437c80a45a34f7a7548c54805506f53501ca2f3e62e2843"
 metafile = true
 
 [[files]]

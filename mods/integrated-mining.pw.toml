@@ -1,13 +1,13 @@
 name = "Integrated Mining"
-filename = "integrated_mining-1.21.1-1.2.2.jar"
+filename = "integrated_mining-1.21.1-1.3.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fm6gX6MR/versions/m9LoaTBd/integrated_mining-1.21.1-1.2.2.jar"
+url = "https://cdn.modrinth.com/data/fm6gX6MR/versions/enodtxIL/integrated_mining-1.21.1-1.3.0.jar"
 hash-format = "sha512"
-hash = "f14bc0cfa06a9948df85d9553a62ed0c53802072d2bea699d298b8af695a6fd7e4042eb8cbe57c036dacf1c52485069701e46ee6dbf1a3ef7184723e1be5e0b6"
+hash = "1bbd77a160fa3eef4f46e392e45cc2cc2807e82053bf9b946131e56f492bf575bafb2ab0a38d3f8ef386103746b87973eaf9c0274dec9b694213af4bcbaff4cc"
 
 [update]
 [update.modrinth]
 mod-id = "fm6gX6MR"
-version = "m9LoaTBd"
+version = "enodtxIL"
