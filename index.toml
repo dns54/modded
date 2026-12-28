@@ -1312,6 +1312,11 @@ hash = "378be0568f13e7366ecac6d2501f63afbee8548abbd9d25e0a72270eabe4bfa1"
 metafile = true
 
 [[files]]
+file = "mods/keybindjs.pw.toml"
+hash = "3a29dce666e2363a46bd1e9d67905feb1cf112fab27c68af99a7abcbacaffba1"
+metafile = true
+
+[[files]]
 file = "mods/kiwi.pw.toml"
 hash = "2dd4bc415aeb9298b8ac5561f5de0704780947d0aa4fb5fc18ef0fa31ba5c678"
 metafile = true
