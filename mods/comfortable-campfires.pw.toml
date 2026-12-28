@@ -1,13 +1,14 @@
 name = "Comfortable Campfires"
-filename = "comfortable-campfires-1.1.2+1.21.1.jar"
+filename = "comfortable_campfires-2.0.1+1.21.1-neoforge.jar"
 side = "both"
+pin = true
 
 [download]
-url = "https://cdn.modrinth.com/data/lOZBoyio/versions/19Ujuvrx/comfortable-campfires-1.1.2%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/lOZBoyio/versions/xJDoSOWT/comfortable_campfires-2.0.1%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "b5c326809fe33a7dbdf0a753bfc1e3bae8f474e14de1785b7c7955446ec6ef09d61cfa061f2c626e46aefb1784bab24f527111fe44115e7e88c2712e33845e9a"
+hash = "ae3e5062db11ad31ce56f99a9824ae5a281f410c4220cccabe6ab69f24972b0fe8acedfb455e5a876f2c95ebe7438154c42a7664f148c7f13ca5f442e2540599"
 
 [update]
 [update.modrinth]
 mod-id = "lOZBoyio"
-version = "19Ujuvrx"
+version = "xJDoSOWT"

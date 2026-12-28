@@ -762,6 +762,11 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
+file = "mods/asphodel-api.pw.toml"
+hash = "3f2e0dadc7b651ce868719cb170a37ff7376be8b769a2d95ae0f0f7381a3fdc7"
+metafile = true
+
+[[files]]
 file = "mods/asynclogger.pw.toml"
 hash = "1f1cab010a5a3d8b06c893775307bd8f0c67e1713624b9048a39361dca28dea5"
 metafile = true
@@ -923,7 +928,7 @@ metafile = true
 
 [[files]]
 file = "mods/comfortable-campfires.pw.toml"
-hash = "8067e26b8ea1eb23d134841508a6ab96b1eba73074353b5556ce7a4176589876"
+hash = "bd7762387c375df4d931b2fcddc18cff3f48504822c0ea0d4458d3c9b67b11a4"
 metafile = true
 
 [[files]]
@@ -1187,7 +1192,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-seasons-create.pw.toml"
-hash = "1129a9f3f7825f54312538eb1b18be0ad7a22b36dcf6ee4d212423047909e7c9"
+hash = "033888d0a3734888897db61ab47f2ae3c49574a9fd03d2a8e83d1cb5c47714bd"
 metafile = true
 
 [[files]]
@@ -1267,7 +1272,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
-hash = "b902e2a8d9a070dec6136632ea901f2bcb7185c41554d08128f377a1825ed495"
+hash = "449b6cd2fb278ccd881e5781c782bb01aeaf11025e79030943a5554a4e3eba6c"
 metafile = true
 
 [[files]]
@@ -1417,7 +1422,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "a431385917783360aa1fb7ab5bea3bcef7c759cc09bf892fed91b3dc4c7f1c70"
+hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
 metafile = true
 
 [[files]]
@@ -1532,7 +1537,7 @@ metafile = true
 
 [[files]]
 file = "mods/rhino.pw.toml"
-hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+hash = "b98f918402df2357253fab5b7a3f4756c793afc7bdde1d1e48f189d2870e8bce"
 metafile = true
 
 [[files]]
@@ -1657,7 +1662,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "3b08342102beffbefd944c9da1ee079193d0d9f7cbe430bbc3582a51f693fa68"
+hash = "532b616d7f46af6134a1656ae3b39b0a26287a2a4b1bf5aa1c7ebd2304767daa"
 metafile = true
 
 [[files]]
@@ -1717,7 +1722,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil.pw.toml"
-hash = "1262c6bc4b746a395c40feb9148c865dd4e64d7cab9ed6e1f6bda876a811fa91"
+hash = "7fb5f8149c7ab85b75ad11ead93b843a47d029d58382598323a29ae0ed29a452"
 metafile = true
 
 [[files]]

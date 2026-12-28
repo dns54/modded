@@ -1,13 +1,13 @@
 name = "Immersive Seasons: Create Compat"
-filename = "immersive_seasons_create-neoforge-1.0.1+1.21.1.jar"
+filename = "immersive_seasons_create-neoforge-1.0.2+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/jS6pXT5u/versions/QQhvBLZ0/immersive_seasons_create-neoforge-1.0.1%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/jS6pXT5u/versions/aHpxmXl6/immersive_seasons_create-neoforge-1.0.2%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "a681dab1bf156a478fe40d46b385acd4925323122c35d859138f514924922ec3f0f860117d1d80bc2a91e2e7f42b47452bea8fddb66e5ff841afcd0762216980"
+hash = "efedcd9e00752c43c31baf3790719543e296455b4d5acd7a9215468e39e3a592325e1b8e5879dc79cf2a13a6a9c2c719769c787aba27a13f2f0c71026f44d830"
 
 [update]
 [update.modrinth]
 mod-id = "jS6pXT5u"
-version = "QQhvBLZ0"
+version = "aHpxmXl6"
