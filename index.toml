@@ -5,6 +5,10 @@ file = "config/aether-startup.toml"
 hash = "e3915bf50d806c5caa3dcebc243818c2c4aeb149599b33e6286ea2828370dd69"
 
 [[files]]
+file = "config/cumulus_menus-client.toml"
+hash = "6d9103dad39bf425d67e581958fa678608a1cd1761f11db1401ae1fae984ce1d"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
