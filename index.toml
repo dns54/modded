@@ -1041,11 +1041,6 @@ hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
 metafile = true
 
 [[files]]
-file = "mods/enchantment-descriptions.pw.toml"
-hash = "889b8b58391e2e6652dd4e8f2c24b3119026a02a30bb3b9de264890f747581cf"
-metafile = true
-
-[[files]]
 file = "mods/etcetera.pw.toml"
 hash = "bdccc7f31c5d36bd5eeb33be0c76a89c1c3ac29ab1eb2d770eb7b53edb115f97"
 metafile = true
@@ -1088,6 +1083,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/field-guide.pw.toml"
+hash = "9a2a230bf9f3bc1aa6f11ce247359375fa1c43610e196a19c90a73218b77f678"
 metafile = true
 
 [[files]]
@@ -1181,6 +1181,11 @@ hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
 metafile = true
 
 [[files]]
+file = "mods/immersive-overlays.pw.toml"
+hash = "ed35222205696d7c7f6e6b43d863becc25ee2fffe3662af616979e5db8d7d2dd"
+metafile = true
+
+[[files]]
 file = "mods/immersive-seasons-create.pw.toml"
 hash = "1129a9f3f7825f54312538eb1b18be0ad7a22b36dcf6ee4d212423047909e7c9"
 metafile = true
@@ -1258,6 +1263,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "052f7557de9ed75f093304c3798ff333f6b4af9fb6811740f9f3ca80394c6b24"
+metafile = true
+
+[[files]]
+file = "mods/item-descriptions.pw.toml"
+hash = "b902e2a8d9a070dec6136632ea901f2bcb7185c41554d08128f377a1825ed495"
 metafile = true
 
 [[files]]
@@ -1363,6 +1373,11 @@ metafile = true
 [[files]]
 file = "mods/lodestonelib.pw.toml"
 hash = "f5d0701055478e980b50849f199f266e6ab1940277a17ad2e5060df0d978be83"
+metafile = true
+
+[[files]]
+file = "mods/lunchtimes-little-cookbook.pw.toml"
+hash = "dc927d39c4a5c47a2b3832373d7e5002189cf66dbf255e4978f86f6de5f7e1d7"
 metafile = true
 
 [[files]]
@@ -1778,6 +1793,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/flouranddoughresourcepack.pw.toml"
 hash = "4c35861f2b91b1a28c445f3ec12ebaa64dc2a082b4a2dee502b8216220cb7f72"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mod-descriptions.pw.toml"
+hash = "149050c47d8a76b1ac220f9820eb4b5b5174c625d414acfd2941118c01fba664"
 metafile = true
 
 [[files]]
