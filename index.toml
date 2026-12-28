@@ -1438,7 +1438,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "9040d4ede59f42accfa745e724afc2b17e9d1007d99becf34fb1d5c22c2d39d4"
+hash = "c3b5d092d7fa7af67bc510b82c2968c8fd97e2c0a729d44cc05007ffb2e49fe9"
 metafile = true
 
 [[files]]

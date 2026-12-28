@@ -1,15 +1,15 @@
 name = "modpack-fixes"
-filename = "modpack_fixes-1.21.1-1.0.5.jar"
+filename = "modpack_fixes-1.21.1-1.0.6.jar"
 side = "both"
 
 [download]
-url = "https://github.com/dns54/modpack-fixes/releases/download/v1.0.5/modpack_fixes-1.21.1-1.0.5.jar"
+url = "https://github.com/dns54/modpack-fixes/releases/download/v1.0.6/modpack_fixes-1.21.1-1.0.6.jar"
 hash-format = "sha256"
-hash = "3256e2daddb553b9380804a00bdc8831c73714b1d512fb9370e44296ca31d770"
+hash = "a15065c321be7707b7a461e73bb934f2264825bedf1c9f817ac33d512644917c"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "dns54/modpack-fixes"
-tag = "v1.0.5"
+tag = "v1.0.6"
