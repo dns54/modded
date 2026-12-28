@@ -635,6 +635,10 @@ file = "kubejs/config/web_server.json"
 hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
+file = "kubejs/data/farmersdelight/recipe/cooking/dumplings.json"
+hash = "473307209bacbbdd6d07743a8516ea1c6ce724ff81fca053d8f4d13bc935af81"
+
+[[files]]
 file = "kubejs/data/kubejs/curios/entities/players.json"
 hash = "9c38bbbff1dd3027419eaf6c7b5fcd4457a1ba1f6f5b7bc1ed04a3c44329c71b"
 
@@ -676,7 +680,7 @@ hash = "16fd67e103c3f7ee66e8eda22ea26aae8865d15f04665452680636afb2ceea28"
 
 [[files]]
 file = "kubejs/server_scripts/flour_and_dough.js"
-hash = "2733f5a87d8f827d63717d5b42e5d38517c1e1e41535f4d9684cf0a932bb0855"
+hash = "9617b631bc8d93b3a0356c198abbe74519c4e4fe8c7ebf3231101f23d0795cf8"
 
 [[files]]
 file = "kubejs/server_scripts/frostiful_compat.js"
