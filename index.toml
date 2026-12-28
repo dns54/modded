@@ -5,10 +5,6 @@ file = "config/aether-startup.toml"
 hash = "e3915bf50d806c5caa3dcebc243818c2c4aeb149599b33e6286ea2828370dd69"
 
 [[files]]
-file = "config/apotheosis/apothic_attributes.cfg"
-hash = "256a47ab28ee0a410928198714ef30e5ca7a2f2d2f1f8838e6ee248d056a2a2e"
-
-[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
@@ -1059,11 +1055,6 @@ metafile = true
 [[files]]
 file = "mods/deep-aether.pw.toml"
 hash = "e3211d7d54a7203a183ed3b453be5dd52d27f389dbef26dd7e769f20e1dea81f"
-metafile = true
-
-[[files]]
-file = "mods/dreams-menu.pw.toml"
-hash = "d9de8b4dadcfc22d50c5d55feb02dca42f3ecd61bd2bec487a4452da3176f4e9"
 metafile = true
 
 [[files]]
