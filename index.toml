@@ -6,7 +6,7 @@ hash = "e3915bf50d806c5caa3dcebc243818c2c4aeb149599b33e6286ea2828370dd69"
 
 [[files]]
 file = "config/cumulus_menus-client.toml"
-hash = "3d694d9087fa3ad59c9a02e085fe845225cb9e546c1e753d5801662aa36af195"
+hash = "3f501909de9a8277cb912f02b3d2b5c9de819f3573d1808bf7dbf8b1a3a265de"
 
 [[files]]
 file = "config/industrialhellscape-client.toml"
