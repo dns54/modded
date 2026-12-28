@@ -2,7 +2,6 @@
 // Integrated from the "Flour and Dough Recipes" datapack (modrinth.com/project/Qkl2V5oh). Its other parts live in:
 // - kubejs/assets/bountifulfares/lang: Bountiful Fares' flour is maize flour, so it is renamed to Cornmeal
 // - kubejs/data/{neoforge,nomansland}/loot_modifiers: No Man's Land horse drops for Icy's Better Horses
-// - kubejs/data/farmersdelight/recipe: dumplings
 
 ServerEvents.tags('item', event => {
   // Naturalist's venison replaces No Man's Land's
@@ -10,6 +9,12 @@ ServerEvents.tags('item', event => {
   event.add('c:foods/raw_venison', ['naturalist:venison', 'nomansdelight:venison_chop'])
   event.removeAll('c:foods/cooked_venison')
   event.add('c:foods/cooked_venison', ['naturalist:cooked_venison', 'nomansdelight:cooked_venison_chop'])
+
+  // A tag, because Cooking Pot recipes reject a list of alternatives in one slot
+  event.add('kubejs:dumpling_fillings', [
+    '#c:foods/raw_chicken', '#c:foods/raw_pork', '#c:foods/raw_beef',
+    'minecraft:brown_mushroom', '#nomansland:edible_mushrooms',
+  ])
 })
 
 ServerEvents.tags('entity_type', event => {
@@ -147,7 +152,9 @@ ServerEvents.recipes(event => {
     b: 'minecraft:brown_mushroom', l: 'farmersdelight:cabbage_leaf', m: MILK, c: CHEESE, e: EGG, C: CRUST,
   })
 
-  // Dumplings are in kubejs/data/farmersdelight/recipe: their compound ingredient can't be written through KubeJS Delight
+  cooking('farmersdelight:cooking/dumplings', 'meals', [
+    FLOUR, '#c:crops/cabbage', '#c:crops/onion', '#kubejs:dumpling_fillings',
+  ], '2x farmersdelight:dumplings')
   cooking('brewinandchewin:cooking/scarlet_pierogi', 'meals', [
     'brewinandchewin:scarlet_cheese_wedge', '#c:crops/potato', FLOUR, 'minecraft:nether_wart', '#c:foods/cabbage',
   ], 'brewinandchewin:scarlet_pierogi', 'minecraft:bowl')
