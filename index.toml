@@ -966,11 +966,6 @@ file = "mods/computercraft_cee_addon-1.0.0+86f9ab3.jar"
 hash = "3a801a8686c197fc2671911e374c2de0c54b2cb302d8cabb24066682baaea56e"
 
 [[files]]
-file = "mods/controlling.pw.toml"
-hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
-metafile = true
-
-[[files]]
 file = "mods/copycats.pw.toml"
 hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
 metafile = true
@@ -1578,11 +1573,6 @@ metafile = true
 [[files]]
 file = "mods/scorchful.pw.toml"
 hash = "1139128a69b6a31ce272ed60f1090698e7941468f5259fcddceea8a1569e3bdf"
-metafile = true
-
-[[files]]
-file = "mods/searchables.pw.toml"
-hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
 metafile = true
 
 [[files]]
