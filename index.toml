@@ -6,7 +6,11 @@ hash = "e3915bf50d806c5caa3dcebc243818c2c4aeb149599b33e6286ea2828370dd69"
 
 [[files]]
 file = "config/cumulus_menus-client.toml"
-hash = "6d9103dad39bf425d67e581958fa678608a1cd1761f11db1401ae1fae984ce1d"
+hash = "3d694d9087fa3ad59c9a02e085fe845225cb9e546c1e753d5801662aa36af195"
+
+[[files]]
+file = "config/industrialhellscape-client.toml"
+hash = "8073327197a89f08105c920448ecf2a20f083d87a9aa79db6fcb3e88e3ffdc9b"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
