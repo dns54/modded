@@ -1,0 +1,12 @@
+{
+  "item.bountifulfares.flour": "Cornmeal",
+  "block.bountifulfares.flour_block": "Block of Cornmeal",
+  "entity.bountifulfares.flour": "Cornmeal",
+  "tag.item.c.flour": "Cornmeals",
+  "subtitles.entity.flour.land": "Cornmeal billows",
+  "subtitles.entity.flour.throw": "Cornmeal flies",
+  "bountifulfares.configuration.flour_throwing": "Cornmeal can be thrown",
+  "bountifulfares.configuration.flour_throwing_cooldown": "Cornmeal throwing cooldown, in ticks",
+  "advancement.bountifulfares.obtain_flour.description": "Mill maize into Cornmeal, used in a few artisan baked goods",
+  "advancement.bountifulfares.throw_flour_as_cover.description": "Throw Cornmeal at your feet to make a quick escape!"
+}

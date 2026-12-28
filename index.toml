@@ -17,12 +17,22 @@ file = "config/naturalist-server.toml"
 hash = "87317254261950e69da7a7af65a6e1db71a6ce5631235449539bd3b71c6c58ea"
 
 [[files]]
-file = "config/resourcepackoverrides.json"
-hash = "e957f569e876cd31efefb1a97c59b0cedeacefa55a2a90c73f866b40b51f0995"
-
-[[files]]
 file = "config/sereneseasons/seasons.toml"
 hash = "ab88a77016ebc9d53898e76177e11821c27d21be892d249a1756b7c7dc57d5e6"
+
+[[files]]
+file = "kubejs/assets/aether-adornments.pw.toml"
+hash = "e1385a0fc84dd754493414cb96b9368e8e218e08b43dbca2403a25b18382d22f"
+metafile = true
+
+[[files]]
+file = "kubejs/assets/bountifulfares/lang/en_us.json"
+hash = "644a6fe2ccf6ae56f796c89f57350c44627a054542b40cafb2c9a88b9174ca7f"
+
+[[files]]
+file = "kubejs/assets/computer-craft-recreated.pw.toml"
+hash = "81de186c008b60dc1525a9cd717a8318d8b5240b312b604a7abb3d1a29a35869"
+metafile = true
 
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/christmas_pudding.json"
@@ -617,17 +627,24 @@ file = "kubejs/client_scripts/festive_foods.js"
 hash = "98df37214b9812660854d984a2e0dcbaf5fa92a1e11793cfea9040a351226f91"
 
 [[files]]
+file = "kubejs/client_scripts/resource_packs.js"
+hash = "80a9eec1409a26866d2e0a4f5e0754e557add44fbd441cd8088518a431fbd01c"
+
+[[files]]
 file = "kubejs/config/web_server.json"
 hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
-file = "kubejs/data/flouranddoughrecipes.pw.toml"
-hash = "7525b0d12c92072647b0fa23adc62a8903b5b91f23b0717d2b1acbdf1e1a4c46"
-metafile = true
-
-[[files]]
 file = "kubejs/data/kubejs/curios/entities/players.json"
 hash = "9c38bbbff1dd3027419eaf6c7b5fcd4457a1ba1f6f5b7bc1ed04a3c44329c71b"
+
+[[files]]
+file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "0cd18cfc7e7459fc21f1bae940e26708714f28a6f24a4e3f2fa000d79e9f54b9"
+
+[[files]]
+file = "kubejs/data/nomansland/loot_modifiers/mobs/icys_better_horses.json"
+hash = "25b40bb34baed2fc393997309037ea69112e8df42545221e6759e1c79dfb2733"
 
 [[files]]
 file = "kubejs/data/nomansland/neoforge/biome_modifier/spawns/deer/spawn_deer_forest.json"
@@ -655,7 +672,11 @@ hash = "f2c17505da9ccfe8509d1872bb42cc754abba000f79d7f652b338c6c083264d7"
 
 [[files]]
 file = "kubejs/server_scripts/festive_foods.js"
-hash = "f8ea331ce0fc85625d729bbddbf155f238877e403c6136a9eb007b85fec1a505"
+hash = "16fd67e103c3f7ee66e8eda22ea26aae8865d15f04665452680636afb2ceea28"
+
+[[files]]
+file = "kubejs/server_scripts/flour_and_dough.js"
+hash = "9ffcb669af19ae53c21667fa5f37401f0c8233706bd8242b2b7ad926f3c7ed16"
 
 [[files]]
 file = "kubejs/server_scripts/frostiful_compat.js"
@@ -872,6 +893,11 @@ hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
 metafile = true
 
 [[files]]
+file = "mods/bygone-nether.pw.toml"
+hash = "52bb6b81cdd0f343611cac3e937d094ac31d2d72f0f12575bbe4e81612df39d6"
+metafile = true
+
+[[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
 metafile = true
@@ -1051,11 +1077,6 @@ hash = "bdccc7f31c5d36bd5eeb33be0c76a89c1c3ac29ab1eb2d770eb7b53edb115f97"
 metafile = true
 
 [[files]]
-file = "mods/eternal-nether.pw.toml"
-hash = "9dfa76ffc920d0abefb53c682dbd3a7129ff149761dcd33587971a440ecc025f"
-metafile = true
-
-[[files]]
 file = "mods/euphoria-patches.pw.toml"
 hash = "bf615dd658ed81b7ace04f64d533831217e1c7e36025feafd01bf83df315c04f"
 metafile = true
@@ -1143,11 +1164,6 @@ metafile = true
 [[files]]
 file = "mods/gnetum.pw.toml"
 hash = "6bc3b96615f522db24a452d0f23681861890a967ee026819672ebbd02f5719e9"
-metafile = true
-
-[[files]]
-file = "mods/grapplemod-skybound.pw.toml"
-hash = "e2ec4d2dbf88e45a09198b9a44ca0553c1e458701e6757997d0d5055b39bb7be"
 metafile = true
 
 [[files]]
@@ -1521,11 +1537,6 @@ hash = "6389d02dd8b590da48fcacff52b453d3d9f2279238306a61e10e7a16ee941ace"
 metafile = true
 
 [[files]]
-file = "mods/resource-pack-overrides.pw.toml"
-hash = "b8101dca20d054277d99e75b43dd8db44dea64a761d2ab69fdda9f6d59d9e6f1"
-metafile = true
-
-[[files]]
 file = "mods/resourceful-config.pw.toml"
 hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
 metafile = true
@@ -1771,6 +1782,11 @@ hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
 
 [[files]]
+file = "mods/yori3os-grappling-hooks.pw.toml"
+hash = "6de0360d7d52818687ce8e96add7ddec42d1af5da3e770b77cac4a13a009cb80"
+metafile = true
+
+[[files]]
 file = "mods/zeta.pw.toml"
 hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
 metafile = true
@@ -1778,26 +1794,6 @@ metafile = true
 [[files]]
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
-metafile = true
-
-[[files]]
-file = "resourcepacks/aether-adornments.pw.toml"
-hash = "e1385a0fc84dd754493414cb96b9368e8e218e08b43dbca2403a25b18382d22f"
-metafile = true
-
-[[files]]
-file = "resourcepacks/computer-craft-recreated.pw.toml"
-hash = "81de186c008b60dc1525a9cd717a8318d8b5240b312b604a7abb3d1a29a35869"
-metafile = true
-
-[[files]]
-file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
-hash = "4a1765568ea97948d6e8a1871896bff7e980c1b63593866b4cdb330152b713d3"
-metafile = true
-
-[[files]]
-file = "resourcepacks/flouranddoughresourcepack.pw.toml"
-hash = "4c35861f2b91b1a28c445f3ec12ebaa64dc2a082b4a2dee502b8216220cb7f72"
 metafile = true
 
 [[files]]

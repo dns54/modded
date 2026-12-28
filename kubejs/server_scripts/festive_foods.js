@@ -319,19 +319,6 @@ ServerEvents.recipes(event => {
     'kubejs:christmas_pudding',
     2.0, 300, 'minecraft:bowl'
   ).id('kubejs:cooking/christmas_pudding')
-
-  // =========================================================================
-  // 5. Flour & Dough Recipes compat for Bountiful Fares 3.1+ Mince Pie
-  //    (mirrors the datapack's BF pie overrides: #c:flours/wheat + #c:eggs + FD pie crust)
-  // =========================================================================
-  event.remove({ id: 'bountifulfares:mince_pie' })
-  event.shapeless('bountifulfares:mince_pie', [
-    '#bountifulfares:cooked_meat_ingredients',
-    '#c:flours/wheat',
-    '#c:eggs',
-    '#c:foods/walnuts',
-    'farmersdelight:pie_crust',
-  ]).id('bountifulfares:mince_pie')
 })
 
 // Block loot tables matching Farmer's Delight:

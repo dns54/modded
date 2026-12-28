@@ -1,0 +1,13 @@
+name = "Yori3o's Grappling Hooks"
+filename = "yo_hooks-neoforge-5.5.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/t1p8V2nl/versions/DmsB38FW/yo_hooks-neoforge-5.5.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "d0f9895280170a055ead9f4dcdb1cfd1f9f413583d82f167eb5baeb2c2a290537e21229efe04583792542c1fd970c2e6bd1e8594fc99d3868500e3a81a709261"
+
+[update]
+[update.modrinth]
+mod-id = "t1p8V2nl"
+version = "DmsB38FW"
