@@ -676,7 +676,7 @@ hash = "16fd67e103c3f7ee66e8eda22ea26aae8865d15f04665452680636afb2ceea28"
 
 [[files]]
 file = "kubejs/server_scripts/flour_and_dough.js"
-hash = "9ffcb669af19ae53c21667fa5f37401f0c8233706bd8242b2b7ad926f3c7ed16"
+hash = "2733f5a87d8f827d63717d5b42e5d38517c1e1e41535f4d9684cf0a932bb0855"
 
 [[files]]
 file = "kubejs/server_scripts/frostiful_compat.js"

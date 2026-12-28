@@ -146,10 +146,28 @@ ServerEvents.recipes(event => {
     b: 'minecraft:brown_mushroom', l: 'farmersdelight:cabbage_leaf', m: MILK, c: CHEESE, e: EGG, C: CRUST,
   })
 
-  cooking('farmersdelight:cooking/dumplings', 'misc', [
-    FLOUR, '#c:crops/cabbage', '#c:crops/onion',
-    Ingredient.of(['#c:foods/raw_chicken', '#c:foods/raw_pork', '#c:foods/raw_beef', 'minecraft:brown_mushroom', '#nomansland:edible_mushrooms']),
-  ], '2x farmersdelight:dumplings')
+  // Raw JSON: the Cooking Pot rejects the plain list that Ingredient.of([...]) is written as, and needs a compound ingredient
+  event.remove({ id: 'farmersdelight:cooking/dumplings' })
+  event.custom({
+    type: 'farmersdelight:cooking',
+    ingredients: [
+      { tag: 'c:flours/wheat' },
+      { tag: 'c:crops/cabbage' },
+      { tag: 'c:crops/onion' },
+      {
+        type: 'neoforge:compound',
+        children: [
+          { tag: 'c:foods/raw_chicken' },
+          { tag: 'c:foods/raw_pork' },
+          { tag: 'c:foods/raw_beef' },
+          { item: 'minecraft:brown_mushroom' },
+          { tag: 'nomansland:edible_mushrooms' },
+        ],
+      },
+    ],
+    result: { id: 'farmersdelight:dumplings', count: 2 },
+    experience: 1.0,
+  }).id('farmersdelight:cooking/dumplings')
   cooking('brewinandchewin:cooking/scarlet_pierogi', 'meals', [
     'brewinandchewin:scarlet_cheese_wedge', '#c:crops/potato', FLOUR, 'minecraft:nether_wart', '#c:foods/cabbage',
   ], 'brewinandchewin:scarlet_pierogi', 'minecraft:bowl')
