@@ -687,16 +687,6 @@ hash = "20dfb8bc6554a13dc19b606224923c3167ec1b8bb37f6c8bfe812e07980dc2c4"
 metafile = true
 
 [[files]]
-file = "mods/accessories-compat-layer.pw.toml"
-hash = "b77da93300cfb9a239aa33ad731f9672ae3c74d3218aa149df89449962cb8594"
-metafile = true
-
-[[files]]
-file = "mods/accessories.pw.toml"
-hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
-metafile = true
-
-[[files]]
 file = "mods/aces-spell-utils.pw.toml"
 hash = "74861362fa4cd4d10b2d9f07937526e00c8a2c978ef548f5a7037ba4715261f2"
 metafile = true
@@ -829,11 +819,6 @@ metafile = true
 [[files]]
 file = "mods/biolith.pw.toml"
 hash = "cc79b689faf345a5aa19ead3423726b6f87c267d686fb5807738e0cd20756679"
-metafile = true
-
-[[files]]
-file = "mods/biomespy.pw.toml"
-hash = "4675caad29a4e22cd03f9e1229dd78c2aec147d450f4ef50ea8255016f74c008"
 metafile = true
 
 [[files]]
@@ -1078,11 +1063,6 @@ metafile = true
 [[files]]
 file = "mods/every-compat.pw.toml"
 hash = "dda0d08b83516833f21cdb17f9b8589c65f0ad536c0611d83538f6f8ef1b35ae"
-metafile = true
-
-[[files]]
-file = "mods/explorers-compass.pw.toml"
-hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
 metafile = true
 
 [[files]]
@@ -1441,11 +1421,6 @@ hash = "0be17e52c97ff263054fbc21607c0d1f473167d122adeac4ff6e098d076181ae"
 metafile = true
 
 [[files]]
-file = "mods/natures-compass.pw.toml"
-hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
-metafile = true
-
-[[files]]
 file = "mods/nexuslib.pw.toml"
 hash = "e24020e34416dcfc9ccb39d2a221f3b122289a7baea8c858cbffcbf0ed663992"
 metafile = true
@@ -1623,6 +1598,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "4e92b728606131bb5bdb993af6052baaad4c5059e0720bf11348cb7f7cd80ab8"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "a2734c547e9fe862fde7e2e137163db9544735644b80a67b48c11a409e49ecb0"
 metafile = true
 
 [[files]]
