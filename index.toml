@@ -837,7 +837,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+hash = "b6ded3d1fd7a2685f65ab5ffb8af22d79f44161344cd339952b4ef6a76cc935c"
 metafile = true
 
 [[files]]
@@ -972,7 +972,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "4994aea04371402e19cfed72af81bb9ceb6d180b507df0408a7abf0764f53d15"
+hash = "4d5fe67a4b790805e7375f2925b5aa1aa0f06ba0fce7179b53971054f76ad135"
 metafile = true
 
 [[files]]
@@ -1141,7 +1141,7 @@ metafile = true
 
 [[files]]
 file = "mods/field-guide.pw.toml"
-hash = "9a2a230bf9f3bc1aa6f11ce247359375fa1c43610e196a19c90a73218b77f678"
+hash = "73b3ec6b436bd5612517ebeb5de0eb489b5a10245ba05daf2be313e3303ef518"
 metafile = true
 
 [[files]]
@@ -1196,7 +1196,7 @@ metafile = true
 
 [[files]]
 file = "mods/gnetum.pw.toml"
-hash = "6bc3b96615f522db24a452d0f23681861890a967ee026819672ebbd02f5719e9"
+hash = "d5c9a2b56729455083eaa9a5619b2e527399d14a8319160fa6b6d842928dd279"
 metafile = true
 
 [[files]]
@@ -1221,7 +1221,7 @@ metafile = true
 
 [[files]]
 file = "mods/icys-better-horses.pw.toml"
-hash = "86cd7fd57aed7f2886addb6a641f18768a1d516dee76984d871b29583afd22f3"
+hash = "4d4e9cd92cb5e4c6cae441f780acb79a74184fd9215e94354ccc2b57384e9a89"
 metafile = true
 
 [[files]]
@@ -1246,7 +1246,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-seasons.pw.toml"
-hash = "b3ce7293f9b566a730ce05a54a888bf599e7c1a298ef188f3135b80ea285e45b"
+hash = "d2675b14289d5bc60528e27bd5fcb413e82311ef7583d5879bb4ba9dde6c4fe5"
 metafile = true
 
 [[files]]
@@ -1471,7 +1471,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "c3b5d092d7fa7af67bc510b82c2968c8fd97e2c0a729d44cc05007ffb2e49fe9"
+hash = "2ba8cac46c79f9992c680e1770a361f8fd8cc2ff26cff80237723a28cdb47c70"
 metafile = true
 
 [[files]]
@@ -1740,6 +1740,11 @@ hash = "e523621ea74479c89379d994b887cd982be4f14c2ca5bdd51d35078d48619380"
 metafile = true
 
 [[files]]
+file = "mods/trashslot.pw.toml"
+hash = "c1e0c805d5ccd49535a6820aa8a2461a516437f90312fcadd393f928e3ce7bf2"
+metafile = true
+
+[[files]]
 file = "mods/treechop.pw.toml"
 hash = "da1c1cf28e8d5ffe377998d29d59eae29a2020f2de7a0aea7f7253acdc695cfd"
 metafile = true
@@ -1776,7 +1781,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista-aero.pw.toml"
-hash = "cc182e309414310f8cb143f12edf7cc06679773f150ad2fd0b415135ec100b31"
+hash = "7938be4917a4dd8333d45356774a7ac6cfd5c6492a41204faddc93f7839bbaec"
 metafile = true
 
 [[files]]

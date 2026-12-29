@@ -1,13 +1,13 @@
 name = "Icy's Better Horses"
-filename = "icys-better-horses-2.5.0-modrinth-neo-1.21.1.jar"
+filename = "icys-better-horses-2.5.1-neo-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XlUm5I57/versions/juKWzX4k/icys-better-horses-2.5.0-modrinth-neo-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/XlUm5I57/versions/nxkGoCEz/icys-better-horses-2.5.1-neo-1.21.1.jar"
 hash-format = "sha512"
-hash = "ec34df8d5c053c0b3eb2b5fbeec00713340d1b8778bb7e8f5cd1eeed4ab7f847023309c753ee1cdf6e5a73f2f4719ce7bd9f6faf37a6c5e2603202905df8fe3a"
+hash = "65e612b3d79fe34dcadbbb00edecd30adfe0c4659964b162d72e83e56e6fd78089bb96f910df8805100399e31527b97c1206de31c700e11800bf6b41f9374fdb"
 
 [update]
 [update.modrinth]
 mod-id = "XlUm5I57"
-version = "juKWzX4k"
+version = "nxkGoCEz"
