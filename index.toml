@@ -13,6 +13,10 @@ file = "config/industrialhellscape-client.toml"
 hash = "8073327197a89f08105c920448ecf2a20f083d87a9aa79db6fcb3e88e3ffdc9b"
 
 [[files]]
+file = "config/lodestone-client.toml"
+hash = "e5d0e26af5f2edd03045c9af3232a7d23d8082f5c789b39ef358389fc787dea2"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
 
