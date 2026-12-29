@@ -4,8 +4,37 @@
 // #c:foods/soup plus apple cider as warm, and adds our hot drinks, soups and winter dishes.
 // Eating one grants Warmhearted for warmFoodWarmthTime ticks (config/frostiful.json).
 ServerEvents.tags('item', event => {
-  event.add('frostiful:warm_foods', [
+  // Every soup and stew, also used by scorchful_compat.js
+  event.add('kubejs:soups', [
     '#c:foods/soup', // vanilla, Farmer's Delight, Miner's Delight, Brewin' and Chewin', My Nether's Delight, No Man's Land soups/stews
+
+    // Soups/stews missing from #c:foods/soup
+    'farmersdelight:onion_soup',
+    'minersdelight:baked_cod_stew_cup', 'minersdelight:bat_soup_cup', 'minersdelight:beef_stew_cup',
+    'minersdelight:beetroot_soup_cup', 'minersdelight:bone_broth_cup', 'minersdelight:cave_soup_cup',
+    'minersdelight:chicken_soup_cup', 'minersdelight:fish_stew_cup', 'minersdelight:insect_stew_cup',
+    'minersdelight:mushroom_stew_cup', 'minersdelight:noodle_soup_cup', 'minersdelight:onion_soup_cup',
+    'minersdelight:pumpkin_soup_cup', 'minersdelight:rabbit_stew_cup', 'minersdelight:vegetable_soup_cup',
+    'minersdelight:egg_soup_cup', 'minersdelight:rock_soup_cup', 'minersdelight:spicy_hoglin_stew_cup',
+    'minersdelight:spicy_noodle_soup_cup', 'minersdelight:strider_stew_cup',
+    'mynethersdelight:spicy_curry', 'mynethersdelight:spicy_hoglin_stew', 'mynethersdelight:strider_stew',
+    'lendersdelight:maledictus_heart_stew', 'lendersdelight:red_coral_stew',
+    'farmers_spell:bowl_of_pumpkin_soup', 'farmers_spell:cinderous_hotpot', 'farmers_spell:wine_beef_stew',
+    'abyssal_decor:muckroot_soup',
+    'hybrid_delights:bisque', 'hybrid_delights:chowder', 'hybrid_delights:fishermans_soup',
+    'hybrid_delights:lobster_stew',
+    'rusticdelight:bell_pepper_soup', 'rusticdelight:calamari_soup',
+    'bountifulfares:apple_stew', 'bountifulfares:bountiful_stew', 'bountifulfares:coconut_stew',
+    'bountifulfares:dirt_stew',
+    'bountifulfares:fish_stew', 'bountifulfares:leek_stew', 'bountifulfares:stone_stew',
+    'bountifulfares:crimson_chow', 'bountifulfares:warped_chow',
+    'windswept:chestnut_soup', 'windswept:goat_stew',
+    'nomansdelight:living_soup_bowl',
+    'kubejs:venison_winter_stew',
+  ])
+
+  event.add('frostiful:warm_foods', [
+    '#kubejs:soups',
 
     // Hot drinks
     'farmersdelight:apple_cider', // warm upstream
@@ -20,24 +49,8 @@ ServerEvents.tags('item', event => {
     'bountifulfares:honeysuckle_tea_cup', 'bountifulfares:bellflower_tea_cup',
     'bountifulfares:torchflower_tea_cup', 'bountifulfares:mistletoe_tea_cup',
     'windswept:ginger_tea', 'windswept:lavender_tea',
+    'abyssal_decor:cinnamon_tea', 'abyssal_decor:fever_blossom_tea',
     'nomansdelight:lavender_tea',
-
-    // Soups/stews missing from #c:foods/soup
-    'farmersdelight:onion_soup',
-    'minersdelight:baked_cod_stew_cup', 'minersdelight:bat_soup_cup', 'minersdelight:beef_stew_cup',
-    'minersdelight:beetroot_soup_cup', 'minersdelight:bone_broth_cup', 'minersdelight:cave_soup_cup',
-    'minersdelight:chicken_soup_cup', 'minersdelight:fish_stew_cup', 'minersdelight:insect_stew_cup',
-    'minersdelight:mushroom_stew_cup', 'minersdelight:noodle_soup_cup', 'minersdelight:onion_soup_cup',
-    'minersdelight:pumpkin_soup_cup', 'minersdelight:rabbit_stew_cup', 'minersdelight:vegetable_soup_cup',
-    'hybrid_delights:bisque', 'hybrid_delights:chowder', 'hybrid_delights:fishermans_soup',
-    'hybrid_delights:lobster_stew',
-    'rusticdelight:bell_pepper_soup', 'rusticdelight:calamari_soup',
-    'bountifulfares:apple_stew', 'bountifulfares:bountiful_stew', 'bountifulfares:coconut_stew',
-    'bountifulfares:fish_stew', 'bountifulfares:leek_stew', 'bountifulfares:stone_stew',
-    'bountifulfares:crimson_chow', 'bountifulfares:warped_chow',
-    'windswept:chestnut_soup', 'windswept:goat_stew',
-    'nomansdelight:living_soup_bowl',
-    'kubejs:venison_winter_stew',
 
     // Hot winter dishes (served hot, though not soups)
     'kubejs:alpine_raclette', 'kubejs:christmas_pudding_bowl',
@@ -47,18 +60,9 @@ ServerEvents.tags('item', event => {
 // Caves as warm shelters.
 // Serene Seasons' winter cools non-blacklisted biomes enough for Frostiful's snowy check
 // (frostiful:modifier/check_snowy) to cap them at -5 C. SS already blacklists the vanilla caves
-// (lush_caves, dripstone_caves, deep_dark), so they stay at Thermoo's default 20 C. Blacklist the
-// remaining cave biomes too, so every cave behaves the same.
+// (lush_caves, dripstone_caves, deep_dark), so they stay at Thermoo's default 20 C. Blacklist every
+// other cave-only biome too, so they all behave the same: No Man's Land, Galosphere, Hybrid Aquatic,
+// Quark and Vanilla Backport all tag theirs as underground. (Caverns & Chasms adds no biomes.)
 ServerEvents.tags('worldgen/biome', event => {
-  event.add('sereneseasons:blacklisted_biomes', [
-    'minecraft:sulfur_caves', // Vanilla Backport
-    'nomansland:caves',
-    'nomansland:cave_depths',
-    'nomansland:alchemist_ruins',
-    'quark:glimmering_weald',
-    'hybrid_aquatic:sulfuric_caves',
-    'galosphere:crystal_canyons',
-    'galosphere:lichen_caves',
-    'galosphere:pink_salt_caves',
-  ])
+  event.add('sereneseasons:blacklisted_biomes', '#c:is_underground')
 })

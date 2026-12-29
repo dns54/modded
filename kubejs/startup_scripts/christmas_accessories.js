@@ -38,13 +38,14 @@ const xmasCanEquipCheck = (slotContext, stack) => {
   const targetId = String(slotContext.identifier())
   const targetIdx = slotContext.index()
   const it = entity.getAllCurios().entrySet().iterator()
+  // let, not const: in Rhino a const inside a loop keeps its first value
   while (it.hasNext()) {
-    const entry = it.next()
-    const id = String(entry.getKey())
-    const stacks = entry.getValue().getStacks()
+    let entry = it.next()
+    let id = String(entry.getKey())
+    let stacks = entry.getValue().getStacks()
     for (let i = 0; i < stacks.getSlots(); i++) {
       if (id === targetId && i === targetIdx) continue
-      const other = stacks.getStackInSlot(i)
+      let other = stacks.getStackInSlot(i)
       // KubeJS wraps Item objects (no .equals), so compare stacks via the vanilla static helper.
       if (!other.isEmpty() && XmasItemStack.isSameItem(other, stack)) return false
     }

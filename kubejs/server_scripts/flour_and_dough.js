@@ -1,7 +1,7 @@
 // Flour & Dough: baked goods take real flour (#c:flours/wheat), any egg (#c:eggs) and the FD pie crust instead of raw wheat.
 // Integrated from the "Flour and Dough Recipes" datapack (modrinth.com/project/Qkl2V5oh). Its other parts live in:
 // - kubejs/assets/bountifulfares/lang: Bountiful Fares' flour is maize flour, so it is renamed to Cornmeal
-// - kubejs/data/{neoforge,nomansland}/loot_modifiers: No Man's Land horse drops for Icy's Better Horses
+// - kubejs/data/{neoforge,nomansland,farmersdelight}/loot_modifiers: horse meat and knife leather for Icy's Better Horses
 
 ServerEvents.tags('item', event => {
   // Naturalist's venison replaces No Man's Land's
@@ -9,6 +9,8 @@ ServerEvents.tags('item', event => {
   event.add('c:foods/raw_venison', ['naturalist:venison', 'nomansdelight:venison_chop'])
   event.removeAll('c:foods/cooked_venison')
   event.add('c:foods/cooked_venison', ['naturalist:cooked_venison', 'nomansdelight:cooked_venison_chop'])
+
+  event.add('c:hidden_from_recipe_viewers', 'create:dough') // no recipe makes it any more
 
   // A tag, because Cooking Pot recipes reject a list of alternatives in one slot
   event.add('kubejs:dumpling_fillings', [
@@ -18,12 +20,13 @@ ServerEvents.tags('item', event => {
 })
 
 ServerEvents.tags('entity_type', event => {
-  const horses = [
-    'quarter', 'andalusian', 'appaloosa', 'percheron', 'arabian', 'thoroughbred', 'mustang', 'friesian',
-    'clydesdale', 'shire', 'belgian', 'morgan', 'haflinger', 'icelandic', 'american_paint',
-  ].map(breed => `icys-better-horses:${breed}_horse`)
-  event.add('nomansland:offering/horse_like', horses)
-  event.add('nomansland:offering/tamed_mob', horses)
+  // Every living breed from Icy's Better Horses, read from the mod's own tags so new breeds are included.
+  // The loot modifiers in kubejs/data/{nomansland,farmersdelight} use this tag too.
+  const undead = event.get('icys-better-horses:undead_horses').getObjectIds().map(id => String(id))
+  const living = event.get('icys-better-horses:breed_horses').getObjectIds().map(id => String(id)).filter(id => undead.indexOf(id) < 0)
+  event.add('kubejs:living_horse_breeds', living)
+  event.add('nomansland:offering/horse_like', living.filter(id => !id.endsWith('_mule'))) // like the vanilla mule
+  event.add('nomansland:offering/tamed_mob', living)
 })
 
 ServerEvents.recipes(event => {
@@ -44,22 +47,27 @@ ServerEvents.recipes(event => {
     event.remove({ id: id })
     return event.shaped(result, pattern, key).id(id)
   }
-  const cooking = (id, tab, ingredients, result, container) => {
+  const cooking = (id, tab, ingredients, result, container, xp, time) => {
     event.remove({ id: id })
     return (container
-      ? fd.cooking(tab, ingredients, result, 1.0, 200, container)
-      : fd.cooking(tab, ingredients, result, 1.0, 200)).id(id)
+      ? fd.cooking(tab, ingredients, result, xp || 1.0, time || 200, container)
+      : fd.cooking(tab, ingredients, result, xp || 1.0, time || 200)).id(id)
   }
 
   // =========================================================================
-  // 1. Removed: duplicate cakes, and flour/dough/bread shortcuts
+  // 1. Removed: duplicate cakes (ours takes any milk bucket and any egg), and flour/dough/bread shortcuts
   // =========================================================================
   ;[
     'minecraft:bread',
     'minecraft:pumpkin_pie',
     'bountifulfares:flour_from_maize_milling',
     'bountifulfares:flour_from_wheat_milling',
+    'aether:moa_egg_cake',
+    'aether:skyroot_milk_bucket_cake',
+    'aether:skyroot_milk_bucket_moa_egg_cake',
     'caverns_and_chasms:cake',
+    'deep_aether:cake',
+    'naturalist:cake',
     'vanillabackport:cake',
     'farmersdelight:cake_from_milk_bottle',
     'farmersdelight:wheat_dough_from_water',
@@ -71,6 +79,8 @@ ServerEvents.recipes(event => {
     'create:smelting/bread',
     'create:smoking/bread',
     'create:campfire_cooking/bread',
+    'quark:tweaks/crafting/utility/bent/bread',
+    'snowyspirit:gingerbread_compressed', // from a hay bale
   ].forEach(id => event.remove({ id: id }))
 
   // =========================================================================
@@ -82,7 +92,7 @@ ServerEvents.recipes(event => {
   shaped('minecraft:cookie', '8x minecraft:cookie', ['#X#'], { '#': FLOUR, X: 'minecraft:cocoa_beans' })
   shapeless('farmersdelight:honey_cookie', '8x farmersdelight:honey_cookie', ['minecraft:honey_bottle', FLOUR, FLOUR])
   shapeless('farmersdelight:sweet_berry_cookie', '8x farmersdelight:sweet_berry_cookie', ['minecraft:sweet_berries', FLOUR, FLOUR])
-  shapeless('windswept:gingerbread_cookie', '8x windswept:gingerbread_cookie', ['windswept:ginger_root', FLOUR, FLOUR])
+  shapeless('windswept:gingerbread_cookie', '8x windswept:gingerbread_cookie', ['#c:crops/ginger', FLOUR, FLOUR])
 
   shaped('minecraft:cake', 'minecraft:cake', ['AAA', 'BEB', 'CCC'], { A: '#c:buckets/milk', B: SUGAR, C: FLOUR, E: EGG })
   shaped('bountifulfares:cocoa_cake', 'bountifulfares:cocoa_cake', ['MMM', 'CEC', 'FFF'], {
@@ -121,17 +131,17 @@ ServerEvents.recipes(event => {
   ])
   shapeless('bountifulfares:artisan_bread', 'bountifulfares:artisan_bread', ['#c:flour', '#c:flour', '#c:flour', EGG]) // cornmeal
 
-  shapeless('nomansland:food/pear_cobbler', 'nomansland:pear_cobbler', ['nomansland:pear', 'nomansland:walnuts', EGG, FLOUR, CRUST])
+  shapeless('nomansland:food/pear_cobbler', 'nomansland:pear_cobbler', ['nomansland:pear', '#c:foods/walnuts', EGG, FLOUR, CRUST])
   shapeless('nomansland:food/maple_tart', '2x nomansland:maple_tart', ['nomansland:maple_syrup_bottle', EGG, FLOUR])
   shapeless('nomansland:food/sweet_tart', '2x nomansland:sweet_tart', ['nomansland:pine_nuts', 'minecraft:sweet_berries', EGG, FLOUR])
   shapeless('nomansland:integration/farmersdelight/pancake', '2x nomansland:pancake', [
-    'farmersdelight:wheat_dough', 'farmersdelight:milk_bottle', EGG, 'nomansland:maple_syrup_bottle',
+    'farmersdelight:wheat_dough', MILK, EGG, 'nomansland:maple_syrup_bottle',
   ])
   shapeless('nomansdelight:crafting/fruit_tart', '2x nomansdelight:fruit_tart', ['nomansland:pear', 'minecraft:apple', EGG, FLOUR])
   shapeless('nomansdelight:crafting/nut_bun', 'nomansdelight:nut_bun', ['#c:foods/nuts', EGG, FLOUR])
   shapeless('supplementaries:integration/pancake_fd', '3x supplementaries:pancake', [SUGAR, MILK, FLOUR, EGG])
   shapeless('windswept:christmas_pudding', 'windswept:christmas_pudding', [
-    'windswept:holly_berries', 'windswept:ginger_root', 'windswept:roasted_chestnuts', SUGAR, EGG, FLOUR,
+    'windswept:holly_berries', '#c:crops/ginger', 'windswept:roasted_chestnuts', SUGAR, EGG, FLOUR,
   ])
   shapeless('windswept:mutton_pie', 'windswept:mutton_pie', ['#c:foods/cooked_mutton', FLOUR, SUGAR, EGG])
 
@@ -197,4 +207,64 @@ ServerEvents.recipes(event => {
   cooking('nomansdelight:cooking/lavender_tea', 'meals', ['windswept:lavender', 'windswept:lavender', SUGAR],
     'nomansdelight:lavender_tea', 'minecraft:glass_bottle')
   shaped('nomansland:light_blue_dye_from_flowerbed', 'minecraft:purple_dye', ['###', '###', '###'], { '#': 'windswept:lavender' }).group('purple_dye')
+
+  // =========================================================================
+  // 7. Everything else that still baked with raw wheat (same recipe, flour instead)
+  // =========================================================================
+  // Wheat stays for straw (hats, thatch, burlap, rope, scarecrows, packed mud, daub), feed and bait, and brewing.
+  ;[
+    'abyssal_decor:bog_apple_pie_recipe',
+    'abyssal_decor:cinnamon_roll_recipe',
+    'farmersdelight:apple_pie',
+    'hybrid_delights:cooking/crab_cake',
+    'lendersdelight:crystallized_coral_pie',
+    'minersdelight:bat_cookie',
+    'minersdelight:nutritional_bar',
+    'quark:tweaks/crafting/utility/bent/cookie',
+    'rusticdelight:cherry_blossom_cookie',
+    'rusticdelight:coffee_cookie',
+    'rusticdelight:syrup_cookie',
+    'snowyspirit:gingerbread',
+  ].forEach(id => event.replaceInput({ id: id }, 'minecraft:wheat', FLOUR))
+
+  // Corn bread from cornmeal, not whole maize
+  event.replaceInput({ id: 'bountifulfares:maize_bread' }, 'bountifulfares:maize', '#c:flour')
+
+  // KubeJS can't edit these in place (no recipe book tab, or a recipe type it doesn't know), so they are rewritten
+  cooking('rusticdelight:cooking/batter', 'misc', [MILK, EGG, FLOUR, FLOUR], '2x rusticdelight:batter', 'minecraft:bowl', 0.35, 100)
+  // Create's dough has no other source left, so fermented dough is Farmer's Delight's
+  event.remove({ id: 'createdieselgenerators:basin_fermenting/dough' })
+  event.custom({
+    type: 'createdieselgenerators:basin_fermenting',
+    ingredients: [{ item: 'create:wheat_flour' }, { type: 'fluid_stack', fluid: 'minecraft:water', amount: 100 }],
+    processing_time: 200,
+    results: [{ id: 'farmersdelight:wheat_dough' }, { id: 'create:wheat_flour', chance: 0.1 }],
+  }).id('createdieselgenerators:basin_fermenting/dough')
+
+  // =========================================================================
+  // 8. Same ingredient from another mod: accept any of them
+  // =========================================================================
+  const accept = (item, tag, ids) => ids.forEach(id => event.replaceInput({ id: id }, item, tag))
+  // Chicken eggs only: strider, duck and other eggs have their own cooked versions
+  accept('minecraft:egg', '#minecraft:eggs', [
+    'farmersdelight:fried_egg', 'farmersdelight:fried_egg_from_smoking', 'farmersdelight:fried_egg_from_campfire_cooking',
+    'bountifulfares:cooked_egg_from_smelting_egg', 'bountifulfares:cooked_egg_from_smoking_egg',
+    'bountifulfares:cooked_egg_from_campfire_cooking_egg',
+  ])
+  accept('minecraft:milk_bucket', '#c:buckets/milk', ['abyssal_decor:clam_and_cheese_sandwich_recipe'])
+  accept('farmersdelight:milk_bottle', MILK, [
+    'hybrid_delights:cooking/chowder', 'hybrid_delights:cooking/crab_rangoon'
+  ])
+  accept('windswept:ginger_root', '#c:crops/ginger', [
+    'windswept:ginger_tea', 'windswept:spicy_snow_cone',
+  ])
+  accept('nomansland:walnuts', '#c:foods/walnuts', [
+    'nomansland:food/trail_mix', 'nomansdelight:crafting/shroomburger',
+  ])
+  accept('bountifulfares:walnut', '#c:foods/walnuts', ['bountifulfares:boreal_medley', 'bountifulfares:cooking/crusted_beef'])
+
+  // Rewritten for the same reason as the batter above
+  cooking('rusticdelight:cooking/fried_egg_from_cooking_oil', 'meals', ['#minecraft:eggs', '#c:cooking_oil'], 'farmersdelight:fried_egg', null, 0.35, 100)
+  cooking('hybrid_delights:cooking/chicken_nugget', 'meals', ['#c:cooking_oil', 'farmersdelight:chicken_cuts'], '3x hybrid_delights:chicken_nugget')
+  cooking('hybrid_delights:cooking/fried_chicken', 'meals', ['#c:cooking_oil', 'minecraft:chicken'], '2x hybrid_delights:fried_chicken')
 })

@@ -1,6 +1,7 @@
 {
   "replace": false,
   "entries": [
-    "nomansland:mobs/icys_better_horses"
+    "nomansland:mobs/icys_better_horses",
+    "farmersdelight:scavenging_leather_icys_better_horses"
   ]
 }

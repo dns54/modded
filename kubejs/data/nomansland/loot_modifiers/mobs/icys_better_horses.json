@@ -12,69 +12,31 @@
   "type": "neoforge:add_table",
   "conditions": [
     {
-      "condition": "minecraft:any_of",
-      "terms": [
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/quarter_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/andalusian_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/appaloosa_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/percheron_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/arabian_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/thoroughbred_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/mustang_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/friesian_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/clydesdale_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/shire_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/belgian_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/morgan_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/haflinger_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/icelandic_horse"
-        },
-        {
-          "condition": "neoforge:loot_table_id",
-          "loot_table_id": "icys-better-horses:entities/american_paint_horse"
-        }
-      ]
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "#kubejs:living_horse_breeds"
+      }
+    },
+    {
+      "condition": "minecraft:damage_source_properties",
+      "predicate": {}
+    },
+    {
+      "condition": "minecraft:inverted",
+      "term": {
+        "condition": "minecraft:any_of",
+        "terms": [
+          {
+            "condition": "neoforge:loot_table_id",
+            "loot_table_id": "minecraft:entities/donkey"
+          },
+          {
+            "condition": "neoforge:loot_table_id",
+            "loot_table_id": "minecraft:entities/mule"
+          }
+        ]
+      }
     }
   ],
   "table": "nomansland:entities/horse_addition"

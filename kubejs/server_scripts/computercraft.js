@@ -165,8 +165,9 @@ ServerEvents.recipes(event => {
 ].forEach(source => {
   ServerEvents.modifyRecipeResult(`copy_from_${source.split(':')[1]}`, event => {
     const result = event.item.copy()
+    // let, not const: in Rhino a const inside a loop keeps its first value
     for (let i = 0; i < event.grid.size(); i++) {
-      const stack = event.grid.getItem(i)
+      let stack = event.grid.getItem(i)
       if (String(stack.id) === source) {
         result.applyComponentsAndValidate(stack.getComponentsPatch())
         break

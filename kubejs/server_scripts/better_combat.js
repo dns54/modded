@@ -8,6 +8,13 @@
 const BETTER_COMBAT_WEAPONS = [
   // Tide sailfish: in #minecraft:swords alongside swordfish/blazing_swordfish, but misses *sword* regex
   { id: 'tide:sailfish', parent: 'bettercombat:sword' },
+  { id: 'aether:pig_slayer', parent: 'bettercombat:sword' },
+  { id: 'cataclysm_spellbooks:spellstealer', parent: 'bettercombat:sword' },
+  { id: 'nomansdelight:cleaver', parent: 'bettercombat:axe' },
+  // Farmer's Spell: butterknife, ladle and fork
+  { id: 'farmers_spell:gospel', parent: 'bettercombat:dagger' },
+  { id: 'farmers_spell:cherry_spoon', parent: 'bettercombat:mace' },
+  { id: 'farmers_spell:iris_fork', parent: 'bettercombat:trident' },
 ]
 
 ServerEvents.generateData('after_mods', event => {
