@@ -1156,6 +1156,11 @@ hash = "8f844c7794b54157357143e1a5518ab53656a0062f3c86d8c87f6e661a511754"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
+metafile = true
+
+[[files]]
 file = "mods/galosphere.pw.toml"
 hash = "a87a4a2c45223994ce2024026d9c88b93712cf1fa915279d0ba5e8e7090b5583"
 metafile = true
@@ -1343,6 +1348,11 @@ metafile = true
 [[files]]
 file = "mods/kiwi.pw.toml"
 hash = "2dd4bc415aeb9298b8ac5561f5de0704780947d0aa4fb5fc18ef0fa31ba5c678"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
 metafile = true
 
 [[files]]
