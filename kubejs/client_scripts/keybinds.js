@@ -35,11 +35,9 @@ const DEFAULT_KEYS = {
   'gui.xaero_minimap_settings': 'key.keyboard.y:ALT',
 
   // Screens and toggles
-  'key.fieldguide.open': 'key.keyboard.f:ALT',
   'key.corpse.death_history': 'key.keyboard.u:ALT',
   'key.lendersdelight.open_stat': 'key.keyboard.l:ALT',
   'key.socialInteractions': 'key.keyboard.p:ALT',
-  'treechop.key.open_settings_overlay': 'key.keyboard.t:ALT',
   'key.aether.invisibility_toggle.desc': 'key.keyboard.i:ALT',
   'key.deep_aether.toggle_skyjade_transparency': 'key.keyboard.j:ALT',
   'iris.keybind.toggleShaders': 'key.keyboard.k:ALT',
@@ -50,9 +48,19 @@ const DEFAULT_KEYS = {
   'key.disable_voice_chat': 'key.keyboard.n:ALT',
   'key.hide_icons': 'key.keyboard.h:ALT',
 
+  // Plain keys nothing else uses: these two mods ignore Alt/Shift/Ctrl, so Alt + T would also fire on T (chat)
+  'key.fieldguide.open': 'key.keyboard.apostrophe',
+  'treechop.key.open_settings_overlay': 'key.keyboard.minus',
+
   // Unbound: Aether's own screen (I) covers Accessories, and Kubedex is a pack developer tool
   'accessories.key.open_accessories_screen': 'key.keyboard.unknown',
   'key.kubejs.kubedex': 'key.keyboard.unknown',
+}
+
+// Our own earlier defaults that didn't work. Anyone still on them is moved to the ones above.
+const RETIRED_KEYS = {
+  'key.fieldguide.open': 'key.keyboard.f:ALT',
+  'treechop.key.open_settings_overlay': 'key.keyboard.t:ALT',
 }
 
 // Which of the keys above were already moved in an existing options.txt (see the bottom of this file)
@@ -100,7 +108,10 @@ ClientEvents.loggedIn(event => {
   const saved = JsonIO.read(MOVED_KEYS_FILE)
   const done = saved && saved.moved ? saved.moved.map(name => String(name)) : []
   const todo = Object.keys(kbOriginals).filter(name => done.indexOf(name) < 0)
-  if (todo.length === 0) return
+  const retired = Object.keys(RETIRED_KEYS).filter(name =>
+    kbOriginals[name] && kbCurrent(KeyBindUtil.findKeyMappingInAllKeyMapping(name)) === RETIRED_KEYS[name])
+  if (todo.length === 0 && retired.length === 0) return
+  retired.forEach(name => kbSet(KeyBindUtil.findKeyMappingInAllKeyMapping(name), DEFAULT_KEYS[name]))
   todo.forEach(name => {
     const mapping = KeyBindUtil.findKeyMappingInAllKeyMapping(name)
     if (kbCurrent(mapping) === kbOriginals[name]) kbSet(mapping, DEFAULT_KEYS[name])

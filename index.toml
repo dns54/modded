@@ -632,7 +632,7 @@ hash = "98df37214b9812660854d984a2e0dcbaf5fa92a1e11793cfea9040a351226f91"
 
 [[files]]
 file = "kubejs/client_scripts/keybinds.js"
-hash = "bda51dfb66883bc5d591c97f015e2def3ac5d0e2c84968d2245d19f29166171b"
+hash = "f1f0462cbb49a80e95602e1ec60d6b4a1cad3a29301dde74f8119b2d3c3b87af"
 
 [[files]]
 file = "kubejs/client_scripts/resource_packs.js"
