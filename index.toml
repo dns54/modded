@@ -817,6 +817,11 @@ hash = "1f1cab010a5a3d8b06c893775307bd8f0c67e1713624b9048a39361dca28dea5"
 metafile = true
 
 [[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "f8b26a1979dee8951a69968b278e90943093fd02a0d28d6cde386816142d4181"
+metafile = true
+
+[[files]]
 file = "mods/atlas-api.pw.toml"
 hash = "4d611e688a4c09c69c90b5070e54e9dc13510d26e156b8bd12907ccd10048537"
 metafile = true
@@ -1136,6 +1141,11 @@ hash = "9a2a230bf9f3bc1aa6f11ce247359375fa1c43610e196a19c90a73218b77f678"
 metafile = true
 
 [[files]]
+file = "mods/flerovium.pw.toml"
+hash = "2d280ae173820d88a5c7b6ad6500330ecf63aa7d1f9fbea46e9a4c1d3178005c"
+metafile = true
+
+[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
@@ -1143,11 +1153,6 @@ metafile = true
 [[files]]
 file = "mods/frostiful.pw.toml"
 hash = "8f844c7794b54157357143e1a5518ab53656a0062f3c86d8c87f6e661a511754"
-metafile = true
-
-[[files]]
-file = "mods/fzzy-config.pw.toml"
-hash = "03e0f9ad9cc9d5376496eb72566890aa32cfbbaa94dedea6588dc6d841e94121"
 metafile = true
 
 [[files]]
@@ -1341,11 +1346,6 @@ hash = "2dd4bc415aeb9298b8ac5561f5de0704780947d0aa4fb5fc18ef0fa31ba5c678"
 metafile = true
 
 [[files]]
-file = "mods/kotlin-for-forge.pw.toml"
-hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
-metafile = true
-
-[[files]]
 file = "mods/krypton-fnp.pw.toml"
 hash = "5a96006110f4cdd98460a994373153909a5f0bf6cb68c5ac3a64adbda86eb302"
 metafile = true
@@ -1503,11 +1503,6 @@ metafile = true
 [[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
-metafile = true
-
-[[files]]
-file = "mods/particle-core.pw.toml"
-hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
 metafile = true
 
 [[files]]
