@@ -1566,6 +1566,11 @@ hash = "0be17e52c97ff263054fbc21607c0d1f473167d122adeac4ff6e098d076181ae"
 metafile = true
 
 [[files]]
+file = "mods/nether-chested.pw.toml"
+hash = "fd2fc4f2d61e7282694921f3100643fdec32ed00deb166119b0b7e0701b6c8ff"
+metafile = true
+
+[[files]]
 file = "mods/nexuslib.pw.toml"
 hash = "e24020e34416dcfc9ccb39d2a221f3b122289a7baea8c858cbffcbf0ed663992"
 metafile = true
@@ -1728,11 +1733,6 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "60ea83e2319d4259b77a63ee7168ea73be0606cc92d67a4146657ccbcf0a4f0c"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-storage.pw.toml"
-hash = "6da7ce6efc0dc3d5f6d301e33f4d208e4580c19a109484c2ea7f2642ccb7d819"
 metafile = true
 
 [[files]]
