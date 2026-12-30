@@ -1775,11 +1775,6 @@ hash = "689739dbc65768a51d31729598352c5cac3fd9369203bea125d745112bba23b0"
 metafile = true
 
 [[files]]
-file = "mods/vintage-beams.pw.toml"
-hash = "3751aeeacc3e5968c3484192e5805f48c1f4613fe3d30d8c1bae97d49d61050f"
-metafile = true
-
-[[files]]
 file = "mods/vista-aero.pw.toml"
 hash = "7938be4917a4dd8333d45356774a7ac6cfd5c6492a41204faddc93f7839bbaec"
 metafile = true
