@@ -3,6 +3,11 @@
 // - kubejs/assets/bountifulfares/lang: Bountiful Fares' flour is maize flour, so it is renamed to Cornmeal
 // - kubejs/data/{neoforge,nomansland,farmersdelight}/loot_modifiers: horse meat and knife leather for Icy's Better Horses
 
+const NEW_PIES = [
+  'aethersdelight:white_apple_pie', 'endersdelight:chorus_pie', 'jadensnetherexpansiondelight:wisp_pie',
+  'jadensnetherexpansiondelight:lightspores_cheesecake', 'jadensnetherexpansiondelight:nightspores_cheesecake',
+]
+
 ServerEvents.tags('item', event => {
   // Naturalist's venison replaces No Man's Land's
   event.removeAll('c:foods/raw_venison')
@@ -16,7 +21,25 @@ ServerEvents.tags('item', event => {
   event.add('kubejs:dumpling_fillings', [
     '#c:foods/raw_chicken', '#c:foods/raw_pork', '#c:foods/raw_beef',
     'minecraft:brown_mushroom', '#nomansland:edible_mushrooms',
+    '#c:foods/raw_moa', // Aether's Delight already puts it in cabbage rolls
   ])
+
+  // Aether's Delight still uses Farmer's Delight's old milk tag, which no longer includes milk bottles
+  event.add('c:foods/milk', ['#c:drinks/milk', '#c:buckets/milk'])
+  event.add('c:crops/leek', 'bountifulfares:leek')
+
+  // Drinks and pies the Aether, Ender's and Nether Expansion Delights leave out of the shared tags
+  const juices = ['endersdelight:chorus_juice', 'jadensnetherexpansiondelight:lightspores_juice', 'jadensnetherexpansiondelight:nightspores_juice']
+  event.add('c:drinks/juice', juices)
+  event.add('c:drinks/tea', 'aethersdelight:peppermint_tea')
+  event.add('farmersdelight:drinks', juices.concat(['aethersdelight:peppermint_tea', 'aethersdelight:ginger_ale']))
+  event.add('farmersdelight:pies', NEW_PIES)
+  event.add('c:foods/pie', NEW_PIES.map(id => `${id}_slice`))
+})
+
+ServerEvents.tags('block', event => {
+  event.add('farmersdelight:pies', NEW_PIES)
+  event.add('farmersdelight:mineable/knife', NEW_PIES)
 })
 
 ServerEvents.tags('entity_type', event => {
@@ -215,8 +238,20 @@ ServerEvents.recipes(event => {
   ;[
     'abyssal_decor:bog_apple_pie_recipe',
     'abyssal_decor:cinnamon_roll_recipe',
+    'aethersdelight:blue_berry_muffin',
+    'aethersdelight:enchanted_berry_muffin',
+    'aethersdelight:gingerbread_dough',
+    'aethersdelight:white_apple_pie',
+    'endersdelight:chorus_pie',
+    'endersdelight:strange_eclair',
+    'endersdelight:uncanny_cookies',
     'farmersdelight:apple_pie',
+    'farmersdelight:cooking/flying_beef_stew', // Aether's Delight; thickens the stew
     'hybrid_delights:cooking/crab_cake',
+    'jadensnetherexpansiondelight:banshee_cookie',
+    'jadensnetherexpansiondelight:ochre_cookie',
+    'jadensnetherexpansiondelight:pearlescent_cookie',
+    'jadensnetherexpansiondelight:verdant_cookie',
     'lendersdelight:crystallized_coral_pie',
     'minersdelight:bat_cookie',
     'minersdelight:nutritional_bar',
@@ -251,12 +286,25 @@ ServerEvents.recipes(event => {
     'bountifulfares:cooked_egg_from_smelting_egg', 'bountifulfares:cooked_egg_from_smoking_egg',
     'bountifulfares:cooked_egg_from_campfire_cooking_egg',
   ])
-  accept('minecraft:milk_bucket', '#c:buckets/milk', ['abyssal_decor:clam_and_cheese_sandwich_recipe'])
+  // Naturalist's cooked egg takes every egg, but moa eggs fry into Aether's Delight's own
+  ;['cooked_egg', 'cooked_egg_from_smoking', 'cooked_egg_from_campfire_cooking'].forEach(id =>
+    event.replaceInput({ id: `naturalist:${id}` }, 'aether:blue_moa_egg', Ingredient.of('#c:eggs').except('#aether:moa_eggs')))
+  accept('minecraft:milk_bucket', '#c:buckets/milk', ['abyssal_decor:clam_and_cheese_sandwich_recipe', 'netherexp:glowcheese'])
   accept('farmersdelight:milk_bottle', MILK, [
     'hybrid_delights:cooking/chowder', 'hybrid_delights:cooking/crab_rangoon'
   ])
   accept('windswept:ginger_root', '#c:crops/ginger', [
     'windswept:ginger_tea', 'windswept:spicy_snow_cone',
+  ])
+  // Aether's Delight's recipes, some of which it keeps under Farmer's Delight's name
+  accept('aethersdelight:ginger', '#c:crops/ginger', ['farmersdelight:cooking/flying_beef_stew', 'farmersdelight:cooking/ginger_soup'])
+  event.remove({ id: 'farmersdelight:cutting/ginger' })
+  fd.cutting(['#c:crops/ginger'], '#c:tools/knife', ['2x aethersdelight:ginger_spice']).id('farmersdelight:cutting/ginger')
+  accept('aethersdelight:leek', '#c:crops/leek', [
+    'aethersdelight:moa_egg_omelette', 'aethersdelight:roast_moa_block', 'farmersdelight:cooking/parsnip_pasta',
+  ])
+  accept('bountifulfares:leek', '#c:crops/leek', [
+    'bountifulfares:coconut_stew', 'bountifulfares:leek_stew', 'bountifulfares:meadow_medley', 'bountifulfares:sea_salad',
   ])
   accept('nomansland:walnuts', '#c:foods/walnuts', [
     'nomansland:food/trail_mix', 'nomansdelight:crafting/shroomburger',

@@ -1,4 +1,4 @@
-// Frostiful compat: warm foods.
+// Frostiful compat: warm foods, and which biomes are cold.
 // Frostiful 2.4.0 (1.21.1) only reads frostiful:warm_foods, and of our mods its own list covers just
 // farmersdelight:hot_cocoa. This mirrors upstream 26.1.x (food_temperature/warm), which counts all of
 // #c:foods/soup plus apple cider as warm, and adds our hot drinks, soups and winter dishes.
@@ -30,6 +30,8 @@ ServerEvents.tags('item', event => {
     'bountifulfares:crimson_chow', 'bountifulfares:warped_chow',
     'windswept:chestnut_soup', 'windswept:goat_stew',
     'nomansdelight:living_soup_bowl',
+    'endersdelight:amberveil_stew', 'endersdelight:amberveiled_curry', 'endersdelight:chicken_curry',
+    'jadensnetherexpansiondelight:hogham_stew', 'jadensnetherexpansiondelight:wraithing_flesh_stew',
     'kubejs:venison_winter_stew',
   ])
 
@@ -51,6 +53,7 @@ ServerEvents.tags('item', event => {
     'windswept:ginger_tea', 'windswept:lavender_tea',
     'abyssal_decor:cinnamon_tea', 'abyssal_decor:fever_blossom_tea',
     'nomansdelight:lavender_tea',
+    'aethersdelight:peppermint_tea',
 
     // Hot winter dishes (served hot, though not soups)
     'kubejs:alpine_raclette', 'kubejs:christmas_pudding_bowl',
@@ -65,4 +68,7 @@ ServerEvents.tags('item', event => {
 // Quark and Vanilla Backport all tag theirs as underground. (Caverns & Chasms adds no biomes.)
 ServerEvents.tags('worldgen/biome', event => {
   event.add('sereneseasons:blacklisted_biomes', '#c:is_underground')
+
+  // Jaden's Nether Expansion's ice biome, as cold as the other icy biomes. scorchful_compat.js takes its Nether heat away.
+  event.add('frostiful:is_climate/freezing', 'netherexp:black_ice_glaciers')
 })

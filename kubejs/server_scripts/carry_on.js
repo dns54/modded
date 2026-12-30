@@ -15,6 +15,7 @@ ServerEvents.tags('block', event => {
     'redomesticate:drum',
     'vista:viewfinder',
     /^irons_(patreon_)?lib:player_statue$/,
+    'endersdelight:voidpepper_bush', // picking the pepper
   ])
 
   // Wired, multi-block or kinetic parts: Carry On already leaves create:* alone, these are the same kind of block
@@ -22,6 +23,10 @@ ServerEvents.tags('block', event => {
     /^(computercraft_cee_addon|dndecor|electroenergetics|railways|simurail|sliceanddice|sta|vista_aero):.+/,
     /^computercraft:(cable|wired_modem_full)$/,
   ])
+
+  // Jaden's Nether Expansion's locked treasure chest and Cierge of Treachery: over twice as hard as obsidian,
+  // so they are meant to stay where they generated
+  event.add('carryon:block_blacklist', ['netherexp:brazier_chest', 'netherexp:cierge_of_treachery'])
 })
 
 ServerEvents.tags('entity_type', event => {

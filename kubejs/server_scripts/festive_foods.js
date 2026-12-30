@@ -28,6 +28,7 @@ ServerEvents.tags('item', event => {
   event.add('rusticdelight:cooking_oil', ['#c:cooking_oil'])
   event.add('c:foods/cheese', [
     '#brewinandchewin:foods/cheese_wedge',
+    '#c:glowcheese',
   ])
   event.add('c:foods/nuts', [
     'bountifulfares:walnut',
@@ -43,6 +44,12 @@ ServerEvents.tags('item', event => {
   event.add('c:foods/candy_cane', [
     'snowyspirit:candy_cane',
     'windswept:candy_cane',
+    'aether:candy_cane',
+  ])
+  event.add('c:foods/cookie', '#c:cookie') // Jaden's Nether Expansion Delight
+  event.add('kubejs:mint', [
+    'nomansland:wild_mint',
+    'aethersdelight:peppermint_leaf',
   ])
   event.add('c:foods/berry', [
     'bountifulfares:elderberries',
@@ -67,6 +74,8 @@ ServerEvents.tags('item', event => {
   event.add('c:foods/berry_jam', [
     'brewinandchewin:sweet_berry_jam',
     'brewinandchewin:glow_berry_marmalade',
+    'aethersdelight:blue_berry_jam',
+    'aethersdelight:enchanted_berry_jam',
   ])
   event.add('c:foods/raclette_onion', [
     'farmersdelight:onion',
@@ -158,7 +167,7 @@ ServerEvents.recipes(event => {
 
   fd.cooking(
     'drinks',
-    ['nomansland:wild_mint', '#c:crops/ginger', 'minecraft:apple', 'minecraft:sugar'],
+    ['#kubejs:mint', '#c:crops/ginger', 'minecraft:apple', 'minecraft:sugar'],
     'kubejs:winter_spiced_tea',
     1.0, 200, 'minecraft:glass_bottle'
   ).id('kubejs:cooking/winter_spiced_tea')
@@ -190,7 +199,7 @@ ServerEvents.recipes(event => {
   event.shapeless('2x kubejs:peppermint_bark', [
     '#c:foods/chocolate',
     '#c:foods/candy_cane',
-    'nomansland:wild_mint',
+    '#kubejs:mint',
     'minecraft:sugar',
   ]).id('kubejs:crafting/peppermint_bark')
 
@@ -309,7 +318,7 @@ ServerEvents.recipes(event => {
     'minecraft:carrot',
     'minecraft:baked_potato',
     '#c:crops/onion',
-    'nomansland:wild_mint',
+    '#kubejs:mint',
     'minecraft:bowl',
   ]).id('kubejs:crafting/glazed_venison_roast')
 

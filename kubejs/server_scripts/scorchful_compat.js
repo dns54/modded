@@ -3,6 +3,8 @@
 ServerEvents.tags('worldgen/biome', event => {
   // Nether heat (50 C) and dry air. The mod reads #c:is_nether; this also catches biomes that only have the vanilla tag.
   event.add('scorchful:is_climate/hell', '#minecraft:is_nether')
+  // ...except Jaden's Nether Expansion's ice biome, which frostiful_compat.js makes freezing cold
+  event.add('scorchful:is_never_warm', 'netherexp:black_ice_glaciers')
   // Humid air in caves. Quark's Glimmering Weald is underground but not in #c:is_cave.
   event.add('scorchful:is_climate/humid_cave', '#c:is_underground')
 })
@@ -13,6 +15,7 @@ ServerEvents.tags('item', event => {
   event.add('scorchful:is_hydrating', [
     '#c:drinks/juice', '#c:drinks/milk', '#c:drinks/tea', '#c:drinks/cider', '#c:drinks/eggnog',
     'abyssal_decor:cinnamon_tea', 'abyssal_decor:clam_juice_bottle', 'abyssal_decor:fever_blossom_tea',
+    'aethersdelight:ginger_ale', // a soft drink: just ginger and sugar
     /^bountifulfares:.+_tea_cup$/, 'bountifulfares:coconut_milk_bottle', 'bountifulfares:water_cup',
     'brewinandchewin:kombucha',
     'farmers_spell:arcane_cocoa', 'farmers_spell:evasion_milk', 'farmers_spell:goodberry_juice',
@@ -34,7 +37,10 @@ ServerEvents.tags('item', event => {
 
   // Cools you down on the spot, so only things that are really frozen
   event.add('scorchful:is_cooling_food', [
+    'aethersdelight:aechor_ice_cream',
     'farmersdelight:melon_popsicle', 'farmers_spell:permafrost_popsicle', 'farmers_spell:glided_divine_ice_cream',
+    'jadensnetherexpansiondelight:banshee_powder_ice_cream', 'jadensnetherexpansiondelight:lightspores_popsicle',
+    'jadensnetherexpansiondelight:nightspores_popsicle',
     'lendersdelight:void_popsicle', 'mynethersdelight:tear_popsicle',
     'windswept:minty_snow_cone', 'windswept:sweet_snow_cone',
   ])
@@ -77,11 +83,10 @@ ServerEvents.tags('entity_type', event => {
   ]
   event.add('thermoo:heat_immune', fiery)
   event.add('thermoo:heat_immune', [
-    'bygonenether:corpor', 'bygonenether:wither_skeleton_horse', 'bygonenether:wither_skeleton_knight', 'bygonenether:wraither',
     'cataclysm:kobolediator', 'cataclysm:koboleton', 'cataclysm:wadjet',
     'cataclysm_spellbooks:summoned_kobolediator', 'cataclysm_spellbooks:summoned_koboleton',
     'irons_spellbooks:pyromancer', 'naturalist:desert_scorpion',
+    '#netherexp:possessed', 'netherexp:apparition', 'netherexp:carcass', 'netherexp:wisp', // fireproof Nether undead
   ])
   event.add('scorchful:crimson_lily_hurts', fiery)
-  event.add('scorchful:crimson_lily_hurts', 'bygonenether:warped_enderman')
 })

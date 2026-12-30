@@ -9,6 +9,9 @@ const CROP_SEASONS = [
   ['minersdelight:cave_carrots', 'minersdelight:cave_carrot', ['year_round']],
   ['bountifulfares:leeks', 'bountifulfares:leek_seeds', ['autumn', 'winter']],
   ['bountifulfares:turnip', 'bountifulfares:turnip_seeds', ['autumn', 'winter']],
+  ['aethersdelight:ginger_crop', 'aethersdelight:ginger', ['winter']], // these three also grow on Overworld farmland
+  ['aethersdelight:leek_crop', 'aethersdelight:leek', ['autumn', 'winter']],
+  ['aethersdelight:parsnip_crop', 'aethersdelight:parsnip', ['autumn', 'winter']],
   ['bountifulfares:maize_crop', 'bountifulfares:maize_seeds', ['summer', 'autumn']],
   ['bountifulfares:spongekin_stem', 'bountifulfares:spongekin_seeds', ['autumn']],
   ['bountifulfares:tea_shrub', 'bountifulfares:tea_berries', ['spring', 'summer']],
