@@ -1,13 +1,13 @@
 name = "Apothic-Spawners"
-filename = "ApothicSpawners-1.21.1-1.4.0.jar"
+filename = "ApothicSpawners-1.21.1-1.4.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/DfxVkOAO/versions/pWfxcfO2/ApothicSpawners-1.21.1-1.4.0.jar"
+url = "https://cdn.modrinth.com/data/DfxVkOAO/versions/76Dv4dNT/ApothicSpawners-1.21.1-1.4.1.jar"
 hash-format = "sha512"
-hash = "2fdd49cdb3e6610846c3a746ab0730d6d49412eaf8c21e3d0b9d588d80c8cd1a1d0b7e19ade7fc86fd699ac02e270e5fa01fb5cf106d24a7740692ecc1ad8820"
+hash = "0f5f54ffd4d23a487e36f6bf0cda0edf890ffc65ec820e4dc523efc62a34641ea689fe345964d8d55678d4a808bcad2a17af12af781106d0591cf4f94b06b22f"
 
 [update]
 [update.modrinth]
 mod-id = "DfxVkOAO"
-version = "pWfxcfO2"
+version = "76Dv4dNT"

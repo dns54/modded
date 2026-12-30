@@ -843,7 +843,7 @@ metafile = true
 
 [[files]]
 file = "mods/apothic-spawners.pw.toml"
-hash = "e3cf8a1207e85580723e384bf59688be26b80373b49c1d64972528cdc0dcac6d"
+hash = "b7140318f3fd64bd1fab0a650ccc8019aae7718ad2bc6d13af271ba9a2bea4bc"
 metafile = true
 
 [[files]]
@@ -854,6 +854,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
+metafile = true
+
+[[files]]
+file = "mods/ascended-quark.pw.toml"
+hash = "439ecce312b5bfbbd2b04ad6ab63ce032cdfad53df1b35c89a9ba362f25e484a"
 metafile = true
 
 [[files]]
@@ -1552,7 +1557,7 @@ metafile = true
 
 [[files]]
 file = "mods/mru.pw.toml"
-hash = "4ada915678c0b66d8ff5650ea2179329c104843133fd57e19b8ee12879825721"
+hash = "7c6204b1bd7cc28e9cc0803579354c83967b323f5fce10bd9f4372399248d13f"
 metafile = true
 
 [[files]]
@@ -1637,7 +1642,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "2c1577c64d948f556eb46f00cd1a541559cfe4bb20906fde8c3edf10d28844d8"
+hash = "04d0324d14cf86460fe90d51037434396e2c9dd9625cf1b8385e91cc358c5db8"
 metafile = true
 
 [[files]]
@@ -1667,7 +1672,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-delight.pw.toml"
-hash = "cb63e9b203787eb4be9542dffafb5b726d251241dce0b79cf52d283e3674d4a5"
+hash = "6fa664f013b34dbf1c1243d9425513deaccbd0b428c8ed3c827442c359fee6b8"
 metafile = true
 
 [[files]]
@@ -1727,12 +1732,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "c6c115e2691701577dadcd6367bb3ae5d8090237c707b92510f1abef64db77f0"
+hash = "ed10b4130f778f7eac3672c3721bccdae662216dbccf8ce2515faadaeb37cb6b"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "60ea83e2319d4259b77a63ee7168ea73be0606cc92d67a4146657ccbcf0a4f0c"
+hash = "35e6c13c90cd9fd313a4067ec88bc882621952a7e3497a796d4f70836859eda3"
 metafile = true
 
 [[files]]
@@ -1742,7 +1747,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound.pw.toml"
-hash = "9de9e0826db9032500ee98dfc972b5b256ba86ca21776c1469a4b0d4eb10b390"
+hash = "2109d040152540fe9aedf8ddc07c785a051e5d9dc90f2ef89b7f371a5332589c"
 metafile = true
 
 [[files]]
@@ -1857,12 +1862,12 @@ metafile = true
 
 [[files]]
 file = "mods/vista-aero.pw.toml"
-hash = "7938be4917a4dd8333d45356774a7ac6cfd5c6492a41204faddc93f7839bbaec"
+hash = "9a30861669ad5581b39337858e85aa0ed7ebd8129eeee7dbd78c9186d9a6a39d"
 metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "182dd5b8d7e9cfbfc437c80a45a34f7a7548c54805506f53501ca2f3e62e2843"
+hash = "7ad65cf2e585eb201c7934c9609869c4f22301ac087aff1f1248f355242bea20"
 metafile = true
 
 [[files]]

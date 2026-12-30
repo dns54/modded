@@ -1,6 +1,7 @@
 name = "MRU"
 filename = "mru-1.0.48+1.21.1-neoforge.jar"
 side = "client"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Cnyc5Slp/mru-1.0.48%2B1.21.1-neoforge.jar"
