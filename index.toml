@@ -952,7 +952,7 @@ metafile = true
 
 [[files]]
 file = "mods/caverns-and-chasms.pw.toml"
-hash = "3c3ced2886d369947dec31ef33fb8e4027a688f640fd6eb34cc90ffff3a0a55d"
+hash = "f55375a6d9789f0713f09388a37c3779745c86df25350c3fffc3211af661c50d"
 metafile = true
 
 [[files]]
@@ -1591,7 +1591,7 @@ metafile = true
 
 [[files]]
 file = "mods/rustic-delight.pw.toml"
-hash = "ac9db8b319aa7a53d06c5209998dcf8a2d9a6bd17fbd14c3f6dd859727d434a7"
+hash = "cb63e9b203787eb4be9542dffafb5b726d251241dce0b79cf52d283e3674d4a5"
 metafile = true
 
 [[files]]
@@ -1651,17 +1651,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "08bcdc7737c02a1cf772f81f07af81f2bf1c036272e93528a97185482b44b3bf"
+hash = "c6c115e2691701577dadcd6367bb3ae5d8090237c707b92510f1abef64db77f0"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "4e92b728606131bb5bdb993af6052baaad4c5059e0720bf11348cb7f7cd80ab8"
+hash = "60ea83e2319d4259b77a63ee7168ea73be0606cc92d67a4146657ccbcf0a4f0c"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "a2734c547e9fe862fde7e2e137163db9544735644b80a67b48c11a409e49ecb0"
+hash = "6da7ce6efc0dc3d5f6d301e33f4d208e4580c19a109484c2ea7f2642ccb7d819"
 metafile = true
 
 [[files]]
