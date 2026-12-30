@@ -1721,6 +1721,11 @@ hash = "1d9ef15e8c3b7286af92705ce6d09d7dea9402cf99978bb6667f27e4dd6a6632"
 metafile = true
 
 [[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "7a30ecc75cffce478cfc5def3a8be5beb4d1cfebab075c4639f579e530e79b24"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
