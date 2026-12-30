@@ -1795,6 +1795,11 @@ hash = "e6add5c438aaf45243f804e0696307b24a185e159da32a1ba4f3865c0de8b6c2"
 metafile = true
 
 [[files]]
+file = "mods/woodworks.pw.toml"
+hash = "9b4762398a869c1a2ccd2977a10f102f4fa272fda660c73ccae0ab19f90f1160"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "aba95d9a82a7cedda4c0ce936ead9c764d0ffbc10483f0648d022213df7bb703"
 metafile = true
