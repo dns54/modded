@@ -1456,7 +1456,7 @@ metafile = true
 
 [[files]]
 file = "mods/manual-labour.pw.toml"
-hash = "f1ac9a2b6f3c53303c52c359f47469c801dc04f3dd8a7be84f73492eff2fb70d"
+hash = "20e314aea0ada99785e981d52fac98c735a5e94b48992bc932e0e82eecc852ca"
 metafile = true
 
 [[files]]
@@ -1471,7 +1471,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "2ba8cac46c79f9992c680e1770a361f8fd8cc2ff26cff80237723a28cdb47c70"
+hash = "851a4b9103fc4a0f16ba26d7d8b167089fd2973c75d209fff56a302f459bdc96"
 metafile = true
 
 [[files]]
