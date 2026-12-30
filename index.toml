@@ -1481,7 +1481,7 @@ metafile = true
 
 [[files]]
 file = "mods/mru.pw.toml"
-hash = "43ec5f529e9b0a109eca640a1c37028b2f79395d8a197b5ade5b58eeaf0c133a"
+hash = "4ada915678c0b66d8ff5650ea2179329c104843133fd57e19b8ee12879825721"
 metafile = true
 
 [[files]]
@@ -1671,7 +1671,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound.pw.toml"
-hash = "4dfac1f4e05a27b7efac39379c41de0aeb6911a7ecf9d1f058eaf49bbc8e8e77"
+hash = "9de9e0826db9032500ee98dfc972b5b256ba86ca21776c1469a4b0d4eb10b390"
 metafile = true
 
 [[files]]
@@ -1792,11 +1792,6 @@ metafile = true
 [[files]]
 file = "mods/windswept.pw.toml"
 hash = "e6add5c438aaf45243f804e0696307b24a185e159da32a1ba4f3865c0de8b6c2"
-metafile = true
-
-[[files]]
-file = "mods/woodworks.pw.toml"
-hash = "9b4762398a869c1a2ccd2977a10f102f4fa272fda660c73ccae0ab19f90f1160"
 metafile = true
 
 [[files]]
