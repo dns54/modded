@@ -802,11 +802,6 @@ hash = "cc3f6e6e8f1838d16e47cce9241e32176279673efb1438ff4451ccffa9579b14"
 metafile = true
 
 [[files]]
-file = "mods/alltheleaks.pw.toml"
-hash = "84bb1c9bde75416ec6299067c47953e30f2475d717aa9c85af1f9e548d32278e"
-metafile = true
-
-[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "eacf1448a13b8df46bcb39e78ad164be69c4b199269255da6df38768bbe48c30"
 metafile = true
@@ -1633,6 +1628,11 @@ metafile = true
 [[files]]
 file = "mods/prickle.pw.toml"
 hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
+metafile = true
+
+[[files]]
+file = "mods/put-a-plug-in-it.pw.toml"
+hash = "c36e12a01a34bd8f3eebb8af640ae36598017e84978e465c6daa3a992fa293e1"
 metafile = true
 
 [[files]]

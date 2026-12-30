@@ -1,0 +1,13 @@
+name = "Put A Plug In it! (PAPI)"
+filename = "papi-neoforge-1.21.1-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xedaBnSm/versions/jT5sL0zc/papi-neoforge-1.21.1-1.4.2.jar"
+hash-format = "sha512"
+hash = "18f6931ad0c3d7440410cdcf5b440b8d4ed03129b5f7b77fa0b57ac400e22ae4f5799bd7be7e853fda9c1752ec9cca710c1491b080d60cef31e53b842467f013"
+
+[update]
+[update.modrinth]
+mod-id = "xedaBnSm"
+version = "jT5sL0zc"
