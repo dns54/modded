@@ -43,6 +43,11 @@ hash = "81de186c008b60dc1525a9cd717a8318d8b5240b312b604a7abb3d1a29a35869"
 metafile = true
 
 [[files]]
+file = "kubejs/assets/derps-every-compat-texture-changes-that-are-yummy-yum-yum.pw.toml"
+hash = "ac2b8e4da06ee0f4cc06bb93367f8316cb33c692ff9f7cb39ef9ff9c126262a9"
+metafile = true
+
+[[files]]
 file = "kubejs/assets/kubejs/blockstates/christmas_pudding.json"
 hash = "86b3bac6e39e4540e4d1967bd895a7c06a0f125a32c2a6755252a1297997a8a5"
 
@@ -625,6 +630,11 @@ hash = "43563a45e0362c665411da499d2d2b16e2ab255d30596b48b853794eaf7151a9"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/yule_log_slice.png"
 hash = "2b576e7b0d3db5c661e927058087fa587adc839789bcefe50889d32f9c8fbf9d"
+
+[[files]]
+file = "kubejs/assets/mod-descriptions.pw.toml"
+hash = "149050c47d8a76b1ac220f9820eb4b5b5174c625d414acfd2941118c01fba664"
+metafile = true
 
 [[files]]
 file = "kubejs/client_scripts/christmas_accessories.js"
@@ -1822,11 +1832,6 @@ metafile = true
 [[files]]
 file = "mods/zfastnoise.pw.toml"
 hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
-metafile = true
-
-[[files]]
-file = "resourcepacks/mod-descriptions.pw.toml"
-hash = "149050c47d8a76b1ac220f9820eb4b5b5174c625d414acfd2941118c01fba664"
 metafile = true
 
 [[files]]
