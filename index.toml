@@ -1377,7 +1377,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "40bc38d564b03c9f2bb2dbbe0f225032346513475cb82702d988ad8d0d1f7ebc"
+hash = "9af156766eeb3d128d9860e5cbd6c4d453c323d6c5158ae8f6b5fa970f459b38"
 metafile = true
 
 [[files]]
@@ -1542,7 +1542,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "1601c5e0be1914124058403bd92cde928989c352b192d1273bb2319eafa67a1d"
+hash = "dcdecf2e049a22fe51b9865d54bc8c425b9c5a801c68bf5a46c84ed2d31d84ab"
 metafile = true
 
 [[files]]
@@ -1698,11 +1698,6 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
-metafile = true
-
-[[files]]
-file = "mods/skillcasting.pw.toml"
-hash = "5348f24e9809ccf5b548422f92273516c148bf10310d3908b68b3889c4e12684"
 metafile = true
 
 [[files]]
