@@ -858,7 +858,7 @@ metafile = true
 
 [[files]]
 file = "mods/asphodel-api.pw.toml"
-hash = "3f2e0dadc7b651ce868719cb170a37ff7376be8b769a2d95ae0f0f7381a3fdc7"
+hash = "0bbf9e6368be73cdcd9a3d6ff1f9039e90cd224ce8223a94cb8f08dd7ec82649"
 metafile = true
 
 [[files]]
@@ -1372,12 +1372,12 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "df73c75604891c191a3ff94525f6aac9d99e306b12c318eaa1bf38cd74c7ed5d"
+hash = "ee05b881c01a6b7595fb6724e1ac92f025330793cf26ef448d9258da88fedaf8"
 metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "052f7557de9ed75f093304c3798ff333f6b4af9fb6811740f9f3ca80394c6b24"
+hash = "40bc38d564b03c9f2bb2dbbe0f225032346513475cb82702d988ad8d0d1f7ebc"
 metafile = true
 
 [[files]]
@@ -1542,12 +1542,12 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "e9cf0237932735163ecc4c7a0820d0d4ea575eb0b34d926871c7cf7d203a2e6d"
+hash = "1601c5e0be1914124058403bd92cde928989c352b192d1273bb2319eafa67a1d"
 metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
+hash = "e654daa4fd477318e947ab15c921a27123f5350dff00ee2ee8b65e6af0ca7d88"
 metafile = true
 
 [[files]]
