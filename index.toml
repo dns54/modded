@@ -852,11 +852,6 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
-file = "mods/ascended-quark.pw.toml"
-hash = "439ecce312b5bfbbd2b04ad6ab63ce032cdfad53df1b35c89a9ba362f25e484a"
-metafile = true
-
-[[files]]
 file = "mods/asphodel-api.pw.toml"
 hash = "0bbf9e6368be73cdcd9a3d6ff1f9039e90cd224ce8223a94cb8f08dd7ec82649"
 metafile = true
@@ -1542,7 +1537,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "dcdecf2e049a22fe51b9865d54bc8c425b9c5a801c68bf5a46c84ed2d31d84ab"
+hash = "542313d4e9603b21a73e1a4576992ddbeb7349d99e9737268af09f8ca7668356"
 metafile = true
 
 [[files]]
