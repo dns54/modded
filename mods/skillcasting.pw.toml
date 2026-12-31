@@ -1,0 +1,13 @@
+name = "Skillcasting"
+filename = "skillcasting-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ab8193d1ffcf425a71183b303e90f77a22fda349"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10753572
+project-id = 1889714
