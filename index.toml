@@ -1037,8 +1037,8 @@ hash = "bd7762387c375df4d931b2fcddc18cff3f48504822c0ea0d4458d3c9b67b11a4"
 metafile = true
 
 [[files]]
-file = "mods/computercraft_cee_addon-1.0.0+86f9ab3.jar"
-hash = "3a801a8686c197fc2671911e374c2de0c54b2cb302d8cabb24066682baaea56e"
+file = "mods/computercraft_cee_addon-1.1.1+fc23452.jar"
+hash = "954eb94d3eae0bf98931c1684e4699b34c399dd80fc12c6c279e5ea7fb203941"
 
 [[files]]
 file = "mods/copycats.pw.toml"
