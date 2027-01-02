@@ -1,13 +1,13 @@
 name = "Create Simurail"
-filename = "simurail-0.1.11+mc1.21.1.jar"
+filename = "simurail-0.1.12+mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Y1cfijof/versions/9TcgdCzI/simurail-0.1.11%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/Y1cfijof/versions/pGP9yabC/simurail-0.1.12%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "f67e40b4900b108c1ba2cb417087393551a607397773d38caa148f34f4cb6d5fce81e65183ff0f185601b24ae233912522f28154f359f0d3bdcaf21e49a019f0"
+hash = "8c02dcf15e26b422c9bc95f3f3effc1473d14a4e2c16e4f75e90c6bb5eb4d009f392e17e5ae6b017f1c3b8ac78e859fbd1005a2bc9be1feb9998e1e2e84f5e65"
 
 [update]
 [update.modrinth]
 mod-id = "Y1cfijof"
-version = "9TcgdCzI"
+version = "pGP9yabC"

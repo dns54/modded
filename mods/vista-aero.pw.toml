@@ -1,13 +1,13 @@
 name = "Vista Aero"
-filename = "vista_aero-1.21.1-0.2.1-vista-aero.jar"
+filename = "vista_aero-1.21.1-0.3.0-vista-aero.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c5f2eab366409dc2e0bf5d9ee2e2e1758c9228b8"
+hash = "cb635b19ca9a4e937752716d7b96610ff9f9caf4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10740060
+file-id = 10810043
 project-id = 1889739

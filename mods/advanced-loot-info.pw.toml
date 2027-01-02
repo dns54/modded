@@ -1,13 +1,13 @@
 name = "Advanced Loot Info (ALI)"
-filename = "AdvancedLootInfo-neoforge-1.21.1-3.0.0.jar"
+filename = "AdvancedLootInfo-neoforge-1.21.1-3.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/PEPVViac/versions/hb0eBM52/AdvancedLootInfo-neoforge-1.21.1-3.0.0.jar"
+url = "https://cdn.modrinth.com/data/PEPVViac/versions/bMExzxCj/AdvancedLootInfo-neoforge-1.21.1-3.1.0.jar"
 hash-format = "sha512"
-hash = "48355f5924987cd2054055995429048d3c3538d42709214a8ab8e8f5a7b79838cc2d824455c06dce0798e6960b967506e79e7134900c770dad2467f5eef574e7"
+hash = "2ed7949d03e020f8d39061c0031eb1fc9cfd89f4e79a0ff38c62f69fa5995c0c7d0f32759b8c1c1316a24ff4d941c04139c5e8e459a8f5a1a99868105f28c1e4"
 
 [update]
 [update.modrinth]
 mod-id = "PEPVViac"
-version = "hb0eBM52"
+version = "bMExzxCj"

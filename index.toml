@@ -783,17 +783,17 @@ metafile = true
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
-hash = "74861362fa4cd4d10b2d9f07937526e00c8a2c978ef548f5a7037ba4715261f2"
+hash = "0930fe43503a965509c9f645c49585a7e220bb8321d70fe79e55a3be3edabe9d"
 metafile = true
 
 [[files]]
 file = "mods/advanced-core-info.pw.toml"
-hash = "2ac48d6a6e382e25643d15a72efcd4af7fd8ba9478d85c1956d38c6e90716eef"
+hash = "4d657c577356bee9e982bc11ac73f427fea9fe852e271c8c24485f50bd5bf425"
 metafile = true
 
 [[files]]
 file = "mods/advanced-loot-info.pw.toml"
-hash = "11eed2094156213103dbfe16b46335355a009732eb5ea54ad8e75050ad0a6e36"
+hash = "cd30438696768283fb0923d0c9922453d6afefc676a78057e6ea26f4fc3186a7"
 metafile = true
 
 [[files]]
@@ -873,7 +873,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "16ce784d3c4d481aa77129abdddf807265df6fc0cb889d3086908e1e9f0bc351"
+hash = "14f3a3206921eb3c9b70d5abb103b3768688ce8823fb9082c0ed605842c8bcbc"
 metafile = true
 
 [[files]]
@@ -1067,7 +1067,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-control-panels.pw.toml"
-hash = "af4553ab85a9a6f5a964188b521426cb1367939ae66e5333062242168930becf"
+hash = "05e27382e15068386e10ea02da740bb9a7ce293cbcae46e184e9488b4071e1c6"
 metafile = true
 
 [[files]]
@@ -1097,12 +1097,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-simurail.pw.toml"
-hash = "61cb52c65b9a3ed97217a83ef50659dab748d55ebdc106b261849f839a37127c"
+hash = "22a6a6a678eb423f6da0f15293ac17e7b083da7e0fb6caf3027adbe3d57ef021"
 metafile = true
 
 [[files]]
 file = "mods/create-split-the-atom.pw.toml"
-hash = "d0948a734be81a06172dba28e1be9903c3b7ea1c73a59455487da31c584e249b"
+hash = "648c630a51e4f81154fac2e9b8c78e2045192ebdc38e9f17bcb3a5b3eb064151"
 metafile = true
 
 [[files]]
@@ -1182,7 +1182,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
+hash = "e0c0943a6a711cc6877a42961e7280bae20e38f0e52c1dfadca99861265b0e81"
 metafile = true
 
 [[files]]
@@ -1212,7 +1212,7 @@ metafile = true
 
 [[files]]
 file = "mods/frostiful.pw.toml"
-hash = "8f844c7794b54157357143e1a5518ab53656a0062f3c86d8c87f6e661a511754"
+hash = "293af294102d7b170896c3e58b940ad5c27a11c48f5937d9c94195ce5c7dd497"
 metafile = true
 
 [[files]]
@@ -1237,7 +1237,7 @@ metafile = true
 
 [[files]]
 file = "mods/geophilic.pw.toml"
-hash = "a25c9bea00a19293f8b2c5958dea71e60fbe6db7800693862c3e8f624750f4b6"
+hash = "b74ecd8f6cf8805aafa3094b657aa6b073502261d84859216beb3d2ab41ef08b"
 metafile = true
 
 [[files]]
@@ -1537,7 +1537,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "542313d4e9603b21a73e1a4576992ddbeb7349d99e9737268af09f8ca7668356"
+hash = "b2c39111f5e3d6b1a9cd72895fec3805e51e0c68bae806bfa4ef711101a271de"
 metafile = true
 
 [[files]]
@@ -1547,7 +1547,7 @@ metafile = true
 
 [[files]]
 file = "mods/mru.pw.toml"
-hash = "7c6204b1bd7cc28e9cc0803579354c83967b323f5fce10bd9f4372399248d13f"
+hash = "43ec5f529e9b0a109eca640a1c37028b2f79395d8a197b5ade5b58eeaf0c133a"
 metafile = true
 
 [[files]]
@@ -1577,7 +1577,7 @@ metafile = true
 
 [[files]]
 file = "mods/no-mans-land.pw.toml"
-hash = "018121601e231ef137649e52e268355cb6be4b6d0600ba9baad2ec61be873df2"
+hash = "acc17c0f1b90ec559b19bcb2c1c29be177fb15e8af72c0b517586e9a26bcf81a"
 metafile = true
 
 [[files]]
@@ -1732,7 +1732,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "ed10b4130f778f7eac3672c3721bccdae662216dbccf8ce2515faadaeb37cb6b"
+hash = "60e8c540130a7f8ce7fed9c531742545d418a570d6a4956b74f90607ddb9e6e0"
 metafile = true
 
 [[files]]
@@ -1747,7 +1747,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound.pw.toml"
-hash = "2109d040152540fe9aedf8ddc07c785a051e5d9dc90f2ef89b7f371a5332589c"
+hash = "65bf6033fbfd329b4d6b02a1805efc0febe9567921c60cd1a24d8942ea6330b8"
 metafile = true
 
 [[files]]
@@ -1862,12 +1862,12 @@ metafile = true
 
 [[files]]
 file = "mods/vista-aero.pw.toml"
-hash = "9a30861669ad5581b39337858e85aa0ed7ebd8129eeee7dbd78c9186d9a6a39d"
+hash = "2fe4ea21a7256dd0843c6aa84720cf2e81ba1a2948deab013a83429ea16d8d91"
 metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "7ad65cf2e585eb201c7934c9609869c4f22301ac087aff1f1248f355242bea20"
+hash = "3caaf3b66ff4d6885a6b1929a5c95a675038a6d734b93209c09e08ca07630e2b"
 metafile = true
 
 [[files]]

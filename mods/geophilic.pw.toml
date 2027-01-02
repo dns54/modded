@@ -1,13 +1,13 @@
 name = "Geophilic"
-filename = "Geophilic v3.7.mod.jar"
+filename = "Geophilic v3.8.mod.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hl5OLM95/versions/5kFV8CEz/Geophilic%20v3.7.mod.jar"
+url = "https://cdn.modrinth.com/data/hl5OLM95/versions/xRTGfz4S/Geophilic%20v3.8.mod.jar"
 hash-format = "sha512"
-hash = "7731d6d7f85af0dc9eb232138b1dc1096f083d13a9f3e592b84f6c89a97cca0c642c68d5943e0e63bd35e93002708b945554991f519b754a04c6eec058305c19"
+hash = "354bf1597fdcc458733b6f54c1be3e30bfa3180ac553efcda543c0c12204ff13a7d03599069caa5241a42516f501bb0586ef29e410257566cd2654a9ee1639d1"
 
 [update]
 [update.modrinth]
 mod-id = "hl5OLM95"
-version = "5kFV8CEz"
+version = "xRTGfz4S"

@@ -1,13 +1,13 @@
 name = "No Man's Land"
-filename = "nomansland-1.6.5.jar"
+filename = "nomansland-1.6.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kjZCvAn6/versions/qwkcwlmF/nomansland-1.6.5.jar"
+url = "https://cdn.modrinth.com/data/kjZCvAn6/versions/klwIuWZ3/nomansland-1.6.6.jar"
 hash-format = "sha512"
-hash = "24966d3bba9707d68f577dc890046990609076ffad1a0f6616cd1edad3cbca024fb8852a96222080cec2e6e03458d4d2ea4072d789d4d3f9f11c463d44f02488"
+hash = "f3a35054658b431772d1a8cc2b9ee616509de01d37545e9170bba32c9f115d30ac6941ff70a90dcdbbe66840dcc163dfb576c9ce5dd22df9e5b3d4d17d1fc152"
 
 [update]
 [update.modrinth]
 mod-id = "kjZCvAn6"
-version = "qwkcwlmF"
+version = "klwIuWZ3"

@@ -1,13 +1,13 @@
 name = "Frostiful"
-filename = "frostiful-2.4.0+1.21.1-neoforge.jar"
+filename = "frostiful-2.4.1+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ae6qoBj3/versions/10gclCNi/frostiful-2.4.0%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/Ae6qoBj3/versions/TyoLqeKb/frostiful-2.4.1%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "fa2124ae4eb0137d5416cccb3ded89dfa497b9cc2f7d7e1129bd1932b37472a52caec652efd32d7e6648fbfaa4aa50ae7037eb494164eecb2696016bdb7dfd07"
+hash = "bdd52c112c88db22ff61a56d38c320705437aba34b219f11df422b36db92bd7205d8bf716a836b44817297d1fe827c13602000ac412c40ad7728083ac8e3c10a"
 
 [update]
 [update.modrinth]
 mod-id = "Ae6qoBj3"
-version = "10gclCNi"
+version = "TyoLqeKb"
