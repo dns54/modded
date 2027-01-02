@@ -13,10 +13,6 @@ file = "config/industrialhellscape-client.toml"
 hash = "8073327197a89f08105c920448ecf2a20f083d87a9aa79db6fcb3e88e3ffdc9b"
 
 [[files]]
-file = "config/lodestone-client.toml"
-hash = "e5d0e26af5f2edd03045c9af3232a7d23d8082f5c789b39ef358389fc787dea2"
-
-[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5b807f34f24b55f50ae8ab8da1ac69f4f6f3ad06cd76de11deacdd5f61f80528"
 
@@ -1547,7 +1543,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "88a03bcf7e1c330a86bdb583992963222401f1b0653a2d1bcfa73b230c7128ec"
+hash = "1753875783991f0042442f273d69e6a6179ac50bea4d97c0a434c883a22bcf4c"
 metafile = true
 
 [[files]]
