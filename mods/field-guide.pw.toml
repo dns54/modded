@@ -1,13 +1,13 @@
 name = "Field Guide"
-filename = "fieldguide-2.0.0+1.21.1-neoforge.jar"
+filename = "fieldguide-2.0.1+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/72RRCWM6/versions/3MKFT2Va/fieldguide-2.0.0%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/72RRCWM6/versions/NYXZuDbR/fieldguide-2.0.1%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "b258105db15f806c40f555fbc51018b1639ca31ef856e1d316ed59dfd73796c6acc534b68da4c8cb33fce56412fe059121c7955c3abedd56d9dd86f851a62b31"
+hash = "6289ef7a6eb4c58e6a47cf1f675b47cc527a1ff492d3b65966b4c577fd7736e9b7e0e07c36c0cd2091877429468c5c66f1a1b2e20046d6d8d80b8675ecadb2d6"
 
 [update]
 [update.modrinth]
 mod-id = "72RRCWM6"
-version = "3MKFT2Va"
+version = "NYXZuDbR"

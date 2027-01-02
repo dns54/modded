@@ -824,7 +824,7 @@ metafile = true
 
 [[files]]
 file = "mods/apothic-combat.pw.toml"
-hash = "1b48a649e684ae1b73f49676450ab123ad28c02459cf28b2bb231b9c1112ca3b"
+hash = "c1d34b7d26dddae295ebb42e527a820b0259808bee18354db6dff6b14f3e8001"
 metafile = true
 
 [[files]]
@@ -1203,7 +1203,7 @@ metafile = true
 
 [[files]]
 file = "mods/field-guide.pw.toml"
-hash = "73b3ec6b436bd5612517ebeb5de0eb489b5a10245ba05daf2be313e3303ef518"
+hash = "dd2d1f2d4a97b3584d1bb35fee26ee159c2eb712be0bb2330a470a463337bb91"
 metafile = true
 
 [[files]]
@@ -1543,7 +1543,7 @@ metafile = true
 
 [[files]]
 file = "mods/modpack-fixes.pw.toml"
-hash = "1753875783991f0042442f273d69e6a6179ac50bea4d97c0a434c883a22bcf4c"
+hash = "4d4b8f576dd4f8aab65ff4f2c2386d2fe053b6fb5dfe691d14427ed2288dbd6d"
 metafile = true
 
 [[files]]

@@ -1,13 +1,13 @@
 name = "Apothic Combat"
-filename = "apothiccombat-1.2.1.jar"
+filename = "apothiccombat-1.2.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/N29BujGY/versions/8gwHTe22/apothiccombat-1.2.1.jar"
+url = "https://cdn.modrinth.com/data/N29BujGY/versions/9eUyR7iN/apothiccombat-1.2.2.jar"
 hash-format = "sha512"
-hash = "8176ec8107465aa02a46548b74d391657358888bee01e76708d5ab679b10dad3dad80f7d030a3ba5c5fe730601087081a167ade4a6cef8238967188a998a667d"
+hash = "476462b39c2698e3e6b94254f0c2ab274a24d3766089270d4dad9ffedd0c0495a621048f4707ad52e7303c809b70d055a1cb0e174a1232b70827ba2bd2b8de48"
 
 [update]
 [update.modrinth]
 mod-id = "N29BujGY"
-version = "8gwHTe22"
+version = "9eUyR7iN"
